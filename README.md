@@ -123,9 +123,9 @@ To add a custom repository: type `/xlsettings`, open **Experimental**, paste the
 
 ## Languages and translations
 
-Quest, item, NPC, place and duty names always come from the game in your client's language. Tsukimichi's own text (menus, help, the tour, tooltips) follows Dalamud's language: English, and **draft** translations into Japanese (日本語), German (Deutsch) and French (Français). Any other Dalamud language reads in English. The language choice is hidden in Settings while the translations are frozen; Tsukimichi follows Dalamud's language.
+Quest, item, NPC, place and duty names always come from the game in your client's language. Tsukimichi's own text (menus, help, the tour, tooltips) follows Dalamud's language: English, and **draft** translations into Japanese (日本語), German (Deutsch), French (Français) and Simplified Chinese (简体中文). Any other Dalamud language reads in English. The language choice is hidden in Settings while the translations are frozen; Tsukimichi follows Dalamud's language.
 
-The three translations are drafts, made with machine assistance and not yet read through by players; Settings says so while you use one. Corrections from players of each language are very welcome: a word, a sentence or a whole help topic. [CONTRIBUTING.md › Translations](CONTRIBUTING.md#translations) explains the files and the few rules, and a pull request or an issue quoting the text and your correction both work. Report this quest and the export files stay in English on purpose (they are read by maintainers and tools).
+The four translations are drafts, made with machine assistance and not yet read through by players; Settings says so while you use one. Corrections from players of each language are very welcome: a word, a sentence or a whole help topic. [CONTRIBUTING.md › Translations](CONTRIBUTING.md#translations) explains the files and the few rules, and a pull request or an issue quoting the text and your correction both work. Report this quest and the export files stay in English on purpose (they are read by maintainers and tools).
 
 ## Verification and releases
 

@@ -1,0 +1,4461 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Tsukimichi: Simplified Chinese translation. DRAFT: machine-assisted, not yet reviewed by players.
+  Corrections are welcome: see CONTRIBUTING.md, section "Translations". English (Strings.resx) is the source;
+  a key missing here reads in English. Keep every {0}-style placeholder, %d, and "###Id" suffix exactly.
+-->
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AbandonedHeaderFormat" xml:space="preserve">
+    <value>已放弃（{0}）</value>
+  </data>
+  <data name="AbandonedNone" xml:space="preserve">
+    <value>没有放弃任务的记录。任务未完成就从任务日志中消失时，会连同当时进行到的步骤一起列在这里。</value>
+  </data>
+  <data name="AbandonedShowInJournal" xml:space="preserve">
+    <value>在任务日志中显示</value>
+  </data>
+  <data name="AbandonedShowInJournalTooltip" xml:space="preserve">
+    <value>打开任务日志，只显示这些任务</value>
+  </data>
+  <data name="AbandonedFlag" xml:space="preserve">
+    <value>标点</value>
+  </data>
+  <data name="AbandonedFlagTooltip" xml:space="preserve">
+    <value>在地图上标出任务委托人</value>
+  </data>
+  <data name="AbandonedTeleport" xml:space="preserve">
+    <value>传送</value>
+  </data>
+  <data name="AbandonedReveal" xml:space="preserve">
+    <value>定位</value>
+  </data>
+  <data name="AbandonedRevealTooltip" xml:space="preserve">
+    <value>在任务日志中显示</value>
+  </data>
+  <data name="AbandonedGiverFormat" xml:space="preserve">
+    <value>委托人：{0}</value>
+  </data>
+  <data name="AbandonedAtFormat" xml:space="preserve">
+    <value>放弃于 {0}</value>
+  </data>
+  <data name="AbandonedOnly" xml:space="preserve">
+    <value>仅已放弃</value>
+  </data>
+  <data name="AbandonedOnlyTooltip" xml:space="preserve">
+    <value>只保留该角色放弃后尚未重新接受的任务</value>
+  </data>
+  <data name="AbandonedChatFormat" xml:space="preserve">
+    <value>已放弃：{0}</value>
+  </data>
+  <data name="AbandonedConfigNotice" xml:space="preserve">
+    <value>放弃的任务</value>
+  </data>
+  <data name="AbandonedConfigNoticeHint" xml:space="preserve">
+    <value>放弃任务时在聊天栏提示一行，以免误操作没有察觉。</value>
+  </data>
+  <data name="DetailRequirementsUnmetFormat" xml:space="preserve">
+    <value>{1} 项中 {0} 项未满足</value>
+  </data>
+  <data name="DetailRequirementsAllMet" xml:space="preserve">
+    <value>全部满足</value>
+  </data>
+  <data name="DetailRewardsUniqueFormat" xml:space="preserve">
+    <value>{0} 项独有</value>
+  </data>
+  <data name="DetailUniqueRewardTooltip" xml:space="preserve">
+    <value>独有：只能通过此任务获得</value>
+  </data>
+  <data name="DetailNoGiverPlace" xml:space="preserve">
+    <value>没有记录地图位置</value>
+  </data>
+  <data name="DetailAddedInFormat" xml:space="preserve">
+    <value> · 实装于 {0}</value>
+  </data>
+  <data name="DetailSeasonalBadgeTooltip" xml:space="preserve">
+    <value>季节活动任务</value>
+  </data>
+  <data name="DetailSpecialBadgeTooltip" xml:space="preserve">
+    <value>特殊</value>
+  </data>
+  <data name="PathAlternativeFormat" xml:space="preserve">
+    <value>或经由 {0}</value>
+  </data>
+  <data name="PathAlternativeDone" xml:space="preserve">
+    <value> · 已完成</value>
+  </data>
+  <data name="PathAlternativeTooltipDone" xml:space="preserve">
+    <value>另一条已经走过的路线。点击查看其路线。</value>
+  </data>
+  <data name="PathStepDetailFormat" xml:space="preserve">
+    <value>Lv {0} · {1}</value>
+  </data>
+  <data name="PathSingleCaption" xml:space="preserve">
+    <value>路线由此开始：没有前置任务。</value>
+  </data>
+  <data name="PathAloneCaption" xml:space="preserve">
+    <value>独立任务：没有前置任务，也不解锁任何任务。</value>
+  </data>
+  <data name="PathNotCheckedCaption" xml:space="preserve">
+    <value>尚未确认：登录后即可点亮路线。</value>
+  </data>
+  <data name="PathUnlocksHeaderFormat" xml:space="preserve">
+    <value>后续解锁 · {0}</value>
+  </data>
+  <data name="PathUnlocksHeaderNone" xml:space="preserve">
+    <value>后续解锁 · 无</value>
+  </data>
+  <data name="PathJumpToTargetTooltip" xml:space="preserve">
+    <value>滚动回到此任务</value>
+  </data>
+  <data name="PathMinimapTooltip" xml:space="preserve">
+    <value>整条路线：金色为已走过，圆点为此任务。点击滚动到该处。</value>
+  </data>
+  <data name="ActionTeleport" xml:space="preserve">
+    <value>传送</value>
+  </data>
+  <data name="ActionTeleportTooltipFormat" xml:space="preserve">
+    <value>通过 Lifestream 传送到 {0}</value>
+  </data>
+  <data name="ActionFlagUnavailable" xml:space="preserve">
+    <value>没有记录委托人的地图位置。</value>
+  </data>
+  <data name="ActionPinTooltip" xml:space="preserve">
+    <value>置顶：将此任务保留在待办悬浮窗和列表顶部</value>
+  </data>
+  <data name="ActionUnpinTooltip" xml:space="preserve">
+    <value>取消置顶此任务</value>
+  </data>
+  <data name="ActionPinUnavailable" xml:space="preserve">
+    <value>置顶按角色保存：请先登录或选择一个角色。</value>
+  </data>
+  <data name="ActionShowPathTooltip" xml:space="preserve">
+    <value>显示路线：滚动到路线卡片并点亮此任务</value>
+  </data>
+  <data name="ActionCopyCoordinatesUnavailable" xml:space="preserve">
+    <value>没有记录委托人的地图位置。</value>
+  </data>
+  <data name="ProvenanceLiveFormat" xml:space="preserve">
+    <value>确认于 {0} · 实时</value>
+  </data>
+  <data name="ProvenanceSnapshotFormat" xml:space="preserve">
+    <value>来自 {0} 的快照，{1}</value>
+  </data>
+  <data name="ProvenanceLogIn" xml:space="preserve">
+    <value>登录后即可确认此任务</value>
+  </data>
+  <data name="EmptyNothingMatchesHeading" xml:space="preserve">
+    <value>没有匹配项</value>
+  </data>
+  <data name="EmptyFiltersHiding" xml:space="preserve">
+    <value>下列每个筛选条件都会隐藏这里的全部任务；点击即可清除。</value>
+  </data>
+  <data name="EmptyChipTooltip" xml:space="preserve">
+    <value>清除此筛选条件</value>
+  </data>
+  <data name="EmptyNotInCatalogHeading" xml:space="preserve">
+    <value>未找到任务</value>
+  </data>
+  <data name="EmptyNotInCatalogBody" xml:space="preserve">
+    <value>Tsukimichi 加载的任务目录中没有此任务。</value>
+  </data>
+  <data name="EmptyClearSelection" xml:space="preserve">
+    <value>取消选择</value>
+  </data>
+  <data name="TonightTitle" xml:space="preserve">
+    <value>今晚</value>
+  </data>
+  <data name="TonightReadyFormat" xml:space="preserve">
+    <value>现在可以接受 {0} 个任务</value>
+  </data>
+  <data name="TonightReadyOne" xml:space="preserve">
+    <value>现在可以接受 1 个任务</value>
+  </data>
+  <data name="TonightReadyNone" xml:space="preserve">
+    <value>现在没有可接受的任务</value>
+  </data>
+  <data name="TonightShowReady" xml:space="preserve">
+    <value>显示这些任务</value>
+  </data>
+  <data name="TonightShowReadyTooltip" xml:space="preserve">
+    <value>打开任务日志，只显示这些可接受的任务（会清除搜索、快速视图和其他筛选条件）</value>
+  </data>
+  <data name="TonightMsqLabel" xml:space="preserve">
+    <value>主线任务</value>
+  </data>
+  <data name="TonightMsqDone" xml:space="preserve">
+    <value>主线任务已全部完成</value>
+  </data>
+  <data name="TonightEventsFormat" xml:space="preserve">
+    <value>进行中的活动：{0}</value>
+  </data>
+  <data name="TonightEventReadyFormat" xml:space="preserve">
+    <value>{0}（{1} 个可接受）</value>
+  </data>
+  <data name="TonightEventFallback" xml:space="preserve">
+    <value>季节活动</value>
+  </data>
+  <data name="TonightPinnedTitle" xml:space="preserve">
+    <value>已置顶且可接受</value>
+  </data>
+  <data name="TonightPickHint" xml:space="preserve">
+    <value>选择一个任务，查看卡住它的条件和它的奖励。</value>
+  </data>
+  <data name="TonightLogIn" xml:space="preserve">
+    <value>登录后 Tsukimichi 会读取你的任务日志。游戏内不会有任何改动。</value>
+  </data>
+  <data name="TonightRowTooltip" xml:space="preserve">
+    <value>选择此任务</value>
+  </data>
+  <data name="DiffSection" xml:space="preserve">
+    <value>对比角色</value>
+  </data>
+  <data name="DiffNeedsTwo" xml:space="preserve">
+    <value>登录另一个角色后即可对比。</value>
+  </data>
+  <data name="DiffNeedsCatalog" xml:space="preserve">
+    <value>任务目录建立后即可显示对比。</value>
+  </data>
+  <data name="DiffOtherUnreadable" xml:space="preserve">
+    <value>无法读取该角色的快照。</value>
+  </data>
+  <data name="DiffComboTooltip" xml:space="preserve">
+    <value>与当前查看的角色进行对比的已保存角色；默认选择最近一次记录的角色</value>
+  </data>
+  <data name="DiffColumnQuest" xml:space="preserve">
+    <value>任务</value>
+  </data>
+  <data name="DiffColumnValue" xml:space="preserve">
+    <value>价值</value>
+  </data>
+  <data name="DiffColumnWhy" xml:space="preserve">
+    <value>原因</value>
+  </data>
+  <data name="DiffColumnSection" xml:space="preserve">
+    <value>分类</value>
+  </data>
+  <data name="DiffOnlyColumnFormat" xml:space="preserve">
+    <value>仅 {0}</value>
+  </data>
+  <data name="DiffValueTooltip" xml:space="preserve">
+    <value>解锁价值：任何任务为 1，主线任务 +3，功能解锁任务 +5，每项独有奖励 +2。高者在前。</value>
+  </data>
+  <data name="DiffOnlyFormat" xml:space="preserve">
+    <value>{0} 已完成，{1} 未完成</value>
+  </data>
+  <data name="DiffNone" xml:space="preserve">
+    <value>无。</value>
+  </data>
+  <data name="DiffMoreFormat" xml:space="preserve">
+    <value>另有 {0} 个</value>
+  </data>
+  <data name="DiffAheadFormat" xml:space="preserve">
+    <value>{0} 领先 {2} {1} 个</value>
+  </data>
+  <data name="DiffBehindFormat" xml:space="preserve">
+    <value>{0} 落后 {2} {1} 个</value>
+  </data>
+  <data name="DiffLevelFormat" xml:space="preserve">
+    <value>{0} 与 {1} 持平</value>
+  </data>
+  <data name="DiffCountsFormat" xml:space="preserve">
+    <value>两者均已完成 {0} 个 · 两者均未完成 {1} 个</value>
+  </data>
+  <data name="DiffCopyList" xml:space="preserve">
+    <value>复制列表</value>
+  </data>
+  <data name="DiffCopyListTooltip" xml:space="preserve">
+    <value>将此列表中的全部任务复制为“名称（价值）”格式的多行文本，不限于显示的行</value>
+  </data>
+  <data name="DiffCopiedFormat" xml:space="preserve">
+    <value>已将 {0} 复制到剪贴板</value>
+  </data>
+  <data name="DiffQuestCountOneFormat" xml:space="preserve">
+    <value>{0} 个任务</value>
+  </data>
+  <data name="DiffQuestCountFormat" xml:space="preserve">
+    <value>{0} 个任务</value>
+  </data>
+  <data name="DiscoveryWindowTitle" xml:space="preserve">
+    <value>附近的任务###TsukimichiNearby</value>
+  </data>
+  <data name="DiscoveryHeaderFormat" xml:space="preserve">
+    <value>{0} · 可开始 {1} 个任务</value>
+  </data>
+  <data name="DiscoveryHeaderOneFormat" xml:space="preserve">
+    <value>{0} · 可开始 1 个任务</value>
+  </data>
+  <data name="DiscoveryEmptyFormat" xml:space="preserve">
+    <value>{0} 没有可开始的任务</value>
+  </data>
+  <data name="DiscoveryUnknownZone" xml:space="preserve">
+    <value>当前区域</value>
+  </data>
+  <data name="DiscoveryAcceptedHeaderFormat" xml:space="preserve">
+    <value>此处还有任务日志中的任务（{0}）</value>
+  </data>
+  <data name="DiscoveryColumnState" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="DiscoveryColumnQuest" xml:space="preserve">
+    <value>任务</value>
+  </data>
+  <data name="DiscoveryColumnLevel" xml:space="preserve">
+    <value>Lv</value>
+  </data>
+  <data name="DiscoveryColumnJob" xml:space="preserve">
+    <value>职业</value>
+  </data>
+  <data name="DiscoveryLevelFormat" xml:space="preserve">
+    <value>Lv {0}</value>
+  </data>
+  <data name="DiscoveryRevealInJournal" xml:space="preserve">
+    <value>在任务日志中显示</value>
+  </data>
+  <data name="DiscoveryRowTooltip" xml:space="preserve">
+    <value>单击：在任务日志中显示 · 双击：在地图上标出委托人 · 右键或 …：更多</value>
+  </data>
+  <data name="DiscoveryRowMoreTooltip" xml:space="preserve">
+    <value>更多：在任务日志中显示、标点、传送、发送到聊天栏</value>
+  </data>
+  <data name="DiscoveryAcceptedToggleTooltip" xml:space="preserve">
+    <value>点击折叠或展开任务日志中已有的任务</value>
+  </data>
+  <data name="DiscoverySettingsTooltip" xml:space="preserve">
+    <value>附近任务设置（打开 设置 › 游戏内）</value>
+  </data>
+  <data name="DiscoveryShowDtrLabel" xml:space="preserve">
+    <value>在服务器信息栏显示数量</value>
+  </data>
+  <data name="DiscoveryDtrShowWhenEmptyLabel" xml:space="preserve">
+    <value>为零时也显示</value>
+  </data>
+  <data name="DiscoveryIncludeOtherJobLabel" xml:space="preserve">
+    <value>其他职业可接受的任务</value>
+  </data>
+  <data name="DiscoveryDtrTooltipHeaderFormat" xml:space="preserve">
+    <value>{1} 有 {0} 个可接受的任务</value>
+  </data>
+  <data name="DiscoveryDtrTooltipHeaderOneFormat" xml:space="preserve">
+    <value>{0} 有 1 个可接受的任务</value>
+  </data>
+  <data name="DiscoveryDtrTooltipEmptyFormat" xml:space="preserve">
+    <value>{0} 没有可接受的任务</value>
+  </data>
+  <data name="DiscoveryDtrTooltipClick" xml:space="preserve">
+    <value>点击打开附近的任务</value>
+  </data>
+  <data name="DutyHintCaption" xml:space="preserve">
+    <value>未解锁的副本</value>
+  </data>
+  <data name="DutyHintUnlockedBy" xml:space="preserve">
+    <value>解锁任务：</value>
+  </data>
+  <data name="DutyHintReveal" xml:space="preserve">
+    <value>在 Tsukimichi 中显示</value>
+  </data>
+  <data name="DutyHintRevealHint" xml:space="preserve">
+    <value>在 Tsukimichi 的任务日志中打开此任务：查看接受条件、前置路线以及接受地点。</value>
+  </data>
+  <data name="DutyHintFlagGiver" xml:space="preserve">
+    <value>标出委托人</value>
+  </data>
+  <data name="DutyHintFlagGiverHint" xml:space="preserve">
+    <value>打开地图，并在发布此任务的 NPC 处标点。</value>
+  </data>
+  <data name="DutyHintNoGiver" xml:space="preserve">
+    <value>任务委托人没有可以标点的地图位置。</value>
+  </data>
+  <data name="DutyHintMoreFormat" xml:space="preserve">
+    <value>另有 {0} 个</value>
+  </data>
+  <data name="DutyHintSetting" xml:space="preserve">
+    <value>任务搜索器中的解锁提示</value>
+  </data>
+  <data name="DutyHintSettingHint" xml:space="preserve">
+    <value>显示解锁未开放副本的任务名称。不会自动申请。</value>
+  </data>
+  <data name="ExportHeader" xml:space="preserve">
+    <value>导出</value>
+  </data>
+  <data name="ExportIntro" xml:space="preserve">
+    <value>将当前查看角色的已完成任务或月光收藏写入文件，可供电子表格或收藏追踪工具使用。文件只保存在你的电脑上；Tsukimichi 不会上传任何内容。</value>
+  </data>
+  <data name="ExportQuests" xml:space="preserve">
+    <value>导出已完成任务</value>
+  </data>
+  <data name="ExportMoonlit" xml:space="preserve">
+    <value>导出月光收藏</value>
+  </data>
+  <data name="ExportFormatLabel" xml:space="preserve">
+    <value>导出格式</value>
+  </data>
+  <data name="ExportIncludeName" xml:space="preserve">
+    <value>包含角色名</value>
+  </data>
+  <data name="ExportIncludeNameHint" xml:space="preserve">
+    <value>角色名会写入文件内容和文件名。账号和服务器不会写入。</value>
+  </data>
+  <data name="ExportIncludeIncomplete" xml:space="preserve">
+    <value>列出所有任务</value>
+  </data>
+  <data name="ExportIncludeIncompleteHint" xml:space="preserve">
+    <value>列出所有任务，并标注是否完成。使用真实名称：防剧透遮罩不适用。</value>
+  </data>
+  <data name="ExportFolderLabel" xml:space="preserve">
+    <value>导出文件夹</value>
+  </data>
+  <data name="ExportFolderDefault" xml:space="preserve">
+    <value>默认</value>
+  </data>
+  <data name="ExportFolderDefaultTooltip" xml:space="preserve">
+    <value>使用插件配置目录中的 exports 文件夹</value>
+  </data>
+  <data name="ExportOpenFolder" xml:space="preserve">
+    <value>打开文件夹</value>
+  </data>
+  <data name="ExportOpenFolderFailedFormat" xml:space="preserve">
+    <value>无法打开文件夹：{0}</value>
+  </data>
+  <data name="ExportWrittenFormat" xml:space="preserve">
+    <value>已写入：{0}</value>
+  </data>
+  <data name="ExportFailedFormat" xml:space="preserve">
+    <value>导出失败：{0}</value>
+  </data>
+  <data name="ExportNoCharacter" xml:space="preserve">
+    <value>没有可导出的角色：请登录，或在“角色”页选择一个已保存的角色。</value>
+  </data>
+  <data name="ExportCatalogLoading" xml:space="preserve">
+    <value>任务目录仍在加载，请稍后再试。</value>
+  </data>
+  <data name="ExportChatWrittenFormat" xml:space="preserve">
+    <value>已导出到 {0}</value>
+  </data>
+  <data name="ExportChatUsageFormat" xml:space="preserve">
+    <value>未知的导出选项“{0}”。请使用 /tsuki export [quests|moonlit] [json|csv]。</value>
+  </data>
+  <data name="HooksPausedNotice" xml:space="preserve">
+    <value>在新的游戏版本上，Tsukimichi 的游戏挂钩（物品提示、物品与 NPC 菜单、服务器信息栏、任务搜索器提示、任务接受、完成与任务日志面板）会暂停，直到更新经过测试；热修补不会使其暂停。任务日志照常可用。</value>
+  </data>
+  <data name="HooksEnableUntested" xml:space="preserve">
+    <value>在未测试的版本上运行游戏面板</value>
+  </data>
+  <data name="HooksEnableUntestedHint" xml:space="preserve">
+    <value>版本更新后如果显示正常，可以开启。下一次版本更新会再次关闭。</value>
+  </data>
+  <data name="HooksRunningUntested" xml:space="preserve">
+    <value>游戏面板正在未测试的版本上运行。</value>
+  </data>
+  <data name="ItemsQuestRewardFormat" xml:space="preserve">
+    <value>任务奖励：{0}</value>
+  </data>
+  <data name="ItemsDone" xml:space="preserve">
+    <value>已完成</value>
+  </data>
+  <data name="ItemsOwned" xml:space="preserve">
+    <value>已拥有</value>
+  </data>
+  <data name="ItemsNotOwned" xml:space="preserve">
+    <value>未拥有</value>
+  </data>
+  <data name="ItemsVeiled" xml:space="preserve">
+    <value>已遮罩</value>
+  </data>
+  <data name="ItemsMoreFormat" xml:space="preserve">
+    <value>另有 {0} 个</value>
+  </data>
+  <data name="ItemsStoreOnly" xml:space="preserve">
+    <value>商城同款：FF14 商城也有出售</value>
+  </data>
+  <data name="ItemsMenuSingleFormat" xml:space="preserve">
+    <value>Tsukimichi：任务奖励（{0}）</value>
+  </data>
+  <data name="ItemsMenuManyFormat" xml:space="preserve">
+    <value>Tsukimichi：任务奖励（{0}）</value>
+  </data>
+  <data name="NpcMenuFormat" xml:space="preserve">
+    <value>Tsukimichi：此处的任务（{0}）</value>
+  </data>
+  <data name="ChipIssuerFormat" xml:space="preserve">
+    <value>{0} 的任务</value>
+  </data>
+  <data name="ChipIssuerUnknown" xml:space="preserve">
+    <value>此 NPC 的任务</value>
+  </data>
+  <data name="ChipIssuerTooltip" xml:space="preserve">
+    <value>此 NPC 发布的任务，以及各自卡在哪里；清除后重新显示全部任务日志</value>
+  </data>
+  <data name="JobsSection" xml:space="preserve">
+    <value>职业任务</value>
+  </data>
+  <data name="JobsNone" xml:space="preserve">
+    <value>任务目录建立、并评估了有职业等级的角色后，会显示职业任务。</value>
+  </data>
+  <data name="JobsColumnJob" xml:space="preserve">
+    <value>职业</value>
+  </data>
+  <data name="JobsColumnLevel" xml:space="preserve">
+    <value>等级</value>
+  </data>
+  <data name="JobsColumnNext" xml:space="preserve">
+    <value>下一个</value>
+  </data>
+  <data name="JobsNextReadyFormat" xml:space="preserve">
+    <value>下一个：{0} · Lv {1}</value>
+  </data>
+  <data name="JobsNextLaterFormat" xml:space="preserve">
+    <value>下一个：{0} · Lv {1} 时</value>
+  </data>
+  <data name="JobsNextBlockedFormat" xml:space="preserve">
+    <value>下一个：{0} · {1}</value>
+  </data>
+  <data name="JobsAllDone" xml:space="preserve">
+    <value>全部完成</value>
+  </data>
+  <data name="JobsRoleRowFormat" xml:space="preserve">
+    <value>{0}职能任务</value>
+  </data>
+  <data name="JobsRoleName.Tank" xml:space="preserve">
+    <value>防护</value>
+  </data>
+  <data name="JobsRoleName.Healer" xml:space="preserve">
+    <value>治疗</value>
+  </data>
+  <data name="JobsRoleName.Melee" xml:space="preserve">
+    <value>近战</value>
+  </data>
+  <data name="JobsRoleName.PhysicalRanged" xml:space="preserve">
+    <value>远程物理</value>
+  </data>
+  <data name="JobsRoleName.MagicalRanged" xml:space="preserve">
+    <value>远程魔法</value>
+  </data>
+  <data name="JobsRoleName.Default" xml:space="preserve">
+    <value>职能</value>
+  </data>
+  <data name="JobsChainsSection" xml:space="preserve">
+    <value>剧情任务线</value>
+  </data>
+  <data name="JobsChainsNone" xml:space="preserve">
+    <value>任务目录建立、并评估了角色后，会显示剧情任务线。</value>
+  </data>
+  <data name="JobsColumnChain" xml:space="preserve">
+    <value>任务线</value>
+  </data>
+  <data name="JobsChainCountFormat" xml:space="preserve">
+    <value>{0} / {1}</value>
+  </data>
+  <data name="JobsChainComplete" xml:space="preserve">
+    <value>已完成</value>
+  </data>
+  <data name="JobsChainNextFormat" xml:space="preserve">
+    <value>下一个：{0}</value>
+  </data>
+  <data name="JobsChainsNotStartedFormat" xml:space="preserve">
+    <value>未开始（{0}）###notStartedChains</value>
+  </data>
+  <data name="JobsNudgeFormat" xml:space="preserve">
+    <value>{1} 达到 {0} 级：可以接受 {2}</value>
+  </data>
+  <data name="JobsNudgeBlockerFormat" xml:space="preserve">
+    <value>{1} 达到 {0} 级：{2} · {3}</value>
+  </data>
+  <data name="JobsNudgeBlockedFormat" xml:space="preserve">
+    <value>{1} 达到 {0} 级：{2} 尚未开放</value>
+  </data>
+  <data name="JobsConfigNudge" xml:space="preserve">
+    <value>升级后提示职业任务</value>
+  </data>
+  <data name="JournalTextCard" xml:space="preserve">
+    <value>任务日志</value>
+  </data>
+  <data name="JournalTextRead" xml:space="preserve">
+    <value>阅读任务日志</value>
+  </data>
+  <data name="JournalTextHide" xml:space="preserve">
+    <value>隐藏任务日志</value>
+  </data>
+  <data name="JournalTextClosedCompleted" xml:space="preserve">
+    <value>此任务的日志内容，即你游玩时游戏记录下的文本。</value>
+  </data>
+  <data name="JournalTextClosedAccepted" xml:space="preserve">
+    <value>截至目前步骤的日志内容。后续内容会随任务推进显示。</value>
+  </data>
+  <data name="JournalTextReadTooltip" xml:space="preserve">
+    <value>显示游戏任务日志中此任务的文本。不会超出你已到达的步骤。</value>
+  </data>
+  <data name="JournalTextNoText" xml:space="preserve">
+    <value>游戏中此任务没有日志文本。</value>
+  </data>
+  <data name="JournalTextCopy" xml:space="preserve">
+    <value>复制内容</value>
+  </data>
+  <data name="JournalTextCopyTooltip" xml:space="preserve">
+    <value>将此条内容复制到剪贴板。</value>
+  </data>
+  <data name="JournalTextCopied" xml:space="preserve">
+    <value>已复制</value>
+  </data>
+  <data name="JournalTextObjectives" xml:space="preserve">
+    <value>任务目标</value>
+  </data>
+  <data name="JournalTextLater" xml:space="preserve">
+    <value>后续内容会随任务推进显示。</value>
+  </data>
+  <data name="JournalTextNeutral" xml:space="preserve">
+    <value>显示的是已保存角色的内容：文本因阅读者而不同之处，会同时显示两种版本（他/她）。</value>
+  </data>
+  <data name="JournalTextSettingsSection" xml:space="preserve">
+    <value>搜索</value>
+  </data>
+  <data name="JournalTextSearchSetting" xml:space="preserve">
+    <value>搜索任务文本</value>
+  </data>
+  <data name="JournalTextSearchHint" xml:space="preserve">
+    <value>按任务日志中的词语查找已完成的任务。索引只需建立一次。</value>
+  </data>
+  <data name="JournalTextStatusWaiting" xml:space="preserve">
+    <value>正在等待任务目录…</value>
+  </data>
+  <data name="JournalTextStatusLoading" xml:space="preserve">
+    <value>正在读取已保存的索引…</value>
+  </data>
+  <data name="JournalTextStatusBuildingFormat" xml:space="preserve">
+    <value>正在建立索引… {0}%</value>
+  </data>
+  <data name="JournalTextStatusReadyFormat" xml:space="preserve">
+    <value>索引就绪：{0:N0} 个任务，占用磁盘 {1:N0} KiB。</value>
+  </data>
+  <data name="JournalTextStatusBuiltFormat" xml:space="preserve">
+    <value> 用时 {0:0.0} 秒。</value>
+  </data>
+  <data name="JournalTextStatusFailedFormat" xml:space="preserve">
+    <value>无法建立索引：{0}。请关闭后重新开启此设置再试。</value>
+  </data>
+  <data name="RowMenuButtonTooltip" xml:space="preserve">
+    <value>更多操作。右键点击该行，或在该行上按菜单键或 Shift+F10，也能打开同一菜单</value>
+  </data>
+  <data name="ConfigSectionKeyboard" xml:space="preserve">
+    <value>键盘</value>
+  </data>
+  <data name="ConfigKeyboardAlwaysOn" xml:space="preserve">
+    <value>Ctrl+F 搜索，Esc 先关闭菜单再关闭窗口，Shift+F10 打开行菜单。</value>
+  </data>
+  <data name="ConfigKeyboardGameSeesKeys" xml:space="preserve">
+    <value>Ctrl+1 到 Ctrl+5 默认是热键栏 2。只有游戏不使用该按键时才开启。</value>
+  </data>
+  <data name="ConfigShortcutTabs" xml:space="preserve">
+    <value>Ctrl+1 到 Ctrl+5 切换标签页</value>
+  </data>
+  <data name="ConfigShortcutTabsHint" xml:space="preserve">
+    <value>任务日志、月光、角色、飞行和我的蓝加号。</value>
+  </data>
+  <data name="ConfigShortcutFlag" xml:space="preserve">
+    <value>F 在地图上标出任务委托人</value>
+  </data>
+  <data name="ConfigShortcutFlagHint" xml:space="preserve">
+    <value>与详情面板中的“在地图上标点”相同。</value>
+  </data>
+  <data name="ConfigShortcutReveal" xml:space="preserve">
+    <value>Enter 在任务日志中显示任务</value>
+  </data>
+  <data name="ConfigShortcutPin" xml:space="preserve">
+    <value>P 置顶或取消置顶任务</value>
+  </data>
+  <data name="ConfigShortcutPinHint" xml:space="preserve">
+    <value>与详情面板中的“置顶”相同。</value>
+  </data>
+  <data name="MoonlitAllKinds" xml:space="preserve">
+    <value>全部</value>
+  </data>
+  <data name="MoonlitNoData" xml:space="preserve">
+    <value>此版本未附带奖励数据。</value>
+  </data>
+  <data name="MoonlitNothingMatches" xml:space="preserve">
+    <value>没有匹配的奖励。</value>
+  </data>
+  <data name="MoonlitHideObtainedLabel" xml:space="preserve">
+    <value>隐藏已获得</value>
+  </data>
+  <data name="MoonlitFilterHint" xml:space="preserve">
+    <value>筛选奖励</value>
+  </data>
+  <data name="MoonlitSubtitle" xml:space="preserve">
+    <value>只有任务才能获得的奖励</value>
+  </data>
+  <data name="MoonlitOfflineHint" xml:space="preserve">
+    <value>用此角色登录一次，即可记录其拥有的物品。</value>
+  </data>
+  <data name="MoonlitColumnObtained" xml:space="preserve">
+    <value>已有</value>
+  </data>
+  <data name="MoonlitColumnReward" xml:space="preserve">
+    <value>奖励</value>
+  </data>
+  <data name="MoonlitColumnKind" xml:space="preserve">
+    <value>种类</value>
+  </data>
+  <data name="MoonlitColumnQuest" xml:space="preserve">
+    <value>任务</value>
+  </data>
+  <data name="MoonlitColumnState" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="MoonlitColumnConfidence" xml:space="preserve">
+    <value>可信度</value>
+  </data>
+  <data name="MoonlitObtainedYes" xml:space="preserve">
+    <value>已获得</value>
+  </data>
+  <data name="MoonlitObtainedNo" xml:space="preserve">
+    <value>未获得</value>
+  </data>
+  <data name="MoonlitObtainedUnknown" xml:space="preserve">
+    <value>未确认：无法读取此奖励种类或此角色的信息</value>
+  </data>
+  <data name="MoonlitShowInJournal" xml:space="preserve">
+    <value>在任务日志中显示</value>
+  </data>
+  <data name="MoonlitMarkNotUnique" xml:space="preserve">
+    <value>非独有（隐藏）</value>
+  </data>
+  <data name="MoonlitRestoreOverride" xml:space="preserve">
+    <value>恢复内置判定</value>
+  </data>
+  <data name="MoonlitHiddenTooltip" xml:space="preserve">
+    <value>已按你的判定隐藏；右键点击可恢复内置判定</value>
+  </data>
+  <data name="MoonlitConfidenceStatic" xml:space="preserve">
+    <value>静态</value>
+  </data>
+  <data name="MoonlitConfidenceCommunity" xml:space="preserve">
+    <value>社区</value>
+  </data>
+  <data name="MoonlitConfidenceCurated" xml:space="preserve">
+    <value>人工整理</value>
+  </data>
+  <data name="MoonlitConfidenceUser" xml:space="preserve">
+    <value>自定</value>
+  </data>
+  <data name="MoonlitSourceUnknown" xml:space="preserve">
+    <value>未记录来源</value>
+  </data>
+  <data name="MoonlitBadgeStatic" xml:space="preserve">
+    <value>静态：仅凭游戏数据即可判定此奖励无其他获取途径</value>
+  </data>
+  <data name="MoonlitBadgeCommunity" xml:space="preserve">
+    <value>社区：由玩家报告，尚未核实</value>
+  </data>
+  <data name="MoonlitBadgeCurated" xml:space="preserve">
+    <value>人工整理：经人工核实，随插件提供</value>
+  </data>
+  <data name="MoonlitBadgeUser" xml:space="preserve">
+    <value>自定：你将此任务的奖励标记为独有</value>
+  </data>
+  <data name="MoonlitBadgeHidden" xml:space="preserve">
+    <value>自定：你将此奖励标记为非独有并隐藏</value>
+  </data>
+  <data name="MoonlitNoIconTooltip" xml:space="preserve">
+    <value>游戏中此奖励没有专属图标；以其种类图标代替</value>
+  </data>
+  <data name="MoonlitKindCountTooltipFormat" xml:space="preserve">
+    <value>已获得 {0}</value>
+  </data>
+  <data name="MoonlitQuestFormat" xml:space="preserve">
+    <value>任务 {0}</value>
+  </data>
+  <data name="MoonlitStoreOnly" xml:space="preserve">
+    <value>商城同款</value>
+  </data>
+  <data name="MoonlitStoreOnlyTooltip" xml:space="preserve">
+    <value>FF14 商城也有出售；并非任务独有</value>
+  </data>
+  <data name="MoonlitStoreOnlyTooltipLine" xml:space="preserve">
+    <value>· FF14 商城也有出售；并非任务独有</value>
+  </data>
+  <data name="MoonlitAlsoDrops" xml:space="preserve">
+    <value>副本掉落</value>
+  </data>
+  <data name="AlsoDropsInFormat" xml:space="preserve">
+    <value>也会在 {0} 中掉落</value>
+  </data>
+  <data name="AlsoDropsInADuty" xml:space="preserve">
+    <value>也会在副本中掉落</value>
+  </data>
+  <data name="NotExclusiveFormat" xml:space="preserve">
+    <value>{0}；并非任务独有</value>
+  </data>
+  <data name="MoonlitHideStoreResellsLabel" xml:space="preserve">
+    <value>隐藏其他途径可得的奖励</value>
+  </data>
+  <data name="MoonlitHideStoreResellsTooltip" xml:space="preserve">
+    <value>排除 FF14 商城也出售或副本也会掉落的奖励；开启时，已获得/总数的统计也会将其排除</value>
+  </data>
+  <data name="MoonlitConfidenceFilterTooltip" xml:space="preserve">
+    <value>只显示此可信度的行，或只显示插件无法读取获得状态的行</value>
+  </data>
+  <data name="MoonlitConfidenceAny" xml:space="preserve">
+    <value>任意可信度</value>
+  </data>
+  <data name="MoonlitConfidenceStaticOnly" xml:space="preserve">
+    <value>仅静态</value>
+  </data>
+  <data name="MoonlitConfidenceCuratedOnly" xml:space="preserve">
+    <value>仅人工整理</value>
+  </data>
+  <data name="MoonlitConfidenceYoursOnly" xml:space="preserve">
+    <value>仅自定</value>
+  </data>
+  <data name="MoonlitConfidenceUnknownObtained" xml:space="preserve">
+    <value>获得状态未确认</value>
+  </data>
+  <data name="TabFlight" xml:space="preserve">
+    <value>飞行</value>
+  </data>
+  <data name="FlightNoData" xml:space="preserve">
+    <value>无法从游戏中读取风脉泉数据；飞行页为空。</value>
+  </data>
+  <data name="FlightNoZone" xml:space="preserve">
+    <value>请在左侧选择一个区域。</value>
+  </data>
+  <data name="FlightOfflineHint" xml:space="preserve">
+    <value>风脉泉的交感状态只能读取当前登录的角色；对于此角色，任务风脉泉按已完成的任务统计。</value>
+  </data>
+  <data name="FlightCurrentZoneTooltip" xml:space="preserve">
+    <value>你在这里</value>
+  </data>
+  <data name="FlightZoneTooltipFormat" xml:space="preserve">
+    <value>风脉泉已交感 {0} / {1} · 任务风脉泉已交感 {2} / {3}</value>
+  </data>
+  <data name="FlightZoneTooltipUnknownFormat" xml:space="preserve">
+    <value>风脉泉 {0} 个 · 按已完成任务统计，任务风脉泉 {1} / {2} · 交感状态只能读取当前登录的角色</value>
+  </data>
+  <data name="FlightHeaderUnknownFormat" xml:space="preserve">
+    <value>{0}的飞行：风脉泉 {1} 个</value>
+  </data>
+  <data name="FlightHeaderComplete" xml:space="preserve">
+    <value>此处可以飞行。</value>
+  </data>
+  <data name="FlightQuestCurrents" xml:space="preserve">
+    <value>任务风脉泉</value>
+  </data>
+  <data name="FlightColumnAttuned" xml:space="preserve">
+    <value>已交感</value>
+  </data>
+  <data name="FlightColumnQuest" xml:space="preserve">
+    <value>任务</value>
+  </data>
+  <data name="FlightColumnState" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="FlightColumnStatus" xml:space="preserve">
+    <value>情况</value>
+  </data>
+  <data name="FlightAttunedYes" xml:space="preserve">
+    <value>已交感</value>
+  </data>
+  <data name="FlightAttunedNo" xml:space="preserve">
+    <value>未交感：完成任务即可交感</value>
+  </data>
+  <data name="FlightAttunedUnknown" xml:space="preserve">
+    <value>未确认：交感状态只能读取当前登录的角色</value>
+  </data>
+  <data name="FlightQuestClickHint" xml:space="preserve">
+    <value>在详情面板中显示此任务的接受条件和路线</value>
+  </data>
+  <data name="FlightQuestFormat" xml:space="preserve">
+    <value>任务 {0}</value>
+  </data>
+  <data name="FlightFlag" xml:space="preserve">
+    <value>标点</value>
+  </data>
+  <data name="FlightFlagTooltip" xml:space="preserve">
+    <value>在地图上标出任务委托人</value>
+  </data>
+  <data name="FlightTeleport" xml:space="preserve">
+    <value>传送</value>
+  </data>
+  <data name="FlightFieldAllFormat" xml:space="preserve">
+    <value>野外风脉泉：{0} 个全部已交感</value>
+  </data>
+  <data name="FlightFieldUnknownFormat" xml:space="preserve">
+    <value>野外风脉泉：此区域 {0} 个 · 可使用以太罗盘（通用技能）寻找</value>
+  </data>
+  <data name="FlightFieldNone" xml:space="preserve">
+    <value>此区域没有野外风脉泉；完成上面的任务即可。</value>
+  </data>
+  <data name="FlightFieldTooltip" xml:space="preserve">
+    <value>野外风脉泉需要在野外亲自触碰才能交感。以太罗盘（技能与特性 › 通用）会指向最近的一个；Tsukimichi 不追踪其位置。</value>
+  </data>
+  <data name="ZoneNoCharacter" xml:space="preserve">
+    <value>尚未评估任何角色；请先登录。</value>
+  </data>
+  <data name="ZoneNoQuests" xml:space="preserve">
+    <value>此区域没有可开始的任务。</value>
+  </data>
+  <data name="WhichNoTarget" xml:space="preserve">
+    <value>请先选中一个 NPC。</value>
+  </data>
+  <data name="WhichNoQuestsFormat" xml:space="preserve">
+    <value>任务目录中没有由 {0} 发布的任务。</value>
+  </data>
+  <data name="WotsitQuestFormat" xml:space="preserve">
+    <value>任务：{0}</value>
+  </data>
+  <data name="WotsitRewardFormat" xml:space="preserve">
+    <value>奖励：{0}（{1}）</value>
+  </data>
+  <data name="TeleportToGiver" xml:space="preserve">
+    <value>传送到委托人附近（Lifestream）</value>
+  </data>
+  <data name="TeleportBusy" xml:space="preserve">
+    <value>Lifestream 正忙；请等待其完成。</value>
+  </data>
+  <data name="TeleportNoAetheryte" xml:space="preserve">
+    <value>委托人所在区域没有已知的以太之光。</value>
+  </data>
+  <data name="TeleportTooltipFormat" xml:space="preserve">
+    <value>传送到 {0}，即离委托人最近的以太之光</value>
+  </data>
+  <data name="MoonlitKindName.Item" xml:space="preserve">
+    <value>物品</value>
+  </data>
+  <data name="MoonlitKindName.OptionalItem" xml:space="preserve">
+    <value>可选物品</value>
+  </data>
+  <data name="MoonlitKindName.Emote" xml:space="preserve">
+    <value>情感动作</value>
+  </data>
+  <data name="MoonlitKindName.Action" xml:space="preserve">
+    <value>技能</value>
+  </data>
+  <data name="MoonlitKindName.GeneralAction" xml:space="preserve">
+    <value>通用技能</value>
+  </data>
+  <data name="MoonlitKindName.Instance" xml:space="preserve">
+    <value>副本</value>
+  </data>
+  <data name="MoonlitKindName.ClassJob" xml:space="preserve">
+    <value>职业</value>
+  </data>
+  <data name="MoonlitKindName.Other" xml:space="preserve">
+    <value>其他</value>
+  </data>
+  <data name="MoonlitKindName.ArtifactGear" xml:space="preserve">
+    <value>传奇武器与特殊武器</value>
+  </data>
+  <data name="MoonlitKindName.Mount" xml:space="preserve">
+    <value>坐骑</value>
+  </data>
+  <data name="MoonlitKindName.Minion" xml:space="preserve">
+    <value>宠物</value>
+  </data>
+  <data name="MoonlitKindName.Orchestrion" xml:space="preserve">
+    <value>乐谱</value>
+  </data>
+  <data name="MoonlitKindName.TripleTriadCard" xml:space="preserve">
+    <value>九宫幻卡</value>
+  </data>
+  <data name="MoonlitKindName.Ornament" xml:space="preserve">
+    <value>时尚配饰</value>
+  </data>
+  <data name="MoonlitKindName.Barding" xml:space="preserve">
+    <value>鸟甲</value>
+  </data>
+  <data name="MoonlitKindName.Hairstyle" xml:space="preserve">
+    <value>发型</value>
+  </data>
+  <data name="MoonlitKindName.AetherCurrent" xml:space="preserve">
+    <value>风脉泉</value>
+  </data>
+  <data name="MoonlitKindName.BlueMageSpell" xml:space="preserve">
+    <value>青魔法</value>
+  </data>
+  <data name="MoonlitKindName.Trait" xml:space="preserve">
+    <value>特性</value>
+  </data>
+  <data name="MoonlitKindName.Achievement" xml:space="preserve">
+    <value>成就</value>
+  </data>
+  <data name="MoonlitKindName.Title" xml:space="preserve">
+    <value>称号</value>
+  </data>
+  <data name="MoonlitKindName.DutyUnlock" xml:space="preserve">
+    <value>副本解锁</value>
+  </data>
+  <data name="MoonlitKindName.SystemUnlock" xml:space="preserve">
+    <value>系统解锁</value>
+  </data>
+  <data name="CharactersNoneStored" xml:space="preserve">
+    <value>尚未保存任何角色。登录一次即可记录。</value>
+  </data>
+  <data name="CharactersNoneViewed" xml:space="preserve">
+    <value>没有角色。请登录，或在左侧选择一个已保存的角色。</value>
+  </data>
+  <data name="CharactersLive" xml:space="preserve">
+    <value>实时</value>
+  </data>
+  <data name="CharactersSnapshotFormat" xml:space="preserve">
+    <value>快照记录于 {0}（{1}）</value>
+  </data>
+  <data name="CharactersCompletedFormat" xml:space="preserve">
+    <value>已完成 {0} 个任务</value>
+  </data>
+  <data name="CharactersCompletedOneFormat" xml:space="preserve">
+    <value>已完成 {0} 个任务</value>
+  </data>
+  <data name="CharactersAcceptedFormat" xml:space="preserve">
+    <value>进行中 {0} 个</value>
+  </data>
+  <data name="CharactersExport" xml:space="preserve">
+    <value>导出 JSON…</value>
+  </data>
+  <data name="CharactersExportedFormat" xml:space="preserve">
+    <value>已导出到 {0}</value>
+  </data>
+  <data name="CharactersExportFailedFormat" xml:space="preserve">
+    <value>导出失败：{0}</value>
+  </data>
+  <data name="CharactersForget" xml:space="preserve">
+    <value>删除此角色</value>
+  </data>
+  <data name="CharactersForgetLiveHint" xml:space="preserve">
+    <value>当前登录的角色会在下次变化时重新记录；请先登出。</value>
+  </data>
+  <data name="CharactersForgetPopup" xml:space="preserve">
+    <value>删除角色###TsukimichiForgetCharacter</value>
+  </data>
+  <data name="CharactersForgetQuestionFormat" xml:space="preserve">
+    <value>要删除 {0} 吗？已保存的快照会被删除。游戏内不会有任何改动。</value>
+  </data>
+  <data name="CharactersForgetConfirm" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="CharactersCancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="CharactersJobs" xml:space="preserve">
+    <value>职业等级</value>
+  </data>
+  <data name="CharactersNoJobs" xml:space="preserve">
+    <value>没有记录职业等级。</value>
+  </data>
+  <data name="CharactersColumnJob" xml:space="preserve">
+    <value>职业</value>
+  </data>
+  <data name="CharactersColumnLevel" xml:space="preserve">
+    <value>等级</value>
+  </data>
+  <data name="CharactersGrandCompany" xml:space="preserve">
+    <value>大国防联军</value>
+  </data>
+  <data name="CharactersNoGrandCompany" xml:space="preserve">
+    <value>未加入大国防联军</value>
+  </data>
+  <data name="CharactersGcRankFormat" xml:space="preserve">
+    <value>{0} · 军衔 {1}</value>
+  </data>
+  <data name="CharactersTribes" xml:space="preserve">
+    <value>友好部族</value>
+  </data>
+  <data name="CharactersNoTribes" xml:space="preserve">
+    <value>没有记录友好部族的友好关系。</value>
+  </data>
+  <data name="CharactersColumnTribe" xml:space="preserve">
+    <value>部族</value>
+  </data>
+  <data name="CharactersColumnRank" xml:space="preserve">
+    <value>友好度等级</value>
+  </data>
+  <data name="CharactersColumnReputation" xml:space="preserve">
+    <value>友好度</value>
+  </data>
+  <data name="CharactersAllowancesFormat" xml:space="preserve">
+    <value>剩余次数：友好部族 {0}，理符 {1}</value>
+  </data>
+  <data name="CharactersAccountView" xml:space="preserve">
+    <value>账号总览</value>
+  </data>
+  <data name="CharactersAccountNoQuest" xml:space="preserve">
+    <value>在任务日志中选择一个任务，即可查看所有角色的该任务状态。</value>
+  </data>
+  <data name="CharactersAccountUnknownQuest" xml:space="preserve">
+    <value>所选任务不在任务目录中。</value>
+  </data>
+  <data name="CharactersColumnCharacter" xml:space="preserve">
+    <value>角色</value>
+  </data>
+  <data name="CharactersColumnState" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="CharactersColumnStatus" xml:space="preserve">
+    <value>情况</value>
+  </data>
+  <data name="CharactersSnapshotUnreadable" xml:space="preserve">
+    <value>快照无法读取</value>
+  </data>
+  <data name="CharactersWorldFormat" xml:space="preserve">
+    <value>服务器 {0}</value>
+  </data>
+  <data name="CharactersJobFormat" xml:space="preserve">
+    <value>职业 {0}</value>
+  </data>
+  <data name="CharactersTribeFormat" xml:space="preserve">
+    <value>部族 {0}</value>
+  </data>
+  <data name="CharactersSectionCompletion" xml:space="preserve">
+    <value>按任务日志分类统计完成度</value>
+  </data>
+  <data name="CharactersNoSections" xml:space="preserve">
+    <value>任务目录建立、并评估了角色后，会显示分类统计。</value>
+  </data>
+  <data name="CharactersAllQuests" xml:space="preserve">
+    <value>全部任务</value>
+  </data>
+  <data name="CharactersSectionFormat" xml:space="preserve">
+    <value>分类 {0}</value>
+  </data>
+  <data name="CharactersColumnSection" xml:space="preserve">
+    <value>分类</value>
+  </data>
+  <data name="CharactersColumnDone" xml:space="preserve">
+    <value>已完成</value>
+  </data>
+  <data name="CharactersMoonlitSummary" xml:space="preserve">
+    <value>月光珍藏</value>
+  </data>
+  <data name="CharactersMoonlitUnavailable" xml:space="preserve">
+    <value>奖励数据不可用。</value>
+  </data>
+  <data name="CharactersColumnKind" xml:space="preserve">
+    <value>种类</value>
+  </data>
+  <data name="CharactersColumnObtained" xml:space="preserve">
+    <value>已获得</value>
+  </data>
+  <data name="CharactersPinned" xml:space="preserve">
+    <value>置顶的任务</value>
+  </data>
+  <data name="CharactersNoPins" xml:space="preserve">
+    <value>没有置顶的任务。可在任务列表的右键菜单中置顶。</value>
+  </data>
+  <data name="CharactersColumnQuest" xml:space="preserve">
+    <value>任务</value>
+  </data>
+  <data name="CharactersRecent" xml:space="preserve">
+    <value>最近动态</value>
+  </data>
+  <data name="CharactersRecentNeedsLive" xml:space="preserve">
+    <value>只记录当前登录角色的动态。</value>
+  </data>
+  <data name="CharactersNoRecent" xml:space="preserve">
+    <value>本次登录尚无动态。提交或接受任务后会显示在这里。</value>
+  </data>
+  <data name="CharactersColumnTime" xml:space="preserve">
+    <value>时间</value>
+  </data>
+  <data name="CharactersColumnEvent" xml:space="preserve">
+    <value>事件</value>
+  </data>
+  <data name="CharactersEventName.Completed" xml:space="preserve">
+    <value>已完成</value>
+  </data>
+  <data name="CharactersEventName.Accepted" xml:space="preserve">
+    <value>已接受</value>
+  </data>
+  <data name="CharactersEventName.Abandoned" xml:space="preserve">
+    <value>已放弃</value>
+  </data>
+  <data name="CharactersEventName.NewlyAvailable" xml:space="preserve">
+    <value>新开放</value>
+  </data>
+  <data name="CharactersJobGroupName.Tank" xml:space="preserve">
+    <value>防护职业</value>
+  </data>
+  <data name="CharactersJobGroupName.Healer" xml:space="preserve">
+    <value>治疗职业</value>
+  </data>
+  <data name="CharactersJobGroupName.Melee" xml:space="preserve">
+    <value>近战职业</value>
+  </data>
+  <data name="CharactersJobGroupName.Ranged" xml:space="preserve">
+    <value>远程物理职业</value>
+  </data>
+  <data name="CharactersJobGroupName.Caster" xml:space="preserve">
+    <value>远程魔法职业</value>
+  </data>
+  <data name="CharactersJobGroupName.Crafter" xml:space="preserve">
+    <value>能工巧匠</value>
+  </data>
+  <data name="CharactersJobGroupName.Gatherer" xml:space="preserve">
+    <value>大地使者</value>
+  </data>
+  <data name="CharactersJobGroupName.Default" xml:space="preserve">
+    <value>其他</value>
+  </data>
+  <data name="ConfigSectionPolling" xml:space="preserve">
+    <value>刷新</value>
+  </data>
+  <data name="ConfigWindowTitle" xml:space="preserve">
+    <value>Tsukimichi 设置###TsukimichiConfig</value>
+  </data>
+  <data name="UnknownError" xml:space="preserve">
+    <value>未知错误</value>
+  </data>
+  <data name="ConfigPollInterval" xml:space="preserve">
+    <value>刷新频率</value>
+  </data>
+  <data name="ConfigPollIntervalHint" xml:space="preserve">
+    <value>重新读取角色信息的频率。1 秒就足够了。</value>
+  </data>
+  <data name="ConfigSectionNotices" xml:space="preserve">
+    <value>聊天栏提示</value>
+  </data>
+  <data name="ConfigChatNotice" xml:space="preserve">
+    <value>新开放的任务</value>
+  </data>
+  <data name="ConfigIncludeMsq" xml:space="preserve">
+    <value>包含主线任务</value>
+  </data>
+  <data name="ConfigSectionJournal" xml:space="preserve">
+    <value>任务日志</value>
+  </data>
+  <data name="ConfigShowUnlisted" xml:space="preserve">
+    <value>已移除的任务</value>
+  </data>
+  <data name="ConfigShowUnlistedHint" xml:space="preserve">
+    <value>显示“已从游戏中移除”节点，列出后续版本删除的任务。这些任务不计入统计。</value>
+  </data>
+  <data name="ConfigJournalFiling" xml:space="preserve">
+    <value>隐藏任务的归类</value>
+  </data>
+  <data name="ConfigJournalFilingRefiled" xml:space="preserve">
+    <value>归类</value>
+  </data>
+  <data name="ConfigJournalFilingLegacy" xml:space="preserve">
+    <value>旧版</value>
+  </data>
+  <data name="ConfigJournalFilingHint" xml:space="preserve">
+    <value>职业入门任务和隐藏的任务线步骤：归入各自分类，或统一放在一处。会重建列表。</value>
+  </data>
+  <data name="ConfigSectionIntegrations" xml:space="preserve">
+    <value>插件联动</value>
+  </data>
+  <data name="ConfigWotsitIntegration" xml:space="preserve">
+    <value>在 Wotsit 搜索中显示任务</value>
+  </data>
+  <data name="ConfigWotsitIntegrationHint" xml:space="preserve">
+    <value>每个任务和月光奖励都会成为 Wotsit 条目。需要安装 Wotsit。</value>
+  </data>
+  <data name="ConfigNpcContextMenu" xml:space="preserve">
+    <value>NPC 菜单项</value>
+  </data>
+  <data name="ConfigNpcContextMenuHint" xml:space="preserve">
+    <value>在任务委托人的目标菜单中添加“此处的任务”。</value>
+  </data>
+  <data name="WhyNoSelection" xml:space="preserve">
+    <value>请先选择一个任务，或指定任务名：/tsuki why &lt;任务名&gt;</value>
+  </data>
+  <data name="WhyGiverIn" xml:space="preserve">
+    <value> 位于 </value>
+  </data>
+  <data name="ConfigSectionData" xml:space="preserve">
+    <value>你的数据</value>
+  </data>
+  <data name="ConfigDataRetention" xml:space="preserve">
+    <value>每个角色一份快照、你的置顶和你的判定，保存在插件配置文件夹中。</value>
+  </data>
+  <data name="ConfigDeleteAll" xml:space="preserve">
+    <value>删除 Tsukimichi 的全部数据</value>
+  </data>
+  <data name="ConfigDeleteStep1Popup" xml:space="preserve">
+    <value>删除全部数据###TsukimichiDeleteAll1</value>
+  </data>
+  <data name="ConfigDeleteStep1Text" xml:space="preserve">
+    <value>所有角色快照、置顶和判定都会被删除。设置会保留。</value>
+  </data>
+  <data name="ConfigDeleteContinue" xml:space="preserve">
+    <value>继续</value>
+  </data>
+  <data name="ConfigDeleteStep2Popup" xml:space="preserve">
+    <value>确认删除###TsukimichiDeleteAll2</value>
+  </data>
+  <data name="ConfigDeleteStep2Text" xml:space="preserve">
+    <value>此操作无法撤销。确定全部删除吗？</value>
+  </data>
+  <data name="ConfigDeleteConfirm" xml:space="preserve">
+    <value>全部删除</value>
+  </data>
+  <data name="ConfigDeleteDone" xml:space="preserve">
+    <value>已删除 Tsukimichi 的全部数据。</value>
+  </data>
+  <data name="ConfigCancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="ConfigVerdictsHeaderFormat" xml:space="preserve">
+    <value>你的月光判定（{0}）</value>
+  </data>
+  <data name="ConfigVerdictsNone" xml:space="preserve">
+    <value>尚无判定。可在任务的详情面板中标记，或在月光列表的行中隐藏。</value>
+  </data>
+  <data name="ConfigVerdictsUnavailable" xml:space="preserve">
+    <value>月光面板加载后会列出判定。</value>
+  </data>
+  <data name="ConfigVerdictColumnQuest" xml:space="preserve">
+    <value>任务</value>
+  </data>
+  <data name="ConfigVerdictColumnVerdict" xml:space="preserve">
+    <value>判定</value>
+  </data>
+  <data name="ConfigVerdictColumnNote" xml:space="preserve">
+    <value>备注</value>
+  </data>
+  <data name="ConfigVerdictColumnDate" xml:space="preserve">
+    <value>日期</value>
+  </data>
+  <data name="ConfigVerdictUnique" xml:space="preserve">
+    <value>独有</value>
+  </data>
+  <data name="ConfigVerdictNotUnique" xml:space="preserve">
+    <value>非独有</value>
+  </data>
+  <data name="ConfigVerdictRestore" xml:space="preserve">
+    <value>恢复</value>
+  </data>
+  <data name="ConfigVerdictRestoreTooltip" xml:space="preserve">
+    <value>删除此判定；重新使用内置的奖励数据</value>
+  </data>
+  <data name="ConfigVerdictRestoreAll" xml:space="preserve">
+    <value>全部恢复</value>
+  </data>
+  <data name="ConfigVerdictRestoreAllTooltip" xml:space="preserve">
+    <value>删除所有判定；重新使用内置的奖励数据</value>
+  </data>
+  <data name="ConfigSectionAbout" xml:space="preserve">
+    <value>关于</value>
+  </data>
+  <data name="ConfigPluginVersionFormat" xml:space="preserve">
+    <value>Tsukimichi {0}</value>
+  </data>
+  <data name="ConfigCuratedFormat" xml:space="preserve">
+    <value>人工整理数据：系统解锁 {0} 条，副本解锁 {1} 条，解锁任务 {2} 条，节日活动 {3} 个</value>
+  </data>
+  <data name="ConfigDataStampTooltip" xml:space="preserve">
+    <value>奖励数据生成时所用的游戏版本、条目数量与生成时间，以及人工整理数据的修订版本。每个诊断信息块中都有相同的标记。</value>
+  </data>
+  <data name="ConfigCatalogFormat" xml:space="preserve">
+    <value>任务列表：{0} 个任务，{1}</value>
+  </data>
+  <data name="ConfigCatalogLoading" xml:space="preserve">
+    <value>任务列表：加载中</value>
+  </data>
+  <data name="ConfigCatalogUnavailableFormat" xml:space="preserve">
+    <value>任务列表不可用：{0}</value>
+  </data>
+  <data name="ConfigSectionDisplay" xml:space="preserve">
+    <value>显示</value>
+  </data>
+  <data name="ConfigUiScale" xml:space="preserve">
+    <value>窗口缩放</value>
+  </data>
+  <data name="ConfigUiScaleHint" xml:space="preserve">
+    <value>所有 Tsukimichi 窗口的间距和文字大小。拖动时即时生效。</value>
+  </data>
+  <data name="ConfigIconScale" xml:space="preserve">
+    <value>图标大小</value>
+  </data>
+  <data name="ConfigIconScaleHint" xml:space="preserve">
+    <value>月相、奖励图标和工具栏按钮。</value>
+  </data>
+  <data name="ConfigReduceMotion" xml:space="preserve">
+    <value>减少动画</value>
+  </data>
+  <data name="ConfigFollowDalamudColours" xml:space="preserve">
+    <value>卫月配色</value>
+  </data>
+  <data name="ConfigFollowDalamudColoursHint" xml:space="preserve">
+    <value>使用卫月（Dalamud）主题的配色绘制窗口，而不是夜空配色。</value>
+  </data>
+  <data name="ConfigGlyphPalette" xml:space="preserve">
+    <value>月相配色</value>
+  </data>
+  <data name="ConfigGlyphPaletteStandard" xml:space="preserve">
+    <value>标准</value>
+  </data>
+  <data name="ConfigGlyphPaletteHighContrast" xml:space="preserve">
+    <value>高对比度</value>
+  </data>
+  <data name="ConfigGlyphPaletteHint" xml:space="preserve">
+    <value>高对比度会为每个月相加上标记，不靠颜色也能分辨状态。</value>
+  </data>
+  <data name="ConfigDensity" xml:space="preserve">
+    <value>行高</value>
+  </data>
+  <data name="ConfigDensityComfortable" xml:space="preserve">
+    <value>宽松</value>
+  </data>
+  <data name="ConfigDensityDense" xml:space="preserve">
+    <value>紧凑</value>
+  </data>
+  <data name="ConfigDensityHint" xml:space="preserve">
+    <value>任务列表的行高。树状目录保持原样。</value>
+  </data>
+  <data name="ConfigLanguage" xml:space="preserve">
+    <value>插件语言</value>
+  </data>
+  <data name="ConfigLanguageFollowFormat" xml:space="preserve">
+    <value>跟随卫月（{0}）</value>
+  </data>
+  <data name="ConfigLanguageEnglish" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="ConfigLanguagePseudo" xml:space="preserve">
+    <value>伪语言（布局检查）</value>
+  </data>
+  <data name="ConfigLanguageHint" xml:space="preserve">
+    <value>Tsukimichi 自身的文本在有翻译时跟随卫月的语言（卫月设置 › 常规 › 语言），否则使用英语。任务、物品、NPC 和地名始终以游戏客户端的语言显示。</value>
+  </data>
+  <data name="ConfigLanguageDraftFormat" xml:space="preserve">
+    <value>{0}翻译为草稿：已翻译 {1}% 的文本，欢迎指正（见 GitHub 上的 CONTRIBUTING.md › Translations）。</value>
+  </data>
+  <data name="ConfigLanguageNotLoaded" xml:space="preserve">
+    <value>此语言的资源文件未能加载，因此显示英语。重新安装插件通常可以解决。</value>
+  </data>
+  <data name="ConfigSectionHelp" xml:space="preserve">
+    <value>导览</value>
+  </data>
+  <data name="ConfigShowHelp" xml:space="preserve">
+    <value>显示帮助</value>
+  </data>
+  <data name="ConfigStartTutorial" xml:space="preserve">
+    <value>开始导览</value>
+  </data>
+  <data name="ConfigOfferTutorial" xml:space="preserve">
+    <value>提供导览</value>
+  </data>
+  <data name="ConfigOfferTutorialHint" xml:space="preserve">
+    <value>下次打开主窗口时显示导览的欢迎卡片。</value>
+  </data>
+  <data name="ConfigPollTimingNone" xml:space="preserve">
+    <value>尚未刷新</value>
+  </data>
+  <data name="ConfigPollTimingFormat" xml:space="preserve">
+    <value>上次刷新：{0:0.00} ms · 平均 {1:0.00} ms · 共 {2:N0} 次</value>
+  </data>
+  <data name="ConfigPollCostFormat" xml:space="preserve">
+    <value>每次刷新约耗时 {0:0.0} ms；默认 1 秒，可放心使用。</value>
+  </data>
+  <data name="ConfigPollCostUnknown" xml:space="preserve">
+    <value>每次刷新耗时几毫秒；默认 1 秒，可放心使用。</value>
+  </data>
+  <data name="WhatsNew.Close" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="Help.WindowTitle" xml:space="preserve">
+    <value>Tsukimichi 帮助###TsukimichiHelp</value>
+  </data>
+  <data name="Help.SearchHint" xml:space="preserve">
+    <value>搜索帮助</value>
+  </data>
+  <data name="Help.NoTopicMatches" xml:space="preserve">
+    <value>没有匹配的主题。</value>
+  </data>
+  <data name="Help.TryIt" xml:space="preserve">
+    <value>试一试</value>
+  </data>
+  <data name="Help.OpenSettings" xml:space="preserve">
+    <value>打开设置</value>
+  </data>
+  <data name="Help.ShownBy" xml:space="preserve">
+    <value>显示位置</value>
+  </data>
+  <data name="Help.TopicName.QuickStart" xml:space="preserve">
+    <value>快速入门</value>
+  </data>
+  <data name="Help.TopicName.MoonPhases" xml:space="preserve">
+    <value>月相</value>
+  </data>
+  <data name="Help.TopicName.Filters" xml:space="preserve">
+    <value>筛选与标签</value>
+  </data>
+  <data name="Help.TopicName.ReadingAQuest" xml:space="preserve">
+    <value>查看任务</value>
+  </data>
+  <data name="Help.TopicName.Moonlit" xml:space="preserve">
+    <value>月光珍藏</value>
+  </data>
+  <data name="Help.TopicName.Characters" xml:space="preserve">
+    <value>角色与快照</value>
+  </data>
+  <data name="Help.TopicName.Flight" xml:space="preserve">
+    <value>飞行与附近</value>
+  </data>
+  <data name="Help.TopicName.Plan" xml:space="preserve">
+    <value>我的蓝加号</value>
+  </data>
+  <data name="Help.TopicName.Commands" xml:space="preserve">
+    <value>命令</value>
+  </data>
+  <data name="Help.TopicName.CountsDiffer" xml:space="preserve">
+    <value>为何统计与任务日志不同</value>
+  </data>
+  <data name="Help.TopicName.KnownQuirks" xml:space="preserve">
+    <value>已知问题</value>
+  </data>
+  <data name="Help.TopicName.Spoilers" xml:space="preserve">
+    <value>剧透</value>
+  </data>
+  <data name="Help.TopicName.Tips" xml:space="preserve">
+    <value>小技巧</value>
+  </data>
+  <data name="Help.TopicLede.QuickStart" xml:space="preserve">
+    <value>从空白窗口到今晚的计划。</value>
+  </data>
+  <data name="Help.TopicLede.MoonPhases" xml:space="preserve">
+    <value>任务状态用月相表示；八种图形不需文字即可传达含义。</value>
+  </data>
+  <data name="Help.TopicLede.Filters" xml:space="preserve">
+    <value>缩小列表范围，查看是什么在缩小范围，一键清除。</value>
+  </data>
+  <data name="Help.TopicLede.ReadingAQuest" xml:space="preserve">
+    <value>详情面板告诉你任务卡在哪里、由什么引出、会开启什么。</value>
+  </data>
+  <data name="Help.TopicLede.Moonlit" xml:space="preserve">
+    <value>无其他获取途径的奖励，以及插件对每一项的把握程度。</value>
+  </data>
+  <data name="Help.TopicLede.Characters" xml:space="preserve">
+    <value>每个角色一份快照，即使登出也能纵览整个账号。</value>
+  </data>
+  <data name="Help.TopicLede.Flight" xml:space="preserve">
+    <value>哪些任务挡在你和飞行之间，以及当前所在地可以开始什么。</value>
+  </data>
+  <data name="Help.TopicLede.Plan" xml:space="preserve">
+    <value>你剩下的所有蓝加号解锁任务，按剧情到达的顺序排列。</value>
+  </data>
+  <data name="Help.TopicLede.Commands" xml:space="preserve">
+    <value>聊天命令能做的一切。</value>
+  </data>
+  <data name="Help.TopicLede.CountsDiffer" xml:space="preserve">
+    <value>此处的已完成/总数与游戏任务日志或维基上的数字不同的四个原因。</value>
+  </data>
+  <data name="Help.TopicLede.KnownQuirks" xml:space="preserve">
+    <value>插件有意不同或暂时无法得知的情况，无需报告。</value>
+  </data>
+  <data name="Help.TopicLede.Spoilers" xml:space="preserve">
+    <value>防剧透遮罩会隐藏你尚未到达的剧情，默认开启。</value>
+  </data>
+  <data name="Help.TopicLede.Tips" xml:space="preserve">
+    <value>让查阅任务目录更快的小习惯。</value>
+  </data>
+  <data name="Help.StepOpenTitle" xml:space="preserve">
+    <value>打开窗口</value>
+  </data>
+  <data name="Help.StepOpenBody" xml:space="preserve">
+    <value>输入 /tsukimichi 或 /tsuki，或在插件列表中选择 Tsukimichi。标签页沿左边缘排列在任务日志树旁，任务列表位于中间，详情面板位于右侧。</value>
+  </data>
+  <data name="Help.StepFindTitle" xml:space="preserve">
+    <value>找到现在能做的事</value>
+  </data>
+  <data name="Help.StepFindBody" xml:space="preserve">
+    <value>按任务、奖励或 ID 搜索（Ctrl+F），或在工具栏选择快速视图：解锁、适合等级、停滞、剧情支线或豆芽模式。选择“全部”即可关闭视图。</value>
+  </data>
+  <data name="Help.StepFiltersTitle" xml:space="preserve">
+    <value>用筛选条件缩小范围</value>
+  </data>
+  <data name="Help.StepFiltersBody" xml:space="preserve">
+    <value>“筛选”会在树状目录上方打开抽屉；按钮上的数字表示正在缩小列表的筛选条件数量。每个条件都会以标签显示在列表上方的一行中，列表标题显示树状目录的范围，并带有 × 用于清除；点击标签即可清除。</value>
+  </data>
+  <data name="Help.StepReadTitle" xml:space="preserve">
+    <value>查看任务为何被锁定</value>
+  </data>
+  <data name="Help.StepReadBody" xml:space="preserve">
+    <value>选择一行：详情面板会列出所有接受条件，并标出卡住你的那一项，“情况”列用一句话说明。月亮的形状就是其状态。</value>
+  </data>
+  <data name="Help.StepMoonlitTitle" xml:space="preserve">
+    <value>寻找月光珍藏</value>
+  </data>
+  <data name="Help.StepMoonlitBody" xml:space="preserve">
+    <value>“月光”页列出奖励无其他获取途径的任务，按种类分组，并显示你是否已拥有。</value>
+  </data>
+  <data name="Help.StepCharactersTitle" xml:space="preserve">
+    <value>浏览其他角色</value>
+  </data>
+  <data name="Help.StepCharactersBody" xml:space="preserve">
+    <value>“角色”页为每个角色保存一份快照。选择一个角色，即可以该角色的身份浏览整个任务目录，并查看其进度面板。</value>
+  </data>
+  <data name="Help.StepFlightTitle" xml:space="preserve">
+    <value>解锁飞行</value>
+  </data>
+  <data name="Help.StepFlightBody" xml:space="preserve">
+    <value>“飞行”页列出所有可飞行的区域。选择一个区域，即可查看其任务风脉泉、卡住每一个的任务以及下一个要去飞行的地方。</value>
+  </data>
+  <data name="Help.StepPlanTitle" xml:space="preserve">
+    <value>清完功能解锁任务</value>
+  </data>
+  <data name="Help.StepPlanBody" xml:space="preserve">
+    <value>“我的蓝加号”页按资料片和区域列出你剩下的所有蓝加号解锁任务，并注明每个任务解锁的内容。可以复制为清单，或将某个资料片置顶到待办悬浮窗。</value>
+  </data>
+  <data name="Help.StepTourTitle" xml:space="preserve">
+    <value>开始导览</value>
+  </data>
+  <data name="Help.StepTourBody" xml:space="preserve">
+    <value>导览分为“查找”“阅读”“进阶”三个简短章节，每一步都指向真实的窗口。可在卡片上跳转章节；Enter 前进，Esc 关闭。</value>
+  </data>
+  <data name="Help.QuickStartTip" xml:space="preserve">
+    <value>选择任意一行，即可在详情面板中查看其接受条件、路线和委托人。右键点击一行可置顶、地图标点和打开任务日志。</value>
+  </data>
+  <data name="Help.QuickStartSettingsTip" xml:space="preserve">
+    <value>文字太小？设置 › 常规 中可以调整窗口缩放、文字大小和图标大小。</value>
+  </data>
+  <data name="Help.PhaseCompletedMeaning" xml:space="preserve">
+    <value>此角色已提交。</value>
+  </data>
+  <data name="Help.PhaseAcceptedMeaning" xml:space="preserve">
+    <value>目前在任务日志中；详情面板会显示所处步骤。</value>
+  </data>
+  <data name="Help.PhaseReadyMeaning" xml:space="preserve">
+    <value>当前职业已满足所有条件；去接吧。</value>
+  </data>
+  <data name="Help.PhaseReadyOtherJobMeaning" xml:space="preserve">
+    <value>其他职业已满足条件；详情面板会写明是哪个职业。</value>
+  </data>
+  <data name="Help.PhaseDoneThisCycleMeaning" xml:space="preserve">
+    <value>可重复任务在上次重置后已经提交：每日任务显示“今日已完成”，每周任务显示“本周已完成”。</value>
+  </data>
+  <data name="Help.PhaseBlockedMeaning" xml:space="preserve">
+    <value>有条件未满足；“情况”列用一句话写明。</value>
+  </data>
+  <data name="Help.PhaseForeclosedMeaning" xml:space="preserve">
+    <value>已永久无法接受，通常是因为在其他任务中做出的选择；“情况”列写明原因。</value>
+  </data>
+  <data name="Help.PhaseUnknownMeaning" xml:space="preserve">
+    <value>未评估：没有快照，或插件无法读取此角色的相关数据。</value>
+  </data>
+  <data name="Help.ChipHideCompletedOff" xml:space="preserve">
+    <value>隐藏已完成：关</value>
+  </data>
+  <data name="Help.ChipAvailableNow" xml:space="preserve">
+    <value>当前可做</value>
+  </data>
+  <data name="Help.ChipAvailableNowOff" xml:space="preserve">
+    <value>当前可做：关</value>
+  </data>
+  <data name="Help.ChipNotInTotals" xml:space="preserve">
+    <value>不计入总数</value>
+  </data>
+  <data name="Help.ChipStateFormat" xml:space="preserve">
+    <value>状态：{0}</value>
+  </data>
+  <data name="Help.HighContrastLegendNote" xml:space="preserve">
+    <value>正在显示高对比度图形（设置 › 主题 › 高对比度）：每个月亮除了形状外还带有标记，形状相同的状态在亮度上也明显不同。</value>
+  </data>
+  <data name="Help.StripeTitle" xml:space="preserve">
+    <value>列表的状态条</value>
+  </data>
+  <data name="Help.StripeBody" xml:space="preserve">
+    <value>任务列表每一行左边缘的细条会以花纹重复该行的状态，因此不靠颜色也能分辨：无论是黑白直播画面、色彩滤镜还是色觉障碍。将鼠标悬停在条上可查看状态和花纹名称。</value>
+  </data>
+  <data name="Help.FillingTitle" xml:space="preserve">
+    <value>光环</value>
+  </data>
+  <data name="Help.FillingBody" xml:space="preserve">
+    <value>树状目录节点、月光种类、飞行区域和角色面板会显示一个圆环，按完成比例从顶部顺时针填充，中间的小月亮也随之盈满。哪怕只完成一个任务也会显示一个金点，只有全部完成时圆环才会闭合。圆环较小时，数字显示在旁边。无法接受的任务不计入总数。</value>
+  </data>
+  <data name="Help.FilterCardTitles.0" xml:space="preserve">
+    <value>隐藏已完成</value>
+  </data>
+  <data name="Help.FilterCardTitles.1" xml:space="preserve">
+    <value>当前可做</value>
+  </data>
+  <data name="Help.FilterCardTitles.2" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="Help.FilterCardTitles.3" xml:space="preserve">
+    <value>更多筛选</value>
+  </data>
+  <data name="Help.FilterCardTitles.4" xml:space="preserve">
+    <value>快速视图</value>
+  </data>
+  <data name="Help.FilterCardTitles.5" xml:space="preserve">
+    <value>标签</value>
+  </data>
+  <data name="Help.FilterCardTitles.6" xml:space="preserve">
+    <value>没有匹配项</value>
+  </data>
+  <data name="Help.FilterCardBodies.0" xml:space="preserve">
+    <value>去掉已完成和无法接受的任务。可按分类单独设置，例如除主线任务外全部隐藏已完成。</value>
+  </data>
+  <data name="Help.FilterCardBodies.1" xml:space="preserve">
+    <value>只保留可接受、其他职业可接和进行中的任务：也就是你现在能动手的任务。同样支持按分类单独设置。</value>
+  </data>
+  <data name="Help.FilterCardBodies.2" xml:space="preserve">
+    <value>以复选框列出全部八种月相，便于精细控制。取消勾选某个月相即可隐藏相应任务。</value>
+  </data>
+  <data name="Help.FilterCardBodies.3" xml:space="preserve">
+    <value>资料片、实装版本（任务所属的版本系列：7.5x 包括 7.5、7.51、7.55 等，新版本在前）、等级范围、职业类别、奖励种类（每种三态）、可重复、进行中的季节活动、仅置顶和仅已放弃可以进一步缩小列表；包含已移除则会扩大到游戏已删除的任务。</value>
+  </data>
+  <data name="Help.FilterCardBodies.4" xml:space="preserve">
+    <value>工具栏上的一键视图，最前面的“全部”用于关闭视图：解锁、适合等级、停滞、剧情支线和豆芽模式；“停滞”等待的天数在筛选面板中设置。“解锁”会把最新版本系列的解锁任务（“7.5x 新增”：7.5、7.51、7.55 等）放在金线上方；详情面板会写明任意任务的实装版本（“实装于 7.5”）。“剧情支线”按区域列出带有任务日志插图、讲述小故事的支线任务，每段小故事按游玩顺序排列；在任何视图中，名称后的书本图标都会标出这些任务，其提示会说明属于哪段故事以及进行到哪里（“第 3 个，共 9 个”）。详情面板会以“剧情：&lt;第一个任务&gt; · 已完成 3/9 · 下一个：…”显示故事进度。开启区域剧情线的蓝加号风脉泉任务也包括在内；其他蓝加号解锁任务（副本、系统、职业）则不包括。</value>
+  </data>
+  <data name="Help.FilterCardBodies.5" xml:space="preserve">
+    <value>筛选条件缩小列表时，列表上方会出现一行标签，每个条件一个，数量即“筛选”按钮上的数字；放不下时，“+N”会列出其余部分。点击标签即可清除；“重置”会清除全部条件和搜索。树状目录的范围显示在列表标题中，带有 × 可清除。</value>
+  </data>
+  <data name="Help.FilterCardBodies.6" xml:space="preserve">
+    <value>列表为空时，会以标签列出造成这种情况的筛选条件：点击其中一个只清除该条件，或点击“重置筛选”全部清除。</value>
+  </data>
+  <data name="Help.FiltersTip" xml:space="preserve">
+    <value>筛选条件、排序和当前查看的角色会在下次使用时保留。</value>
+  </data>
+  <data name="Help.QuestCardTitles.0" xml:space="preserve">
+    <value>接受条件</value>
+  </data>
+  <data name="Help.QuestCardTitles.1" xml:space="preserve">
+    <value>路线</value>
+  </data>
+  <data name="Help.QuestCardTitles.2" xml:space="preserve">
+    <value>后续解锁</value>
+  </data>
+  <data name="Help.QuestCardTitles.3" xml:space="preserve">
+    <value>操作栏</value>
+  </data>
+  <data name="Help.QuestCardTitles.4" xml:space="preserve">
+    <value>数据来源</value>
+  </data>
+  <data name="Help.QuestCardTitles.5" xml:space="preserve">
+    <value>任务日志</value>
+  </data>
+  <data name="Help.QuestCardBodies.0" xml:space="preserve">
+    <value>任务插图下方的第一张卡片：列出每个接受条件并标注 ✓ 或 ✗。卡住你的那一项带有金色竖条和金色标签；将鼠标悬停在 ✗ 上可查看具体差距，例如还差的军衔或等级。列表下方的“注意：”会解释少数游戏仍然允许接受的任务。</value>
+  </data>
+  <data name="Help.QuestCardBodies.2" xml:space="preserve">
+    <value>此任务下方会分支出提交后开启的内容。点击条目即可跳转。</value>
+  </data>
+  <data name="Help.QuestCardBodies.3" xml:space="preserve">
+    <value>面板底部依次是：在地图上标点（安装了 Lifestream 时改为传送），然后是置顶、显示路线、发送到聊天栏、复制坐标、打开任务日志和报告，接着是步行到委托人和前往委托人（需要 vnavmesh；移动中显示停止），在委托人所在的主城还有都市传送网跳转。所有按钮都能用键盘操作；灰色按钮在悬停时会说明原因。上方的委托人卡片会写明 NPC、区域和坐标。</value>
+  </data>
+  <data name="Help.QuestCardBodies.4" xml:space="preserve">
+    <value>最后一行说明状态的来源：当前登录的角色显示“确认于 刚刚 · 实时”，已保存的角色显示“来自 Michiru 的快照，2 天前”，首次登录前显示“登录后即可确认此任务”。</value>
+  </data>
+  <data name="Help.QuestCardBodies.5" xml:space="preserve">
+    <value>对于已完成的任务，面板底部的任务日志卡片会显示游戏自身文件中记录的日志内容和任务目标：“阅读任务日志”打开卡片，“复制内容”复制其中一条。对于进行中的任务，只显示到你当前所处步骤为止的内容，绝不超前；尚未接受的任务则不显示。对于当前登录的角色，文本与游戏中显示的一致；对于已保存的角色，因阅读者而不同的词语会同时显示两种版本（他/她）。设置 › 任务日志 › 搜索 › “搜索任务文本”（默认关闭）可让搜索框按任务日志中的词语查找任务，范围仅限当前显示角色已完成的任务。首次使用时，插件会在后台读取所有任务的文本（几秒钟），并在配置文件夹中保存词语索引（不保存文本本身）；游戏版本更新后会重建。</value>
+  </data>
+  <data name="Help.QuestTip" xml:space="preserve">
+    <value>未选择任务时，面板会显示“今晚”：现在可以接受多少个任务（“显示这些任务”会把列表筛选为它们）、下一个主线任务及其卡点、进行中的活动，以及已置顶且可接受的任务。列表行的右键菜单中也有置顶、地图标点、任务日志、复制名称、显示路线和发送到聊天栏。</value>
+  </data>
+  <data name="Help.UniqueTitle" xml:space="preserve">
+    <value>何为独有</value>
+  </data>
+  <data name="Help.UniqueBody" xml:space="preserve">
+    <value>月光珍藏是无其他获取途径的奖励：只能在这条路上找到的情感动作、坐骑、宠物、乐谱、幻卡、副本或功能。凡是交易、商店或成就也能获得的都不算独有。少数 FF14 商城也出售或副本也会掉落的奖励仍会列出，并带有“商城同款”或“副本掉落”标记（悬停可查看来源）；勾选“隐藏其他途径可得的奖励”即可将其从列表和统计中排除。</value>
+  </data>
+  <data name="Help.ConfidenceTitle" xml:space="preserve">
+    <value>可信度标记</value>
+  </data>
+  <data name="Help.ConfidenceBody" xml:space="preserve">
+    <value>每一行都带有一个标记，说明判定是如何得出的。在列表中悬停标记可查看来源。</value>
+  </data>
+  <data name="Help.ConfidenceStaticMeaning" xml:space="preserve">
+    <value>仅凭游戏数据判定</value>
+  </data>
+  <data name="Help.ConfidenceCommunityMeaning" xml:space="preserve">
+    <value>由玩家报告，尚未核实</value>
+  </data>
+  <data name="Help.ConfidenceCuratedMeaning" xml:space="preserve">
+    <value>经人工核实，随插件提供</value>
+  </data>
+  <data name="Help.ConfidenceUserMeaning" xml:space="preserve">
+    <value>你自己的覆盖设置</value>
+  </data>
+  <data name="Help.HaveTitle" xml:space="preserve">
+    <value>已有</value>
+  </data>
+  <data name="Help.HaveBody" xml:space="preserve">
+    <value>当前查看的角色是否拥有该奖励。情感动作、坐骑、宠物、乐谱、幻卡和副本从实时客户端读取，因此已保存的快照中这些项目显示为短横线。</value>
+  </data>
+  <data name="Help.OverridesTitle" xml:space="preserve">
+    <value>覆盖判定</value>
+  </data>
+  <data name="Help.OverridesBody" xml:space="preserve">
+    <value>行右键菜单中的“非独有（隐藏）”会把任务从月光中移除；详情面板中的“标记为独有”会添加任务。两者都需要按住 Shift 或 Ctrl 才会生效（如果在 设置 › 高级 › 安全 中选择了双击，则为点击两次），并立即保存。浮动的“撤销”按钮会保留八秒，还可以用“添加备注”写下奖励名称。</value>
+  </data>
+  <data name="Help.RestoreTitle" xml:space="preserve">
+    <value>恢复</value>
+  </data>
+  <data name="Help.RestoreBody" xml:space="preserve">
+    <value>行右键菜单或详情面板中的“恢复内置判定”可以撤销上述任一操作。隐藏的任务仍会在“自定”可信度筛选下以删除线列出，以便恢复；设置 › 角色与数据 会列出所有判定，并提供“恢复”和“全部恢复”。覆盖设置保存在 user/overrides.json 中，更新后仍会保留。</value>
+  </data>
+  <data name="Help.CharacterCardTitles.0" xml:space="preserve">
+    <value>快照</value>
+  </data>
+  <data name="Help.CharacterCardTitles.1" xml:space="preserve">
+    <value>查看其他角色</value>
+  </data>
+  <data name="Help.CharacterCardTitles.2" xml:space="preserve">
+    <value>进度面板</value>
+  </data>
+  <data name="Help.CharacterCardTitles.3" xml:space="preserve">
+    <value>账号总览</value>
+  </data>
+  <data name="Help.CharacterCardTitles.4" xml:space="preserve">
+    <value>导出与删除</value>
+  </data>
+  <data name="Help.CharacterCardTitles.5" xml:space="preserve">
+    <value>放弃的任务</value>
+  </data>
+  <data name="Help.CharacterCardTitles.6" xml:space="preserve">
+    <value>季节活动</value>
+  </data>
+  <data name="Help.CharacterCardTitles.7" xml:space="preserve">
+    <value>解锁路线</value>
+  </data>
+  <data name="Help.CharacterCardTitles.8" xml:space="preserve">
+    <value>离开期间</value>
+  </data>
+  <data name="Help.CharacterCardBodies.0" xml:space="preserve">
+    <value>从角色读取的全部信息：已完成任务、任务日志、职业等级、大国防联军、友好部族和已解锁的副本。每个角色一份，游玩时持续刷新，登出时再刷新一次。</value>
+  </data>
+  <data name="Help.CharacterCardBodies.1" xml:space="preserve">
+    <value>选择一个已保存的角色，即可以该角色的身份浏览任务目录。工具栏上的实时圆点会变为空心，状态栏会显示快照名称。</value>
+  </data>
+  <data name="Help.CharacterCardBodies.2" xml:space="preserve">
+    <value>按任务日志分类的完成度、月光进度、置顶、最近动态、按职能分组的职业等级、大国防联军与友好部族关系。</value>
+  </data>
+  <data name="Help.CharacterCardBodies.3" xml:space="preserve">
+    <value>底部：显示每个角色在任务日志中所选任务上的状态，无需切换角色。</value>
+  </data>
+  <data name="Help.CharacterCardBodies.4" xml:space="preserve">
+    <value>“导出 JSON”会把快照写入配置目录中的 exports 文件夹。若要用于电子表格或收藏追踪工具，设置 › 角色与数据 › 导出（或 /tsuki export）可将已完成任务或月光收藏导出为 JSON 或 CSV，除非勾选“包含角色名”，否则不含你的名字；任何内容都不会上传。“删除”会删除已保存的角色。设置中可以删除全部数据。</value>
+  </data>
+  <data name="Help.CharacterCardBodies.5" xml:space="preserve">
+    <value>任务未完成就从任务日志中消失时，会列在“已放弃（N）”下，并注明当时进行到的步骤和时间（“第 3 步，共 5 步 · 2 天前”），可用“标点”“传送”和“定位”前往重新接受；“在任务日志中显示”会开启“仅已放弃”筛选。放弃的瞬间，聊天栏会提示“已放弃：[任务]（第 3 步，共 5 步）”（设置 › 提醒）。重新接受或完成任务后，该行即被清除。</value>
+  </data>
+  <data name="Help.CharacterCardBodies.6" xml:space="preserve">
+    <value>季节活动期间，“季节活动”会列出活动任务及其月相、状态和委托人，待办悬浮窗会在“进行中的活动任务”下显示你可以开始或已在任务日志中的任务。登录时，每个活动聊天栏会提示一次，例如“红莲节进行中：2 个任务可接受”（设置 › 提醒）。只有在 Lodestone 官网公布了结束日期时才会显示（“8月28日结束（Lodestone）”）；否则只显示进行中，绝不猜测。“按年份统计已完成的季节任务”会保留你的历史；年份取自 Lodestone 公布的活动年份，或根据最近一次公布的活动推算。</value>
+  </data>
+  <data name="Help.CharacterCardBodies.7" xml:space="preserve">
+    <value>角色为达成某个目标仍需完成的所有任务，按顺序排列：任务下方的路标按钮（前往此任务的路线）、月光行菜单中的“获取此奖励的路线”，以及职业任务旁的“解锁路线…”（或在“职业”下右键点击某个职业），可用于青魔法师等职业。每个任务都排在其所需任务之后，可选时低等级优先；等级门槛标出需要升级的位置，主线任务的里程碑将列表分段；若某个任务可由两个前置任务中的任一个引出，则采用较短的路线，另一条会显示其任务数。查看已保存的小号时，显示的是该小号的路线。“复制路线”会将其复制为不含你名字的 Markdown 列表；“全部置顶”（长按，或按住 Shift 或 Ctrl 点击）会将每一步置顶到待办悬浮窗，并可撤销。</value>
+  </data>
+  <data name="Help.CharacterCardBodies.8" xml:space="preserve">
+    <value>离开 14 天或更久后（设置 › 提醒），详情面板上方会出现一张卡片，说明你当时任务日志中的任务及其现在的状态、当时与现在的主线任务进度、此后游戏按版本系列新增的内容（“在任务日志中显示”会设置“实装版本”筛选）、进行中的活动以及有变化的等级。它会等到所有角色都离开了这么久才出现，因此闲置的小号不会打扰你，且每次登录只打开一次。若没有更早的记录，它会询问你上次游玩的时间；记录时间旁的“离开期间…”可随时打开，“不再显示”会让该角色不再弹出。</value>
+  </data>
+  <data name="Help.FlightCardTitles.0" xml:space="preserve">
+    <value>飞行页</value>
+  </data>
+  <data name="Help.FlightCardTitles.1" xml:space="preserve">
+    <value>任务风脉泉与野外风脉泉</value>
+  </data>
+  <data name="Help.FlightCardTitles.2" xml:space="preserve">
+    <value>附近的任务窗口</value>
+  </data>
+  <data name="Help.FlightCardTitles.3" xml:space="preserve">
+    <value>服务器信息栏条目</value>
+  </data>
+  <data name="Help.FlightCardTitles.4" xml:space="preserve">
+    <value>/tsuki zone 与 /tsuki which</value>
+  </data>
+  <data name="Help.FlightCardBodies.0" xml:space="preserve">
+    <value>列出所有可飞行的区域，按资料片分组，光环会随风脉泉交感而填满；你所在的区域标有 ●，并默认选中。选择一个区域，列表会显示其任务风脉泉：是否已交感、任务的状态与情况，以及对委托人标点或传送。</value>
+  </data>
+  <data name="Help.FlightCardBodies.1" xml:space="preserve">
+    <value>任务风脉泉来自任务，大多数资料片每个区域五个，完成任务即可交感。野外风脉泉需要在野外亲自触碰；本页会统计数量，但不会标出位置。可使用以太罗盘（技能与特性中的通用技能）指向最近的一个。</value>
+  </data>
+  <data name="Help.FlightCardBodies.2" xml:space="preserve">
+    <value>/tsuki nearby 会打开一个小窗口，列出当前区域可以开始的任务：状态月相、等级和职业。单击名称在任务日志中显示，双击在地图上标出委托人，右键或 … 可打开标点、传送和发送到聊天栏。“此处还有任务日志中的任务”会展开委托人在本区域的进行中任务。齿轮图标会打开 设置 › 游戏内 中的相关设置。</value>
+  </data>
+  <data name="Help.FlightCardBodies.3" xml:space="preserve">
+    <value>服务器信息栏中的 ☾ N 表示此处可以开始的任务数。悬停可查看前五个任务名；点击可打开附近的任务。数量为零时会隐藏，除非开启了“为零时也显示”；设置 › 游戏内 › 附近任务与服务器信息栏 可以完全关闭它。</value>
+  </data>
+  <data name="Help.FlightCardBodies.4" xml:space="preserve">
+    <value>/tsuki zone 会在聊天栏按等级列出当前区域可以开始的任务链接，最多十个。/tsuki which 会列出选中 NPC 发布的所有任务及其状态。两者都需要已评估的角色；附近的任务窗口会在屏幕上保留同样的列表。</value>
+  </data>
+  <data name="Help.CommandKeys.0" xml:space="preserve">
+    <value>/tsukimichi</value>
+  </data>
+  <data name="Help.CommandKeys.1" xml:space="preserve">
+    <value>/tsuki, /ts, /moon</value>
+  </data>
+  <data name="Help.CommandKeys.2" xml:space="preserve">
+    <value>/tsukimichi search &lt;文本&gt;</value>
+  </data>
+  <data name="Help.CommandKeys.3" xml:space="preserve">
+    <value>/tsukimichi settings</value>
+  </data>
+  <data name="Help.CommandKeys.4" xml:space="preserve">
+    <value>/tsukimichi help</value>
+  </data>
+  <data name="Help.CommandKeys.7" xml:space="preserve">
+    <value>/tsuki zone</value>
+  </data>
+  <data name="Help.CommandKeys.8" xml:space="preserve">
+    <value>/tsuki which</value>
+  </data>
+  <data name="Help.CommandKeys.9" xml:space="preserve">
+    <value>/tsuki why [任务名]</value>
+  </data>
+  <data name="Help.CommandKeys.11" xml:space="preserve">
+    <value>/tsuki nearby</value>
+  </data>
+  <data name="Help.CommandKeys.12" xml:space="preserve">
+    <value>/tsuki todo</value>
+  </data>
+  <data name="Help.CommandKeys.13" xml:space="preserve">
+    <value>/tsuki report [任务名]</value>
+  </data>
+  <data name="Help.CommandKeys.14" xml:space="preserve">
+    <value>/tsuki export [quests|moonlit] [json|csv]</value>
+  </data>
+  <data name="Help.CommandKeys.16" xml:space="preserve">
+    <value>Ctrl+F</value>
+  </data>
+  <data name="Help.CommandKeys.17" xml:space="preserve">
+    <value>Esc</value>
+  </data>
+  <data name="Help.CommandKeys.18" xml:space="preserve">
+    <value>菜单键、Shift+F10、…</value>
+  </data>
+  <data name="Help.CommandKeys.19" xml:space="preserve">
+    <value>Ctrl+1 到 5、F、Enter、P</value>
+  </data>
+  <data name="Help.CommandMeanings.0" xml:space="preserve">
+    <value>打开或关闭窗口</value>
+  </data>
+  <data name="Help.CommandMeanings.1" xml:space="preserve">
+    <value>同上，更简短；所有子命令都可以配合其中任何一个使用，也可以配合你在 设置 › 高级 › 键盘 中设置的别名</value>
+  </data>
+  <data name="Help.CommandMeanings.3" xml:space="preserve">
+    <value>打开设置（/tsukimichi config 效果相同）</value>
+  </data>
+  <data name="Help.CommandMeanings.4" xml:space="preserve">
+    <value>打开此窗口</value>
+  </data>
+  <data name="Help.CommandMeanings.7" xml:space="preserve">
+    <value>当前区域可以开始的任务，以聊天栏链接按等级列出</value>
+  </data>
+  <data name="Help.CommandMeanings.8" xml:space="preserve">
+    <value>选中 NPC 发布的所有任务及其状态</value>
+  </data>
+  <data name="Help.CommandMeanings.9" xml:space="preserve">
+    <value>所选任务（或指定任务）为何无法接受：先显示其状态和卡点，然后每个条件一行，注明满足与否及比较的数值，再附上游戏已知行为不同时的人工整理说明；可接受的任务会告诉你该找谁，并附地图链接。从 NPC 目标栏菜单（“Tsukimichi：此处的任务”）也能在任务日志中打开同样的列表</value>
+  </data>
+  <data name="Help.CommandMeanings.11" xml:space="preserve">
+    <value>打开或关闭附近的任务窗口：当前区域可以开始的任务</value>
+  </data>
+  <data name="Help.CommandMeanings.12" xml:space="preserve">
+    <value>显示或隐藏待办悬浮窗：置顶、进行中的活动任务、此处可开始的解锁任务、下一个主线任务和职业任务</value>
+  </data>
+  <data name="Help.CommandMeanings.13" xml:space="preserve">
+    <value>将所选任务（或指定任务）的诊断信息块复制到剪贴板，可直接粘贴到 GitHub issue；详情面板中的“报告”按钮效果相同</value>
+  </data>
+  <data name="Help.CommandMeanings.14" xml:space="preserve">
+    <value>将当前查看角色的已完成任务、月光收藏或两者以 JSON 或 CSV 写入 exports 文件夹（未指定时使用设置中的格式），并显示保存位置；详见 docs/export-format.md。不含 content id、账号或服务器，只有开启 设置 › 角色与数据 › 导出 › 包含角色名 时才包含名字</value>
+  </data>
+  <data name="Help.CommandMeanings.16" xml:space="preserve">
+    <value>窗口获得焦点时，将光标移到搜索框</value>
+  </data>
+  <data name="Help.CommandMeanings.17" xml:space="preserve">
+    <value>关闭打开的菜单或筛选面板；两者都未打开时关闭窗口</value>
+  </data>
+  <data name="Help.CommandMeanings.18" xml:space="preserve">
+    <value>在任务列表和月光列表中打开焦点行的菜单，与右键打开的菜单相同；行右端的 … 按钮（悬停或获得焦点时显示）左键单击也能打开</value>
+  </data>
+  <data name="Help.CommandMeanings.19" xml:space="preserve">
+    <value>默认关闭，需在 设置 › 高级 › 键盘 中开启：切换标签页、标出所选任务的委托人、在任务日志中显示、置顶。游戏也会响应这些按键：Ctrl+1 到 5 默认是热键栏 2</value>
+  </data>
+  <data name="Help.CountsCardTitles.0" xml:space="preserve">
+    <value>已移除和隐藏的任务</value>
+  </data>
+  <data name="Help.CountsCardTitles.1" xml:space="preserve">
+    <value>非活动期的季节任务</value>
+  </data>
+  <data name="Help.CountsCardTitles.2" xml:space="preserve">
+    <value>因选择而无法接受</value>
+  </data>
+  <data name="Help.CountsCardTitles.3" xml:space="preserve">
+    <value>解锁任务是推算得出的</value>
+  </data>
+  <data name="Help.CountsCardTitles.4" xml:space="preserve">
+    <value>可重复任务只计一次</value>
+  </data>
+  <data name="Help.CountsCardBodies.0" xml:space="preserve">
+    <value>后续版本中游戏移除的任务（5.3 的重生之境主线精简、召唤师重做、水晶塔剧情改写，以及少数被删除的支线任务）放在“已从游戏中移除”节点下，默认关闭，且从不计入任何总数；已完成的此类任务在该节点或“包含已移除”显示时仍会显示为已完成，已知移除版本时，详情面板会写明是哪个版本移除的。游戏任务日志中隐藏但仍可接受的任务（剑术师等职业的入门任务、库加内的理符任务、北方探索任务、优雷卡的入场任务、尼尔（YoRHa）系列和义军武器的隐藏步骤）会按其关联指向的分类归档，因此某个职业的任务从其入门任务开始，某个区域的支线任务也包括其理符解锁任务；详情面板会说明依据哪条规则归档。重生之境各职业的入门任务会列出但从不计数：你开局选择的职业会直接交给你该职业的第一个职业任务，不会提供入门任务，计入的话该职业会永远差一个；特职的入门任务（暗黑骑士、机工士、占星术士等）照常计数。设置 › 高级 › 隐藏任务的归类 › 旧版 会把它们全部放回 0.6.1 之前版本的单一分类中。</value>
+  </data>
+  <data name="Help.CountsCardBodies.1" xml:space="preserve">
+    <value>活动未举办时，季节活动任务会显示为条件未满足，注明“季节活动未开启”，并像无法接受的任务一样不计入其分类的总数，因此即使没有它光环也能闭合；活动期间会重新计数。已知结束日期且已经过去的活动，其任务会永久无法接受。</value>
+  </data>
+  <data name="Help.CountsCardBodies.2" xml:space="preserve">
+    <value>因选择而无法接受的任务，例如加入一个大国防联军后另外两个联军的任务，会显示为无法接受，并不计入总数。某个分类在这些任务未完成时也能达到 100%，而维基上按分类统计的数字会包含它们。</value>
+  </data>
+  <data name="Help.CountsCardBodies.3" xml:space="preserve">
+    <value>解锁任务并不是任务日志的分类。它汇集了游戏中以蓝色 + 图标显示的所有任务、人工整理的副本与系统解锁，以及奖励副本、职业、技能、特性、风脉泉或青魔法的任务；主线任务和可重复任务不包括在内。其总数与任务日志的任何页面都不对应，并会随人工整理列表的变化而变化。</value>
+  </data>
+  <data name="Help.CountsCardBodies.4" xml:space="preserve">
+    <value>每日或每周任务无论提交过多少次，都只算一行、计一次。已经提交的会标记为“今日已完成”或“本周已完成”；它们仍计为已完成。</value>
+  </data>
+  <data name="Help.CountsTip" xml:space="preserve">
+    <value>“状态”筛选可以重新显示无法接受的任务和季节任务；“已从游戏中移除”节点和“包含已移除”会显示已删除的任务。开启期间两者都会改变统计数字。</value>
+  </data>
+  <data name="Help.QuirkCardTitles.0" xml:space="preserve">
+    <value>游戏跳过的步骤</value>
+  </data>
+  <data name="Help.QuirkCardTitles.1" xml:space="preserve">
+    <value>“血誓”显示为“同盟”</value>
+  </data>
+  <data name="Help.QuirkCardTitles.2" xml:space="preserve">
+    <value>7.5 中变更的前置任务</value>
+  </data>
+  <data name="Help.QuirkCardTitles.3" xml:space="preserve">
+    <value>老主顾等级与活动章节</value>
+  </data>
+  <data name="Help.QuirkCardTitles.4" xml:space="preserve">
+    <value>月光中的商城复售</value>
+  </data>
+  <data name="Help.QuirkCardTitles.5" xml:space="preserve">
+    <value>版本更新后暂停的游戏挂钩</value>
+  </data>
+  <data name="Help.PlayCardTitles.4" xml:space="preserve">
+    <value>任务搜索器中的解锁提示</value>
+  </data>
+  <data name="Help.QuirkCardBodies.0" xml:space="preserve">
+    <value>插件会列出游戏数据记录的每一个前置任务。但少数任务游戏会免除其中一个：例如古武（黄道武器）线中，获得天极武器后“Up in Arms”一任务变为可选，因此即使 Tsukimichi 仍显示它未完成，其后续任务也可以接受。已知的情况都附有人工整理的说明：详情面板会在接受条件下方以“注意：…”显示，/tsuki why 会输出，报告此任务时也会包含。如果 NPC 提供了此处显示为条件未满足的任务，且没有说明，请使用“报告此任务”，以便添加这个例外。</value>
+  </data>
+  <data name="Help.QuirkCardBodies.1" xml:space="preserve">
+    <value>7.0 版本将蛮族改称为友好部族，并将最高等级从“血誓”改为“同盟”。Tsukimichi 使用现行名称，因此旧攻略或 7.0 之前的任务文本中写作“血誓”的地方，这里的接受条件显示为“同盟”。两者是同一等级；授予该等级的任务附有相关说明。</value>
+  </data>
+  <data name="Help.QuirkCardBodies.2" xml:space="preserve">
+    <value>7.5 版本将十一个能工巧匠和大地使者支线任务（包括天钢工具、宇宙探索以及库加内、水晶都、旧萨雷安和图莱尤拉的工票交换）的前置任务，从“Go West, Craftsman”改为伊修加德基础层 Morgayne 发布的 50 级任务“Inscrutable Tastes”（此处为英文原名）。Tsukimichi 遵循当前的游戏数据，因此在旧攻略写着前者的地方列出后者；每个受影响的任务都附有说明，并以版本说明为依据。</value>
+  </data>
+  <data name="Help.QuirkCardBodies.3" xml:space="preserve">
+    <value>自 0.6.2 起，会判断老主顾的满意度等级、莫古力快递的配送等级，以及分阶段季节活动当前进行的章节：需要梅瑙果满意度 4 级、配送等级 7 级或尚未开放章节的任务会显示为条件未满足并注明原因。只有任务在不同阶段开放的七个活动（其中包括 2014 年的复活节）会按章节限制；其他季节任务只要活动在进行，无论游戏报告处于哪个阶段都显示为可接受。旧版本写入的角色文件不含这些数值，因此其任务在下次记录前仍按以前的方式显示。游戏在三个地方保存活动章节，目前还不清楚任务委托人依据的是哪一个；插件读取第一个（GameMain），并在每个角色以及每次活动开始、结束或切换阶段时，将三者都以“[festival probe]”写入卫月日志。如果活动期间章节限制看起来有误，请在报告时附上这行日志。</value>
+  </data>
+  <data name="Help.QuirkCardBodies.4" xml:space="preserve">
+    <value>一些过去的季节活动奖励（宠物、情感动作、坐骑、鸟甲、乐谱、时尚配饰）会在商城再次出售，而游戏文件无法得知这一点。人工整理列表覆盖的行，月光中会注明；如果发现未覆盖的，请提交数据更正 issue，并附上商城页面作为依据。</value>
+  </data>
+  <data name="Help.QuirkCardBodies.5" xml:space="preserve">
+    <value>物品提示面板、物品与 NPC 菜单项、服务器信息栏条目以及任务搜索器解锁提示都依附于游戏自身界面，而版本更新可能会改变界面。每个 Tsukimichi 版本都会记录测试时的游戏版本；在更新的游戏版本上（新的版本日期），它们会暂停，直到在该版本上测试过的更新发布，登录时聊天栏会提示，设置 › 游戏内 中也会显示通知。热修补不改变版本日期，不会使其暂停。任务日志、月光、角色、附近任务、待办悬浮窗以及所有 /tsuki 命令照常可用。若仍想使用这些挂钩，可开启 设置 › 高级 › “在未测试的版本上运行游戏面板”；它只适用于当前版本及其热修补，下一次版本更新会再次暂停。如果之后某个面板显示位置有误，关闭该设置即可立即停止。</value>
+  </data>
+  <data name="Help.PlayCardBodies.4" xml:space="preserve">
+    <value>在任务搜索器或团队任务搜索器中选择带锁的副本，窗口旁会出现一个小面板，写明解锁它的任务、其月相、还在等待什么，以及在此处显示或标出委托人的按钮。它跟随你选中的副本，而不是鼠标下的副本，并针对当前登录的角色。它知道游戏数据关联的解锁、人工整理的列表（重生之境和金曦之遗辉上线时的迷宫、水晶塔和玛哈系列团队任务、苍穹之禁城的可选迷宫等）以及月光中的副本解锁；对其他带锁副本，它宁可不显示也不会猜测。如果面板写错了任务，或你知道解锁任务的带锁副本没有任何显示，请附上副本名称提交数据更正 issue。可在 设置 › 游戏内 › “任务搜索器中的解锁提示”中关闭。</value>
+  </data>
+  <data name="Help.QuirksTip" xml:space="preserve">
+    <value>任务状态有误，又不属于上述情况？详情面板中的“报告此任务”会复制一个诊断信息块，其中包含任务 ID、状态和每个条件的判定，不含任何角色身份信息；粘贴到 GitHub issue 即可。</value>
+  </data>
+  <data name="Help.SpoilerCardTitles.0" xml:space="preserve">
+    <value>尚未到达的主线任务名称</value>
+  </data>
+  <data name="Help.SpoilerCardTitles.1" xml:space="preserve">
+    <value>任务日志插图</value>
+  </data>
+  <data name="Help.SpoilerCardTitles.2" xml:space="preserve">
+    <value>豆芽模式</value>
+  </data>
+  <data name="Help.SpoilerCardTitles.3" xml:space="preserve">
+    <value>按角色的设置</value>
+  </data>
+  <data name="Help.SpoilerCardTitles.4" xml:space="preserve">
+    <value>继续之前</value>
+  </data>
+  <data name="Help.SpoilerCardBodies.0" xml:space="preserve">
+    <value>比你当前主线任务超前一定数量（默认三个）的主线任务，在所有显示名称的地方都会显示为“主线任务（Lv 83）”：列表、详情面板、状态栏、待办悬浮窗、角色页、聊天栏链接、Wotsit 和诊断信息块。搜索也只能通过这个占位名称找到它。已接受或已完成的任务始终显示名称。详情面板中的“显示此名称”会在插件重新加载前显示该任务的名称。</value>
+  </data>
+  <data name="Help.SpoilerCardBodies.1" xml:space="preserve">
+    <value>任务的横幅插图概括了任务内容，因此只有任务已在任务日志中或已完成时才会显示；在此之前，详情面板和名称提示中会显示一张说明卡片。</value>
+  </data>
+  <data name="Help.SpoilerCardBodies.2" xml:space="preserve">
+    <value>筛选面板中的“豆芽模式”快速视图会将列表限制在你的主线任务已到达的资料片内，显示你可触及的任务数，并将树状目录中后面的部分折叠为数字。</value>
+  </data>
+  <data name="Help.SpoilerCardBodies.3" xml:space="preserve">
+    <value>设置 › 剧透 可以关闭名称或插图遮罩，设置保留名称的超前任务数（0 到 10），并为当前显示的角色单独覆盖设置：已通关剧情的角色可以显示全部，而小号仍保持遮罩。</value>
+  </data>
+  <data name="Help.SpoilerCardBodies.4" xml:space="preserve">
+    <value>有些可选内容会改变剧情后面的某个场景，而游戏从不提示这一点。当你的主线任务（少数情况下是某段支线剧情）到达这样的节点而相应内容尚未完成时，角色页的主线任务行下方和“今晚”卡片中会出现一行：“继续之前：请先完成伊甸系列大型任务。”它只写明要做什么，从不透露会改变什么，并且只在该任务可接受或在任务日志中时显示，不会提前，也不会在之后显示。下方的“为什么？（剧透）”只有点击时才会说明原因，并对该角色保持展开，直到你关闭。聊天栏对每个角色只提示一次（设置 › 提醒）；设置 › 剧透 › “继续之前的提示”可以关闭这些提示行和聊天栏提示。这些对应关系根据玩家报告人工整理；如果发现有误，请提交数据更正 issue。</value>
+  </data>
+  <data name="Help.SpoilersTip" xml:space="preserve">
+    <value>没有角色（或已保存的角色尚无数据）时，没有可供衡量的进度，因此在首次记录之前，第一个任务之后的所有主线任务名称都会保持隐藏。</value>
+  </data>
+  <data name="Help.Tips.0" xml:space="preserve">
+    <value>隐藏已完成 + 当前可做，是查看下一步做什么的最快视图。</value>
+  </data>
+  <data name="Help.Tips.2" xml:space="preserve">
+    <value>搜索框可以输入任务 ID；从维基复制粘贴即可。</value>
+  </data>
+  <data name="Help.Tips.3" xml:space="preserve">
+    <value>将鼠标悬停在条件的 ✗ 上可查看具体差距，例如还差的军衔或等级。</value>
+  </data>
+  <data name="Help.Tips.4" xml:space="preserve">
+    <value>路线可以点击：选择任意更早的步骤即可查看它自己的接受条件。</value>
+  </data>
+  <data name="Help.Tips.5" xml:space="preserve">
+    <value>将树状目录限定到某个分类并按等级排序，即可按顺序做完一个区域的支线任务。</value>
+  </data>
+  <data name="Help.Tips.6" xml:space="preserve">
+    <value>奖励种类筛选为三态：对每个种类可选择必须、排除或忽略。</value>
+  </data>
+  <data name="Help.Tips.7" xml:space="preserve">
+    <value>工具栏上的圆点在实时数据时为实心，使用快照时为空心；悬停可查看时间。</value>
+  </data>
+  <data name="Help.Tips.8" xml:space="preserve">
+    <value>新开放任务的聊天栏提示默认关闭；可在设置中开启，主线任务除外。</value>
+  </data>
+  <data name="Help.Tips.9" xml:space="preserve">
+    <value>无法接受的任务不计入总数，因此某个分类即使没有它们也能达到 100%。</value>
+  </data>
+  <data name="Help.Tips.10" xml:space="preserve">
+    <value>设置中会显示每次刷新的耗时；默认 1 秒，可放心使用。</value>
+  </data>
+  <data name="Help.Tips.11" xml:space="preserve">
+    <value>设置中的“删除全部数据”会删除快照、置顶和覆盖判定，但保留你的设置。</value>
+  </data>
+  <data name="AddedInTooltip" xml:space="preserve">
+    <value>只保留某个版本系列新增的任务：7.5x 包括 7.5、7.51、7.55 以及 7.5 的其他版本。设置后，未知实装版本的任务会被隐藏。游戏更新后，“数据之后新增”会保留比 Tsukimichi 数据更新的任务</value>
+  </data>
+  <data name="AddedInAny" xml:space="preserve">
+    <value>任意版本</value>
+  </data>
+  <data name="AddedInOptionFormat" xml:space="preserve">
+    <value>{0}x  （{1}）</value>
+  </data>
+  <data name="AddedInChipFormat" xml:space="preserve">
+    <value>实装于 {0}x</value>
+  </data>
+  <data name="NewThisPatchCaptionFormat" xml:space="preserve">
+    <value>{0}x 新增：{1} 个解锁任务，列在最前</value>
+  </data>
+  <data name="NewThisPatchCaptionOneFormat" xml:space="preserve">
+    <value>{0}x 新增：1 个解锁任务，列在最前</value>
+  </data>
+  <data name="PayoffFormat" xml:space="preserve">
+    <value>继续之前：{0}</value>
+  </data>
+  <data name="PayoffWhyClosed" xml:space="preserve">
+    <value>为什么？（剧透）</value>
+  </data>
+  <data name="PayoffWhyOpen" xml:space="preserve">
+    <value>隐藏原因</value>
+  </data>
+  <data name="PayoffWhyTooltip" xml:space="preserve">
+    <value>显示这为何重要。会说明后面的剧情如何用到它：属于剧透。</value>
+  </data>
+  <data name="PayoffChatFormat" xml:space="preserve">
+    <value>继续之前：{0} 下一个：{1}</value>
+  </data>
+  <data name="PayoffConfigShow" xml:space="preserve">
+    <value>继续之前的提示</value>
+  </data>
+  <data name="PayoffConfigShowHint" xml:space="preserve">
+    <value>可选内容会改变后面的场景时给出提示。关闭后聊天栏提示也会隐藏。</value>
+  </data>
+  <data name="PayoffConfigNotice" xml:space="preserve">
+    <value>继续之前</value>
+  </data>
+  <data name="PayoffConfigNoticeHint" xml:space="preserve">
+    <value>可选内容对后面的剧情有影响时，每个角色提示一次。</value>
+  </data>
+  <data name="PlanTab" xml:space="preserve">
+    <value>我的蓝加号</value>
+  </data>
+  <data name="PlanTabTooltip" xml:space="preserve">
+    <value>清完蓝加号：你剩下的所有解锁任务，按资料片和区域以剧情顺序排列</value>
+  </data>
+  <data name="PlanTitle" xml:space="preserve">
+    <value>清完蓝加号</value>
+  </data>
+  <data name="PlanSummaryFormat" xml:space="preserve">
+    <value>剩余 {0:N0} 个解锁任务 · {1:N0} 个可接受</value>
+  </data>
+  <data name="PlanSummaryBrowse" xml:space="preserve">
+    <value>游戏中的全部解锁任务；选择一个角色即可查看剩余任务。</value>
+  </data>
+  <data name="PlanKinds" xml:space="preserve">
+    <value>解锁内容</value>
+  </data>
+  <data name="PlanShow" xml:space="preserve">
+    <value>显示</value>
+  </data>
+  <data name="PlanAllKinds" xml:space="preserve">
+    <value>全部种类</value>
+  </data>
+  <data name="PlanAllKindsTooltip" xml:space="preserve">
+    <value>重新显示所有解锁种类</value>
+  </data>
+  <data name="PlanKindChipTooltip" xml:space="preserve">
+    <value>点击显示或隐藏此种类</value>
+  </data>
+  <data name="PlanReadyOnly" xml:space="preserve">
+    <value>仅可接受</value>
+  </data>
+  <data name="PlanReadyOnlyTooltip" xml:space="preserve">
+    <value>只显示现在可以接受的任务，当前职业或其他职业均可</value>
+  </data>
+  <data name="PlanSprout" xml:space="preserve">
+    <value>豆芽模式</value>
+  </data>
+  <data name="PlanSproutTooltip" xml:space="preserve">
+    <value>只显示你的主线任务已到达的资料片。任务日志的“豆芽模式”快速视图开启时会自动开启。</value>
+  </data>
+  <data name="PlanSproutHiddenFormat" xml:space="preserve">
+    <value>豆芽模式隐藏了后续 {0} 个资料片</value>
+  </data>
+  <data name="PlanExpansions" xml:space="preserve">
+    <value>资料片</value>
+  </data>
+  <data name="PlanExpansionCountFormat" xml:space="preserve">
+    <value>{0:N0} · {1:N0} 个可接受</value>
+  </data>
+  <data name="PlanExpansionClickHint" xml:space="preserve">
+    <value>点击打开此资料片的区块</value>
+  </data>
+  <data name="PlanCopy" xml:space="preserve">
+    <value>复制为清单</value>
+  </data>
+  <data name="PlanCopyTooltip" xml:space="preserve">
+    <value>将当前显示的计划（已应用筛选）复制为 Markdown 清单，可直接粘贴到 Discord 或文档中。任务名遵循防剧透遮罩；不包含你的角色名。</value>
+  </data>
+  <data name="PlanCopiedFormat" xml:space="preserve">
+    <value>已复制 {0:N0} 个任务</value>
+  </data>
+  <data name="PlanShowingFormat" xml:space="preserve">
+    <value>显示 {0:N0} / {1:N0}</value>
+  </data>
+  <data name="PlanEmptyFiltered" xml:space="preserve">
+    <value>没有符合这些筛选条件的解锁任务。</value>
+  </data>
+  <data name="PlanLoading" xml:space="preserve">
+    <value>正在加载任务目录…</value>
+  </data>
+  <data name="PlanCardFormat" xml:space="preserve">
+    <value>{0}  ·  剩余 {1:N0}</value>
+  </data>
+  <data name="PlanCardReadyFormat" xml:space="preserve">
+    <value>{0:N0} 个可接受</value>
+  </data>
+  <data name="PlanPin" xml:space="preserve">
+    <value>置顶到悬浮窗</value>
+  </data>
+  <data name="PlanUnpin" xml:space="preserve">
+    <value>从悬浮窗取消置顶</value>
+  </data>
+  <data name="PlanPinTooltip" xml:space="preserve">
+    <value>在待办悬浮窗中显示此资料片可接受的解锁任务（并开启悬浮窗）</value>
+  </data>
+  <data name="PlanUnpinTooltip" xml:space="preserve">
+    <value>不再在待办悬浮窗中显示此资料片的区块</value>
+  </data>
+  <data name="PlanCardToggleTooltip" xml:space="preserve">
+    <value>点击折叠或展开此资料片</value>
+  </data>
+  <data name="PlanUnknownZone" xml:space="preserve">
+    <value>委托人位置未知</value>
+  </data>
+  <data name="PlanFlag" xml:space="preserve">
+    <value>标点</value>
+  </data>
+  <data name="PlanFlagTooltip" xml:space="preserve">
+    <value>在地图上标出任务委托人</value>
+  </data>
+  <data name="PlanReveal" xml:space="preserve">
+    <value>定位</value>
+  </data>
+  <data name="PlanRevealTooltip" xml:space="preserve">
+    <value>在任务日志中显示此任务</value>
+  </data>
+  <data name="PlanRowClickHint" xml:space="preserve">
+    <value>点击在详情面板中显示此任务</value>
+  </data>
+  <data name="PlanHelpTitle" xml:space="preserve">
+    <value>我的蓝加号：清完功能解锁任务</value>
+  </data>
+  <data name="PlanHelpBody" xml:space="preserve">
+    <value>“我的蓝加号”页列出你剩下的所有蓝加号解锁任务，先按资料片、再按区域分组，区域按剧情到达的顺序排列，任务按等级排列。每一行显示其月相、解锁内容（迷宫挑战、讨伐歼灭战、大型任务、团队任务、特殊场景探索、职业、友好部族、飞行、系统、其他；若任务只是通往该内容的一步，则注明“通往”）、情况和卡点，并提供标点和定位。可以按种类、仅可接受筛选，或用豆芽模式隐藏剧情尚未到达的资料片。“复制为清单”会把当前显示的列表以 Markdown 格式放到剪贴板，可直接粘贴到 Discord（“- [ ] 来自北方的协助请求（双蛇党） (Lv 44, 格里达尼亚新街) — 解锁：迷宫挑战：山中战线泽梅尔要塞”），不含任何能识别你的信息。在资料片上点击“置顶到悬浮窗”，即可在待办悬浮窗中显示其可接受的解锁任务；设置 › 悬浮窗与路线 可以关闭该区块。季节活动任务不在计划之内。</value>
+  </data>
+  <data name="PlanTodoSection" xml:space="preserve">
+    <value>清完蓝加号</value>
+  </data>
+  <data name="PlanTodoNoteFormat" xml:space="preserve">
+    <value>{0} · 剩余 {1:N0}</value>
+  </data>
+  <data name="PlanTodoConfig" xml:space="preserve">
+    <value>置顶的资料片</value>
+  </data>
+  <data name="PlanTodoConfigHint" xml:space="preserve">
+    <value>你在“我的蓝加号”页置顶的资料片中可接受的解锁任务。</value>
+  </data>
+  <data name="PlanTodoConfigPinnedFormat" xml:space="preserve">
+    <value>已置顶：{0}</value>
+  </data>
+  <data name="PlanTodoConfigNone" xml:space="preserve">
+    <value>尚未置顶</value>
+  </data>
+  <data name="QuestionableAgrees" xml:space="preserve">
+    <value>Questionable 判定一致</value>
+  </data>
+  <data name="QuestionableAgreesLevelAside" xml:space="preserve">
+    <value>Questionable 判定一致（它不检查等级和职业）</value>
+  </data>
+  <data name="QuestionableSaysFormat" xml:space="preserve">
+    <value>Questionable 判定：{0}</value>
+  </data>
+  <data name="QuestionableNotLocked" xml:space="preserve">
+    <value>未锁定</value>
+  </data>
+  <data name="QuestionableLineTooltip" xml:space="preserve">
+    <value>Questionable 自己对此任务的锁定检查，与 Tsukimichi 的并列显示。两者不一致时，“报告此任务”会同时记录两者，有助于找出哪一方有误。</value>
+  </data>
+  <data name="QuestionableMoreTooltip" xml:space="preserve">
+    <value>更多操作</value>
+  </data>
+  <data name="QuestionableAddToPriority" xml:space="preserve">
+    <value>加入 Questionable 优先列表</value>
+  </data>
+  <data name="QuestionableAddToPriorityTooltip" xml:space="preserve">
+    <value>将此任务加入 Questionable 的优先列表。不会自动开始：下次你自己运行 Questionable 时它会接手。</value>
+  </data>
+  <data name="QuestionableAddToPriorityNoPath" xml:space="preserve">
+    <value>Questionable 没有此任务的路径。</value>
+  </data>
+  <data name="QuestionableAdded" xml:space="preserve">
+    <value>已加入 Questionable 的优先列表</value>
+  </data>
+  <data name="QuestionableAddFailed" xml:space="preserve">
+    <value>Questionable 未接受此任务；请查看 /xllog</value>
+  </data>
+  <data name="ConfigQuestionableHandoff" xml:space="preserve">
+    <value>加入优先列表</value>
+  </data>
+  <data name="RouteWindowTitle" xml:space="preserve">
+    <value>解锁路线###tsukimichiRoute</value>
+  </data>
+  <data name="RouteTitleFormat" xml:space="preserve">
+    <value>前往 {0} 的路线</value>
+  </data>
+  <data name="RouteForLiveFormat" xml:space="preserve">
+    <value>角色 {0}，实时</value>
+  </data>
+  <data name="RouteForStoredFormat" xml:space="preserve">
+    <value>角色 {0}，来自 {1} 保存的快照</value>
+  </data>
+  <data name="RouteForNobody" xml:space="preserve">
+    <value>未选择角色：列出路上的所有任务，均不标记为已完成。</value>
+  </data>
+  <data name="RouteLoading" xml:space="preserve">
+    <value>任务目录仍在加载。</value>
+  </data>
+  <data name="RouteAlsoUnlockedByFormat" xml:space="preserve">
+    <value>也可由以下任务解锁：{0}</value>
+  </data>
+  <data name="RouteAlreadyDoneHeading" xml:space="preserve">
+    <value>已解锁</value>
+  </data>
+  <data name="RouteAlreadyDoneBody" xml:space="preserve">
+    <value>此角色已完成解锁它的任务。无需再做什么。</value>
+  </data>
+  <data name="RouteNoQuestHeading" xml:space="preserve">
+    <value>未知解锁任务</value>
+  </data>
+  <data name="RouteNoQuestBody" xml:space="preserve">
+    <value>任务数据和人工整理的解锁列表中都没有指明解锁它的任务。</value>
+  </data>
+  <data name="RouteLockedOut" xml:space="preserve">
+    <value>此路线上有任务已无法接受或已从游戏中移除，因此按现状无法走完这条路线。</value>
+  </data>
+  <data name="RouteMilestoneFormat" xml:space="preserve">
+    <value>主线任务 · {0}</value>
+  </data>
+  <data name="RouteAfterMainScenario" xml:space="preserve">
+    <value>主线任务之后</value>
+  </data>
+  <data name="RouteGateFormat" xml:space="preserve">
+    <value>等级门槛 · 达到 Lv {0}</value>
+  </data>
+  <data name="RouteGateWithLevelFormat" xml:space="preserve">
+    <value>等级门槛 · 达到 Lv {0}（你最合适的职业为 Lv {1}）</value>
+  </data>
+  <data name="RouteGateTooltip" xml:space="preserve">
+    <value>下一个任务所需等级高于路线上之前的所有任务。请先将该任务接受的职业练到相应等级。</value>
+  </data>
+  <data name="RouteLevelFormat" xml:space="preserve">
+    <value>Lv {0}</value>
+  </data>
+  <data name="RouteMsqMark" xml:space="preserve">
+    <value>主线</value>
+  </data>
+  <data name="RouteTargetMark" xml:space="preserve">
+    <value>目标</value>
+  </data>
+  <data name="RouteOrInsteadFormat" xml:space="preserve">
+    <value>或改为：{0} · {1} 个任务</value>
+  </data>
+  <data name="RouteOrInsteadOneFormat" xml:space="preserve">
+    <value>或改为：{0} · 1 个任务</value>
+  </data>
+  <data name="RouteStepTooltipHint" xml:space="preserve">
+    <value>点击在任务日志中显示。</value>
+  </data>
+  <data name="RouteAlternativeTooltip" xml:space="preserve">
+    <value>通往下一个任务的另一条路线，以及它还需要的任务数。点击在任务日志中显示。</value>
+  </data>
+  <data name="RouteCopy" xml:space="preserve">
+    <value>复制路线</value>
+  </data>
+  <data name="RouteCopyTooltip" xml:space="preserve">
+    <value>将路线复制为 Markdown 列表：等级、按防剧透遮罩显示的名称、主线任务里程碑。不包含你的角色名。</value>
+  </data>
+  <data name="RouteCopied" xml:space="preserve">
+    <value>已将路线复制到剪贴板。</value>
+  </data>
+  <data name="RoutePinAllFormat" xml:space="preserve">
+    <value>全部置顶（{0}）</value>
+  </data>
+  <data name="RoutePinAllTooltip" xml:space="preserve">
+    <value>按顺序置顶路线上的所有任务。它们会加入此角色的置顶和待办悬浮窗。</value>
+  </data>
+  <data name="RoutePinAllUnavailable" xml:space="preserve">
+    <value>置顶按角色保存；请选择一个角色。</value>
+  </data>
+  <data name="RoutePinnedFormat" xml:space="preserve">
+    <value>已置顶 {0} 个任务</value>
+  </data>
+  <data name="RoutePinnedOne" xml:space="preserve">
+    <value>已置顶 1 个任务</value>
+  </data>
+  <data name="RouteAllPinnedAlready" xml:space="preserve">
+    <value>路线上的所有任务都已置顶。</value>
+  </data>
+  <data name="RouteToThisTooltip" xml:space="preserve">
+    <value>前往此任务的路线：在它之前仍需完成的所有任务，按顺序排列，并标出等级门槛</value>
+  </data>
+  <data name="RouteToThisReward" xml:space="preserve">
+    <value>获取此奖励的路线</value>
+  </data>
+  <data name="RouteToUnlockJobFormat" xml:space="preserve">
+    <value>解锁 {0} 的路线</value>
+  </data>
+  <data name="RouteToUnlockMenu" xml:space="preserve">
+    <value>解锁路线…</value>
+  </data>
+  <data name="RouteToUnlockMenuTooltip" xml:space="preserve">
+    <value>选择此角色尚未解锁的职业，查看解锁它仍需完成的任务</value>
+  </data>
+  <data name="RouteToUnlockNone" xml:space="preserve">
+    <value>所有职业均已解锁。</value>
+  </data>
+  <data name="SeasonalHeaderFormat" xml:space="preserve">
+    <value>季节活动（{0} 个进行中）</value>
+  </data>
+  <data name="SeasonalHeader" xml:space="preserve">
+    <value>季节活动</value>
+  </data>
+  <data name="SeasonalNoneRunning" xml:space="preserve">
+    <value>目前没有进行中的季节活动。</value>
+  </data>
+  <data name="SeasonalAtCaptureFormat" xml:space="preserve">
+    <value>截至此角色上次记录时（{0}）。</value>
+  </data>
+  <data name="SeasonalEvidenceTooltipFormat" xml:space="preserve">
+    <value>Lodestone 官网公告：{0}</value>
+  </data>
+  <data name="SeasonalRunningNowTooltip" xml:space="preserve">
+    <value>游戏显示此活动正在进行。只有 Lodestone 官网公布了结束日期时，Tsukimichi 才会显示；绝不猜测。</value>
+  </data>
+  <data name="SeasonalGiverFormat" xml:space="preserve">
+    <value>委托人：{0}</value>
+  </data>
+  <data name="SeasonalNoQuests" xml:space="preserve">
+    <value>任务日志中没有列出此活动的任务。</value>
+  </data>
+  <data name="SeasonalHistoryFormat" xml:space="preserve">
+    <value>按年份统计已完成的季节任务（{0}）</value>
+  </data>
+  <data name="SeasonalHistoryNone" xml:space="preserve">
+    <value>尚未完成任何季节任务。</value>
+  </data>
+  <data name="SeasonalHistoryTooltip" xml:space="preserve">
+    <value>每个活动的年份取自 Lodestone 官网公布的届次（“红莲节（2014）”）。未公布的届次会根据同一活动最近一次公布的届次推算，每年一届；无法确定时，或对于反复复刻的联动活动，会列在“年份未知”下。</value>
+  </data>
+  <data name="SeasonalYearUnknown" xml:space="preserve">
+    <value>年份未知</value>
+  </data>
+  <data name="SeasonalConfigNotice" xml:space="preserve">
+    <value>登录时提示季节活动</value>
+  </data>
+  <data name="SeasonalConfigNoticeHint" xml:space="preserve">
+    <value>活动有可接受的任务时在聊天栏提示一行，并附上第一个任务的链接。</value>
+  </data>
+  <data name="ArtworkHidden" xml:space="preserve">
+    <value>任务进入任务日志后才会显示插图</value>
+  </data>
+  <data name="SpoilerRevealName" xml:space="preserve">
+    <value>显示此名称</value>
+  </data>
+  <data name="SpoilerRevealNameTooltip" xml:space="preserve">
+    <value>在插件重新加载前，在所有地方显示此主线任务的真实名称</value>
+  </data>
+  <data name="SpoilerMaskedNote" xml:space="preserve">
+    <value>名称已隐藏：此主线任务超前于你当前的进度</value>
+  </data>
+  <data name="SettingsSpoilers" xml:space="preserve">
+    <value>剧透</value>
+  </data>
+  <data name="SpoilerHideNames" xml:space="preserve">
+    <value>隐藏超前的剧情名称</value>
+  </data>
+  <data name="SpoilerHideNamesHelp" xml:space="preserve">
+    <value>超过你进度的主线任务在所有地方都显示为“主线任务（Lv 83）”。</value>
+  </data>
+  <data name="SpoilerAhead" xml:space="preserve">
+    <value>显示名称的超前任务数</value>
+  </data>
+  <data name="SpoilerAheadHelp" xml:space="preserve">
+    <value>比你当前主线任务超前的多少个任务保留名称。</value>
+  </data>
+  <data name="SpoilerHideArtwork" xml:space="preserve">
+    <value>隐藏任务日志插图</value>
+  </data>
+  <data name="SpoilerHideArtworkHelp" xml:space="preserve">
+    <value>任务进入任务日志或完成后才会显示其横幅插图。</value>
+  </data>
+  <data name="SpoilerCharacterLabel" xml:space="preserve">
+    <value>此角色</value>
+  </data>
+  <data name="SpoilerCharacterFormat" xml:space="preserve">
+    <value>角色 {0}</value>
+  </data>
+  <data name="SpoilerCharacterNone" xml:space="preserve">
+    <value>未显示任何角色，因此适用上面的设置。</value>
+  </data>
+  <data name="SpoilerCharacterDefault" xml:space="preserve">
+    <value>同上</value>
+  </data>
+  <data name="SpoilerCharacterOn" xml:space="preserve">
+    <value>始终遮罩</value>
+  </data>
+  <data name="SpoilerCharacterOff" xml:space="preserve">
+    <value>全部显示</value>
+  </data>
+  <data name="SpoilerCharacterHelp" xml:space="preserve">
+    <value>已通关剧情的角色可以全部显示，而小号仍保持遮罩。</value>
+  </data>
+  <data name="SpoilerMaskedCountFormat" xml:space="preserve">
+    <value>当前显示的角色已隐藏 {0:N0} 个主线任务名称。</value>
+  </data>
+  <data name="PresetSproutTooltip" xml:space="preserve">
+    <value>只显示你的主线任务已到达的资料片中的任务；树状目录中后面的部分折叠为数字</value>
+  </data>
+  <data name="SproutReachFormat" xml:space="preserve">
+    <value>可触及 {0:N0} 个任务</value>
+  </data>
+  <data name="SproutFoldedTooltip" xml:space="preserve">
+    <value>超出你的主线进度：豆芽模式下已折叠</value>
+  </data>
+  <data name="TodoWindowTitle" xml:space="preserve">
+    <value>Tsukimichi 待办###TsukimichiTodo</value>
+  </data>
+  <data name="TodoHeader" xml:space="preserve">
+    <value>☾ Tsukimichi</value>
+  </data>
+  <data name="TodoEmpty" xml:space="preserve">
+    <value>此处没有要做的事</value>
+  </data>
+  <data name="TodoNoSections" xml:space="preserve">
+    <value>没有启用任何区块</value>
+  </data>
+  <data name="TodoSectionPinned" xml:space="preserve">
+    <value>置顶</value>
+  </data>
+  <data name="TodoSectionSeasonal" xml:space="preserve">
+    <value>进行中的活动任务</value>
+  </data>
+  <data name="TodoSectionNearby" xml:space="preserve">
+    <value>此处可开始的解锁任务</value>
+  </data>
+  <data name="TodoSectionMsq" xml:space="preserve">
+    <value>主线任务</value>
+  </data>
+  <data name="TodoSectionJobQuests" xml:space="preserve">
+    <value>职业任务</value>
+  </data>
+  <data name="TodoRowClickHint" xml:space="preserve">
+    <value>单击：在 Tsukimichi 中显示 · 双击：在地图上标出委托人 · 右键或 …：更多</value>
+  </data>
+  <data name="TodoRowMoreTooltip" xml:space="preserve">
+    <value>更多：定位、标点、传送、发送到聊天栏</value>
+  </data>
+  <data name="TodoHeaderMoreTooltip" xml:space="preserve">
+    <value>悬浮窗选项：锁定、紧凑、重置位置、隐藏</value>
+  </data>
+  <data name="TodoSectionToggleFormat" xml:space="preserve">
+    <value>点击折叠或展开{0}</value>
+  </data>
+  <data name="TodoRevealInTsukimichi" xml:space="preserve">
+    <value>在 Tsukimichi 中显示</value>
+  </data>
+  <data name="TodoMenuLock" xml:space="preserve">
+    <value>锁定（点击穿透）</value>
+  </data>
+  <data name="TodoMenuLockTooltip" xml:space="preserve">
+    <value>悬浮窗不再接收点击，点击会传给后面的游戏。可在 设置 › 悬浮窗与路线 中解除锁定。</value>
+  </data>
+  <data name="TodoMenuCompact" xml:space="preserve">
+    <value>紧凑</value>
+  </data>
+  <data name="TodoMenuResetPosition" xml:space="preserve">
+    <value>重置位置</value>
+  </data>
+  <data name="TodoMenuHide" xml:space="preserve">
+    <value>隐藏悬浮窗</value>
+  </data>
+  <data name="TodoConfigSection" xml:space="preserve">
+    <value>待办悬浮窗</value>
+  </data>
+  <data name="TodoConfigEnabled" xml:space="preserve">
+    <value>显示悬浮窗</value>
+  </data>
+  <data name="TodoConfigEnabledHint" xml:space="preserve">
+    <value>游玩时常驻屏幕的小面板。/tsuki todo 可切换显示。</value>
+  </data>
+  <data name="TodoConfigLocked" xml:space="preserve">
+    <value>锁定位置</value>
+  </data>
+  <data name="TodoConfigLockedHint" xml:space="preserve">
+    <value>点击会穿透到游戏。关闭后才能使用其中的行和菜单。</value>
+  </data>
+  <data name="TodoLockUpgradeNotice" xml:space="preserve">
+    <value>自 0.8.0 起，锁定的悬浮窗会让所有点击穿透，因此其中的行不会响应。关闭“锁定位置”即可使用。</value>
+  </data>
+  <data name="TodoLockUpgradeChat" xml:space="preserve">
+    <value>你的待办悬浮窗已锁定，而自 0.8.0 起锁定即点击穿透：点击会传给后面的游戏。若要重新使用其中的行和菜单，请关闭 设置 › 悬浮窗与路线 › 锁定位置。</value>
+  </data>
+  <data name="TodoConfigCompact" xml:space="preserve">
+    <value>紧凑</value>
+  </data>
+  <data name="TodoConfigCompactHint" xml:space="preserve">
+    <value>只显示月相和名称，每行一个。</value>
+  </data>
+  <data name="TodoConfigOpacity" xml:space="preserve">
+    <value>背景不透明度</value>
+  </data>
+  <data name="TodoConfigSectionsLabel" xml:space="preserve">
+    <value>区块</value>
+  </data>
+  <data name="TodoConfigShowPins" xml:space="preserve">
+    <value>置顶的任务</value>
+  </data>
+  <data name="TodoConfigShowSeasonal" xml:space="preserve">
+    <value>活动任务</value>
+  </data>
+  <data name="TodoConfigShowSeasonalHint" xml:space="preserve">
+    <value>进行中的季节活动的任务及其委托人。</value>
+  </data>
+  <data name="TodoConfigShowNearby" xml:space="preserve">
+    <value>此区域的解锁任务</value>
+  </data>
+  <data name="TodoConfigShowMsq" xml:space="preserve">
+    <value>下一个主线任务</value>
+  </data>
+  <data name="TodoConfigShowJobQuests" xml:space="preserve">
+    <value>职业任务</value>
+  </data>
+  <data name="TodoConfigResetPosition" xml:space="preserve">
+    <value>重置位置</value>
+  </data>
+  <data name="TodoConfigResetPositionHint" xml:space="preserve">
+    <value>将悬浮窗移回屏幕左上角。</value>
+  </data>
+  <data name="QuickViewAll" xml:space="preserve">
+    <value>全部</value>
+  </data>
+  <data name="QuickViewAllTooltip" xml:space="preserve">
+    <value>不使用快速视图：列表只按树状目录和筛选条件显示</value>
+  </data>
+  <data name="QuickViewsPanelTooltip" xml:space="preserve">
+    <value>快速视图位于工具栏；“停滞”视图使用此处设置的天数</value>
+  </data>
+  <data name="FiltersBadgeOne" xml:space="preserve">
+    <value>1 个筛选条件正在缩小列表；点击列表上方的标签即可清除</value>
+  </data>
+  <data name="FiltersBadgeFormat" xml:space="preserve">
+    <value>{0} 个筛选条件正在缩小列表；点击列表上方的每个标签可逐一清除</value>
+  </data>
+  <data name="CharacterChipTooltip" xml:space="preserve">
+    <value>当前显示谁的进度。实心圆点为当前登录的角色，空心为已保存的快照。点击可切换</value>
+  </data>
+  <data name="ScopeChipFormat" xml:space="preserve">
+    <value>范围：{0}</value>
+  </data>
+  <data name="ScopeUnnamed" xml:space="preserve">
+    <value>此节点</value>
+  </data>
+  <data name="ScopeChipTooltip" xml:space="preserve">
+    <value>正在缩小列表的树状目录选择；清除后显示全部任务</value>
+  </data>
+  <data name="TabJournalTooltip" xml:space="preserve">
+    <value>游戏中的全部任务，按任务日志的方式分类</value>
+  </data>
+  <data name="TabMoonlitTooltip" xml:space="preserve">
+    <value>无其他获取途径的任务奖励，以及你已拥有哪些</value>
+  </data>
+  <data name="TabCharactersTooltip" xml:space="preserve">
+    <value>所有已保存的角色及其进度面板</value>
+  </data>
+  <data name="TabFlightTooltip" xml:space="preserve">
+    <value>各飞行区域的风脉泉任务</value>
+  </data>
+  <data name="TreeFractionFormat" xml:space="preserve">
+    <value>完成 {0:P2}</value>
+  </data>
+  <data name="TreeReadyBadgeFormat" xml:space="preserve">
+    <value>现在可接受 {0:N0} 个</value>
+  </data>
+  <data name="Tutorial.TakeTour" xml:space="preserve">
+    <value>开始导览</value>
+  </data>
+  <data name="Tutorial.Later" xml:space="preserve">
+    <value>稍后</value>
+  </data>
+  <data name="Tutorial.DontOffer" xml:space="preserve">
+    <value>不再提示</value>
+  </data>
+  <data name="Tutorial.LaterTooltip" xml:space="preserve">
+    <value>下次登录时再次提供导览</value>
+  </data>
+  <data name="Tutorial.DontOfferTooltip" xml:space="preserve">
+    <value>不再提供；仍可从帮助和设置中开始</value>
+  </data>
+  <data name="Tutorial.Back" xml:space="preserve">
+    <value>上一步</value>
+  </data>
+  <data name="Tutorial.Next" xml:space="preserve">
+    <value>下一步</value>
+  </data>
+  <data name="Tutorial.Close" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="Tutorial.Done" xml:space="preserve">
+    <value>完成</value>
+  </data>
+  <data name="Tutorial.OpenHelp" xml:space="preserve">
+    <value>打开帮助</value>
+  </data>
+  <data name="Tutorial.ChapterFind" xml:space="preserve">
+    <value>查找</value>
+  </data>
+  <data name="Tutorial.ChapterRead" xml:space="preserve">
+    <value>阅读</value>
+  </data>
+  <data name="Tutorial.ChapterBeyond" xml:space="preserve">
+    <value>进阶</value>
+  </data>
+  <data name="Tutorial.ChapterTooltip" xml:space="preserve">
+    <value>跳转到此章节</value>
+  </data>
+  <data name="Tutorial.ProgressFormat" xml:space="preserve">
+    <value>{0} · 第 {1} 步，共 {2} 步</value>
+  </data>
+  <data name="Tutorial.KeysHint" xml:space="preserve">
+    <value>Enter 或 → 下一步 · ← 上一步 · Esc 关闭</value>
+  </data>
+  <data name="Tutorial.OfferKeysHint" xml:space="preserve">
+    <value>Enter 开始导览 · Esc：稍后</value>
+  </data>
+  <data name="Tutorial.WelcomeTitle" xml:space="preserve">
+    <value>欢迎使用 Tsukimichi</value>
+  </data>
+  <data name="Tutorial.WelcomeBody" xml:space="preserve">
+    <value>Tsukimichi 会告诉你现在能接什么、任务为何被锁定，以及哪些奖励别无他处可得。共三个简短章节；导览不会改动你的游戏。</value>
+  </data>
+  <data name="Tutorial.SearchTitle" xml:space="preserve">
+    <value>按名称查找任务</value>
+  </data>
+  <data name="Tutorial.SearchBody" xml:space="preserve">
+    <value>输入任务、奖励或 ID，列表会随输入即时缩小。Ctrl+F 跳到这里；× 清除。</value>
+  </data>
+  <data name="Tutorial.QuickViewsTitle" xml:space="preserve">
+    <value>一键直达要点</value>
+  </data>
+  <data name="Tutorial.QuickViewsBody" xml:space="preserve">
+    <value>快速视图回答常见问题：解锁、适合等级的任务、停滞的任务、剧情支线和豆芽模式。“全部”关闭视图。</value>
+  </data>
+  <data name="Tutorial.FiltersTitle" xml:space="preserve">
+    <value>进一步缩小范围</value>
+  </data>
+  <data name="Tutorial.FiltersBody" xml:space="preserve">
+    <value>“筛选”会在树状目录上方打开此抽屉。徽标数字表示正在缩小列表的条件数；列表上方的每个标签可逐一清除，列表标题中的 × 可清除树状目录范围。</value>
+  </data>
+  <data name="Tutorial.TabsTitle" xml:space="preserve">
+    <value>各部分的位置</value>
+  </data>
+  <data name="Tutorial.TabsBody" xml:space="preserve">
+    <value>任务日志包含全部任务；其徽标数字是现在可以接受的任务数。月光、角色、飞行和我的蓝加号会在最后一章介绍。</value>
+  </data>
+  <data name="Tutorial.TreeTitle" xml:space="preserve">
+    <value>选择任务日志的一部分</value>
+  </data>
+  <data name="Tutorial.TreeBody" xml:space="preserve">
+    <value>大类、类别和分类都能缩小列表。每个圆环会随任务完成而填满；金色数字表示现在可以接受的任务。</value>
+  </data>
+  <data name="Tutorial.TableTitle" xml:space="preserve">
+    <value>所有任务，一行一个</value>
+  </data>
+  <data name="Tutorial.TableBody" xml:space="preserve">
+    <value>点击表头排序，点击行查看详情。右键点击一行，或使用行尾的 … 或菜单键，可置顶、地图标点和打开游戏内任务日志。</value>
+  </data>
+  <data name="Tutorial.DetailTitle" xml:space="preserve">
+    <value>为什么不能接</value>
+  </data>
+  <data name="Tutorial.StatusTitle" xml:space="preserve">
+    <value>“情况”列</value>
+  </data>
+  <data name="Tutorial.StatusBody" xml:space="preserve">
+    <value>“情况”用一句话说明你与任务之间隔着什么：等级、军衔、前置任务，或你所处的步骤。</value>
+  </data>
+  <data name="Tutorial.LegendTitle" xml:space="preserve">
+    <value>八种月相，八种状态</value>
+  </data>
+  <data name="Tutorial.LegendBody" xml:space="preserve">
+    <value>每种状态都有自己的形状，无需颜色也能区分。在任何地方悬停月亮即可查看名称。</value>
+  </data>
+  <data name="Tutorial.PathTitle" xml:space="preserve">
+    <value>由何而来</value>
+  </data>
+  <data name="Tutorial.PathBody" xml:space="preserve">
+    <value>路线是一张星图：前置任务是金线上的月亮（金色表示已走过），已完成的段落收成珠串，然后是此任务开启的内容。下方的操作栏可以标出委托人。</value>
+  </data>
+  <data name="Tutorial.MoonlitTitle" xml:space="preserve">
+    <value>别无他处可得的奖励</value>
+  </data>
+  <data name="Tutorial.MoonlitBody" xml:space="preserve">
+    <value>月光列出无其他获取途径的任务奖励，按种类分组，并标出你已拥有的。</value>
+  </data>
+  <data name="Tutorial.CharactersTitle" xml:space="preserve">
+    <value>所有角色，登出也能看</value>
+  </data>
+  <data name="Tutorial.CharactersBody" xml:space="preserve">
+    <value>每个登录过的角色都会在这里保存一份快照。选择一个角色，即可以该角色的身份浏览任务日志，并查看其进度面板。</value>
+  </data>
+  <data name="Tutorial.FlightTitle" xml:space="preserve">
+    <value>解锁飞行</value>
+  </data>
+  <data name="Tutorial.FlightBody" xml:space="preserve">
+    <value>选择一个区域，查看其风脉泉任务、各自的卡点以及下一个要去飞行的地方。</value>
+  </data>
+  <data name="Tutorial.PlanTitle" xml:space="preserve">
+    <value>待清的解锁任务</value>
+  </data>
+  <data name="Tutorial.PlanBody" xml:space="preserve">
+    <value>“我的蓝加号”按资料片和区域列出你剩下的所有蓝加号解锁任务，并注明每个任务开启的内容。可以复制为清单，或将某个资料片置顶到待办悬浮窗。</value>
+  </data>
+  <data name="Tutorial.PlayTitle" xml:space="preserve">
+    <value>游玩时</value>
+  </data>
+  <data name="Tutorial.HelpTitle" xml:space="preserve">
+    <value>帮助、导览与设置</value>
+  </data>
+  <data name="Tutorial.HelpBody" xml:space="preserve">
+    <value>在标签页底部，问号打开指南，可在其中重新播放此导览；齿轮打开设置，可调整文字大小、配色和剧透。</value>
+  </data>
+  <data name="Tutorial.FinishTitle" xml:space="preserve">
+    <value>这就是这条路</value>
+  </data>
+  <data name="Tutorial.FinishBody" xml:space="preserve">
+    <value>每个任务都是一步，月亮会随你前行而盈满。可从帮助或设置中重新打开此导览；帮助中有每个主题的更多说明。</value>
+  </data>
+  <data name="WelcomeBackTitle" xml:space="preserve">
+    <value>离开期间</value>
+  </data>
+  <data name="WelcomeBackTitleFormat" xml:space="preserve">
+    <value>离开期间 · {0}</value>
+  </data>
+  <data name="WelcomeBackClose" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="WelcomeBackDontShow" xml:space="preserve">
+    <value>不再显示</value>
+  </data>
+  <data name="WelcomeBackDontShowTooltip" xml:space="preserve">
+    <value>不再为此角色自动打开。角色页上的“离开期间…”仍可打开；设置 › 提醒 可为所有角色关闭。</value>
+  </data>
+  <data name="WelcomeBackReading" xml:space="preserve">
+    <value>正在读取上次记录…</value>
+  </data>
+  <data name="WelcomeBackShowInJournal" xml:space="preserve">
+    <value>在任务日志中显示</value>
+  </data>
+  <data name="WelcomeBackAwayFormat" xml:space="preserve">
+    <value>上次记录于 {0:N0} 天前（{1:yyyy-MM-dd}）。</value>
+  </data>
+  <data name="WelcomeBackAwayOneDayFormat" xml:space="preserve">
+    <value>上次记录于 1 天前（{0:yyyy-MM-dd}）。</value>
+  </data>
+  <data name="WelcomeBackAwayToday" xml:space="preserve">
+    <value>上次记录于今天早些时候。</value>
+  </data>
+  <data name="WelcomeBackSinceRecordedFormat" xml:space="preserve">
+    <value>记录时的版本为 {0}。</value>
+  </data>
+  <data name="WelcomeBackSinceInferredFormat" xml:space="preserve">
+    <value>记录时的版本为 {0} 或更新（根据已完成的最新内容推断）。</value>
+  </data>
+  <data name="WelcomeBackSinceAnswerFormat" xml:space="preserve">
+    <value>你上次游玩是在 {0}x。</value>
+  </data>
+  <data name="WelcomeBackChange" xml:space="preserve">
+    <value>更改</value>
+  </data>
+  <data name="WelcomeBackChangeTooltip" xml:space="preserve">
+    <value>选择其他版本；此角色会记住你的选择。</value>
+  </data>
+  <data name="WelcomeBackNewestFormat" xml:space="preserve">
+    <value>游戏当前版本为 {0}。</value>
+  </data>
+  <data name="WelcomeBackAskTitle" xml:space="preserve">
+    <value>你上次游玩是什么时候？</value>
+  </data>
+  <data name="WelcomeBackAskBody" xml:space="preserve">
+    <value>Tsukimichi 没有此角色更早的记录可供对比。选择你上次游玩的版本，即可列出此后游戏新增的内容；此角色会记住你的选择。</value>
+  </data>
+  <data name="WelcomeBackAskPick" xml:space="preserve">
+    <value>选择版本</value>
+  </data>
+  <data name="WelcomeBackAskNew" xml:space="preserve">
+    <value>我是新玩家</value>
+  </data>
+  <data name="WelcomeBackAskNewTooltip" xml:space="preserve">
+    <value>没有需要补的内容：卡片会关闭，并且不再为此角色询问。</value>
+  </data>
+  <data name="WelcomeBackAskShow" xml:space="preserve">
+    <value>显示新增内容</value>
+  </data>
+  <data name="WelcomeBackAskSeriesFormat" xml:space="preserve">
+    <value>{0}x  （{1:N0} 个任务）</value>
+  </data>
+  <data name="WelcomeBackJournalTitle" xml:space="preserve">
+    <value>当时任务日志中的任务</value>
+  </data>
+  <data name="WelcomeBackJournalNowTitle" xml:space="preserve">
+    <value>任务日志中的任务</value>
+  </data>
+  <data name="WelcomeBackJournalNone" xml:space="preserve">
+    <value>当时任务日志中没有任务。</value>
+  </data>
+  <data name="WelcomeBackJournalNowNone" xml:space="preserve">
+    <value>任务日志中没有任务。</value>
+  </data>
+  <data name="WelcomeBackStillAtFormat" xml:space="preserve">
+    <value>仍在 {0}</value>
+  </data>
+  <data name="WelcomeBackStill" xml:space="preserve">
+    <value>仍在任务日志中</value>
+  </data>
+  <data name="WelcomeBackMoved" xml:space="preserve">
+    <value>已推进</value>
+  </data>
+  <data name="WelcomeBackCompleted" xml:space="preserve">
+    <value>此后已完成</value>
+  </data>
+  <data name="WelcomeBackDropped" xml:space="preserve">
+    <value>已不在任务日志中</value>
+  </data>
+  <data name="WelcomeBackInJournal" xml:space="preserve">
+    <value>在任务日志中</value>
+  </data>
+  <data name="WelcomeBackMoreFormat" xml:space="preserve">
+    <value>…另有 {0:N0} 个</value>
+  </data>
+  <data name="WelcomeBackRowTooltip" xml:space="preserve">
+    <value>点击在任务日志中显示。</value>
+  </data>
+  <data name="WelcomeBackMsqTitle" xml:space="preserve">
+    <value>主线任务</value>
+  </data>
+  <data name="WelcomeBackMsqComplete" xml:space="preserve">
+    <value>已完成</value>
+  </data>
+  <data name="WelcomeBackMsqThenFormat" xml:space="preserve">
+    <value>当时：{0}</value>
+  </data>
+  <data name="WelcomeBackMsqNowFormat" xml:space="preserve">
+    <value>现在：{0}</value>
+  </data>
+  <data name="WelcomeBackMsqDoneSinceFormat" xml:space="preserve">
+    <value>此后完成了 {0:N0} 个主线任务。</value>
+  </data>
+  <data name="WelcomeBackMsqDoneSinceOne" xml:space="preserve">
+    <value>此后完成了 1 个主线任务。</value>
+  </data>
+  <data name="WelcomeBackMsqShowTooltip" xml:space="preserve">
+    <value>在任务日志中选择下一个主线任务。</value>
+  </data>
+  <data name="WelcomeBackNewTitleFormat" xml:space="preserve">
+    <value>{0} 之后新增</value>
+  </data>
+  <data name="WelcomeBackNewTitleSeriesFormat" xml:space="preserve">
+    <value>{0}x 之后新增</value>
+  </data>
+  <data name="WelcomeBackNewTotalFormat" xml:space="preserve">
+    <value>{0:N0} 个任务：主线 {1:N0} 个，解锁 {2:N0} 个，支线 {3:N0} 个。</value>
+  </data>
+  <data name="WelcomeBackNewSeriesFormat" xml:space="preserve">
+    <value>{0}x · {1:N0} 个（主线 {2:N0} 个，解锁 {3:N0} 个，支线 {4:N0} 个）</value>
+  </data>
+  <data name="WelcomeBackNewShowTooltipFormat" xml:space="preserve">
+    <value>打开任务日志，并将“实装版本”设为 {0}x。</value>
+  </data>
+  <data name="WelcomeBackNewNone" xml:space="preserve">
+    <value>此后没有新增内容。</value>
+  </data>
+  <data name="WelcomeBackNewUnknown" xml:space="preserve">
+    <value>Tsukimichi 无法判断此记录是在哪个版本记录的，因此无法说明新增了什么。</value>
+  </data>
+  <data name="WelcomeBackNewUnknownPick" xml:space="preserve">
+    <value>告诉它你上次游玩的时间</value>
+  </data>
+  <data name="WelcomeBackNewNote" xml:space="preserve">
+    <value>季节活动任务每年都会回归，因此不列在这里；进行中的活动列在下方。</value>
+  </data>
+  <data name="WelcomeBackEventsTitle" xml:space="preserve">
+    <value>进行中的活动</value>
+  </data>
+  <data name="WelcomeBackEventReadyFormat" xml:space="preserve">
+    <value>{0} · {1:N0} 个可接受</value>
+  </data>
+  <data name="WelcomeBackLevelsTitle" xml:space="preserve">
+    <value>此后的等级变化</value>
+  </data>
+  <data name="WelcomeBackOpen" xml:space="preserve">
+    <value>离开期间…</value>
+  </data>
+  <data name="WelcomeBackOpenTooltip" xml:space="preserve">
+    <value>此角色之前在做什么、主线任务进行到哪里，以及游戏此后新增了什么：基于你上次长时间离开前的记录，或你所说的上次游玩的版本。</value>
+  </data>
+  <data name="WelcomeBackConfigDays" xml:space="preserve">
+    <value>回归卡片显示时机</value>
+  </data>
+  <data name="WelcomeBackConfigDaysFormat" xml:space="preserve">
+    <value>%d 天后</value>
+  </data>
+  <data name="WelcomeBackConfigOff" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="WelcomeBackConfigHint" xml:space="preserve">
+    <value>回归时汇总离开期间的变化。关闭后永不显示。</value>
+  </data>
+  <data name="MainWindowTitle" xml:space="preserve">
+    <value>Tsukimichi###TsukimichiMain</value>
+  </data>
+  <data name="LoadingCatalog" xml:space="preserve">
+    <value>正在加载任务目录</value>
+  </data>
+  <data name="CatalogUnavailable" xml:space="preserve">
+    <value>任务目录不可用</value>
+  </data>
+  <data name="Retry" xml:space="preserve">
+    <value>重试</value>
+  </data>
+  <data name="Retrying" xml:space="preserve">
+    <value>正在重试</value>
+  </data>
+  <data name="SearchHint" xml:space="preserve">
+    <value>搜索任务、奖励或 ID</value>
+  </data>
+  <data name="SearchTooltip" xml:space="preserve">
+    <value>匹配任务名称、奖励名称和数字 ID。Ctrl+F 跳到这里</value>
+  </data>
+  <data name="ClearSearch" xml:space="preserve">
+    <value>清除搜索</value>
+  </data>
+  <data name="Filters" xml:space="preserve">
+    <value>筛选</value>
+  </data>
+  <data name="FiltersTooltip" xml:space="preserve">
+    <value>在树状目录上方的抽屉中显示或隐藏筛选条件</value>
+  </data>
+  <data name="NoCharacter" xml:space="preserve">
+    <value>无角色</value>
+  </data>
+  <data name="NoSnapshots" xml:space="preserve">
+    <value>尚无快照</value>
+  </data>
+  <data name="SyncLive" xml:space="preserve">
+    <value>实时</value>
+  </data>
+  <data name="SyncPollerPaused" xml:space="preserve">
+    <value>出错后已暂停读取游戏数据；正在重试</value>
+  </data>
+  <data name="SyncSnapshotFormat" xml:space="preserve">
+    <value>{0} 的快照</value>
+  </data>
+  <data name="StaleBannerFormat" xml:space="preserve">
+    <value>快照：{0}@{1}，{2}</value>
+  </data>
+  <data name="HelpButtonTooltip" xml:space="preserve">
+    <value>帮助</value>
+  </data>
+  <data name="SettingsButtonTooltip" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="ActionUnavailable" xml:space="preserve">
+    <value>暂不可用</value>
+  </data>
+  <data name="StatusFormat" xml:space="preserve">
+    <value>{0:N0} 个任务 · 显示 {1:N0} / {2:N0}</value>
+  </data>
+  <data name="StatusVersionFormat" xml:space="preserve">
+    <value>v{0}</value>
+  </data>
+  <data name="StatusLive" xml:space="preserve">
+    <value>实时</value>
+  </data>
+  <data name="StatusSnapshotFormat" xml:space="preserve">
+    <value>快照 {0}</value>
+  </data>
+  <data name="StatusNoSnapshot" xml:space="preserve">
+    <value>未登录 · 浏览中</value>
+  </data>
+  <data name="StatusMsqFormat" xml:space="preserve">
+    <value>主线 · {0} ›</value>
+  </data>
+  <data name="StatusMsqComplete" xml:space="preserve">
+    <value>主线 · 已完成</value>
+  </data>
+  <data name="StatusMsqRoutesFormat" xml:space="preserve">
+    <value>主线 · {0}</value>
+  </data>
+  <data name="CharactersMsqRoutesFormat" xml:space="preserve">
+    <value>主线：{0} · {1}</value>
+  </data>
+  <data name="MsqProgressFormat" xml:space="preserve">
+    <value>{0} · 已完成 {1:N0} / {2:N0} 个主线任务</value>
+  </data>
+  <data name="MsqCompleteFormat" xml:space="preserve">
+    <value>主线任务已全部完成 · {0:N0} / {1:N0}</value>
+  </data>
+  <data name="MsqGiverFormat" xml:space="preserve">
+    <value>{0}，{1}</value>
+  </data>
+  <data name="MsqClickHint" xml:space="preserve">
+    <value>点击选择</value>
+  </data>
+  <data name="CharactersMsqFormat" xml:space="preserve">
+    <value>主线：{0} · 下一个：{1}（{2}）</value>
+  </data>
+  <data name="CharactersMsqNoGiverFormat" xml:space="preserve">
+    <value>主线：{0} · 下一个：{1}</value>
+  </data>
+  <data name="CharactersMsqComplete" xml:space="preserve">
+    <value>主线：已完成</value>
+  </data>
+  <data name="TabJournal" xml:space="preserve">
+    <value>任务日志</value>
+  </data>
+  <data name="TabMoonlit" xml:space="preserve">
+    <value>月光</value>
+  </data>
+  <data name="TabCharacters" xml:space="preserve">
+    <value>角色</value>
+  </data>
+  <data name="Placeholder" xml:space="preserve">
+    <value>将在下次合并中推出</value>
+  </data>
+  <data name="AllQuests" xml:space="preserve">
+    <value>全部任务</value>
+  </data>
+  <data name="FeatureUnlocks" xml:space="preserve">
+    <value>解锁任务</value>
+  </data>
+  <data name="RemovedFromGame" xml:space="preserve">
+    <value>已从游戏中移除</value>
+  </data>
+  <data name="FilingRuleFormat" xml:space="preserve">
+    <value>归入 {0}（规则 {1}：{2}）</value>
+  </data>
+  <data name="FilingCuratedFormat" xml:space="preserve">
+    <value>归入 {0}（人工覆盖）</value>
+  </data>
+  <data name="RemovedInPatchFormat" xml:space="preserve">
+    <value>已在 {0} 版本从游戏中移除</value>
+  </data>
+  <data name="RetiredRuleFormat" xml:space="preserve">
+    <value>规则 1：{0}</value>
+  </data>
+  <data name="RemovedByRuleFormat" xml:space="preserve">
+    <value>已从游戏中移除（规则 1：{0}）</value>
+  </data>
+  <data name="RetiredReason.PlaceholderIssuer" xml:space="preserve">
+    <value>占位委托人</value>
+  </data>
+  <data name="RetiredReason.Both" xml:space="preserve">
+    <value>占位委托人、隐藏标记</value>
+  </data>
+  <data name="RetiredReason.HiddenFlag" xml:space="preserve">
+    <value>隐藏标记</value>
+  </data>
+  <data name="FilingReason.2" xml:space="preserve">
+    <value>职业或特职入门</value>
+  </data>
+  <data name="FilingReason.3" xml:space="preserve">
+    <value>大国防联军</value>
+  </data>
+  <data name="FilingReason.4" xml:space="preserve">
+    <value>最近的已列出前置任务</value>
+  </data>
+  <data name="FilingReason.5" xml:space="preserve">
+    <value>最近的已列出后续任务</value>
+  </data>
+  <data name="FilingReason.6" xml:space="preserve">
+    <value>委托人所在区域</value>
+  </data>
+  <data name="FilingReason.7" xml:space="preserve">
+    <value>无依据</value>
+  </data>
+  <data name="FilingReason.Other" xml:space="preserve">
+    <value>规则 {0}</value>
+  </data>
+  <data name="Presets" xml:space="preserve">
+    <value>快速视图</value>
+  </data>
+  <data name="PresetFeatureQuestsTooltip" xml:space="preserve">
+    <value>解锁任务：副本、职业、技能、风脉泉、系统。最新版本系列的任务排在最前，其次是现在能动手的任务</value>
+  </data>
+  <data name="PresetLevelBandTooltip" xml:space="preserve">
+    <value>与当前职业等级相差五级以内的任务</value>
+  </data>
+  <data name="PresetStalledTooltip" xml:space="preserve">
+    <value>在任务日志中停留超过下方天数的任务</value>
+  </data>
+  <data name="PresetStorySidequestsTooltip" xml:space="preserve">
+    <value>带有任务日志插图、讲述小故事的支线任务，按区域排列；每段小故事按游玩顺序排列</value>
+  </data>
+  <data name="StoryBadgeLone" xml:space="preserve">
+    <value>只有一个任务的支线小故事：带有任务日志插图</value>
+  </data>
+  <data name="StalledDaysFormat" xml:space="preserve">
+    <value>%d 天</value>
+  </data>
+  <data name="StalledDaysLabel" xml:space="preserve">
+    <value>停滞判定</value>
+  </data>
+  <data name="StalledDaysTooltip" xml:space="preserve">
+    <value>已接受的任务闲置多久后会被列入“停滞”</value>
+  </data>
+  <data name="Overrides" xml:space="preserve">
+    <value>分类设置</value>
+  </data>
+  <data name="OverrideInherit" xml:space="preserve">
+    <value>继承</value>
+  </data>
+  <data name="OverrideOn" xml:space="preserve">
+    <value>开</value>
+  </data>
+  <data name="OverrideOff" xml:space="preserve">
+    <value>关</value>
+  </data>
+  <data name="NeedsSnapshot" xml:space="preserve">
+    <value>需要角色快照</value>
+  </data>
+  <data name="Advanced" xml:space="preserve">
+    <value>高级</value>
+  </data>
+  <data name="States" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="Expansions" xml:space="preserve">
+    <value>资料片</value>
+  </data>
+  <data name="LevelFormat" xml:space="preserve">
+    <value>Lv %d</value>
+  </data>
+  <data name="LevelMaxFormat" xml:space="preserve">
+    <value>至 %d</value>
+  </data>
+  <data name="LevelRangeChipFormat" xml:space="preserve">
+    <value>Lv {0}–{1}</value>
+  </data>
+  <data name="JobAll" xml:space="preserve">
+    <value>全部</value>
+  </data>
+  <data name="JobDowDom" xml:space="preserve">
+    <value>战斗/魔法</value>
+  </data>
+  <data name="JobDoh" xml:space="preserve">
+    <value>能工巧匠</value>
+  </data>
+  <data name="JobDol" xml:space="preserve">
+    <value>大地使者</value>
+  </data>
+  <data name="JobCurrentOnly" xml:space="preserve">
+    <value>仅当前职业</value>
+  </data>
+  <data name="JobCurrentOnlyTooltip" xml:space="preserve">
+    <value>限定当前职业的任务</value>
+  </data>
+  <data name="RewardHidden" xml:space="preserve">
+    <value>隐藏</value>
+  </data>
+  <data name="RewardShow" xml:space="preserve">
+    <value>显示</value>
+  </data>
+  <data name="RewardOnly" xml:space="preserve">
+    <value>仅此</value>
+  </data>
+  <data name="RepeatableOnly" xml:space="preserve">
+    <value>仅可重复</value>
+  </data>
+  <data name="SeasonalActiveOnly" xml:space="preserve">
+    <value>仅进行中的季节活动</value>
+  </data>
+  <data name="PinnedOnly" xml:space="preserve">
+    <value>仅置顶</value>
+  </data>
+  <data name="PinnedFirst" xml:space="preserve">
+    <value>置顶优先</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>重置</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>显示</value>
+  </data>
+  <data name="UiScale" xml:space="preserve">
+    <value>界面缩放</value>
+  </data>
+  <data name="UiScaleTooltip" xml:space="preserve">
+    <value>在卫月全局缩放的基础上，此窗口的文字和布局大小</value>
+  </data>
+  <data name="IconScale" xml:space="preserve">
+    <value>图标缩放</value>
+  </data>
+  <data name="IconScaleTooltip" xml:space="preserve">
+    <value>月相、奖励图标和横幅相对于文字的大小</value>
+  </data>
+  <data name="ResetDisplay" xml:space="preserve">
+    <value>默认大小</value>
+  </data>
+  <data name="ResetDisplayTooltip" xml:space="preserve">
+    <value>恢复默认的界面和图标缩放</value>
+  </data>
+  <data name="HideCompletedTooltip" xml:space="preserve">
+    <value>从列表中去掉已完成和无法接受的任务</value>
+  </data>
+  <data name="AvailableOnlyTooltip" xml:space="preserve">
+    <value>只保留现在能动手的任务：可接受、其他职业可接和进行中</value>
+  </data>
+  <data name="OverridesTooltip" xml:space="preserve">
+    <value>为单个分类开启或关闭此筛选</value>
+  </data>
+  <data name="PinnedFirstTooltip" xml:space="preserve">
+    <value>无论如何排序，都将置顶的任务保持在列表顶部</value>
+  </data>
+  <data name="StatesTooltip" xml:space="preserve">
+    <value>取消勾选某个状态即可隐藏该状态的任务</value>
+  </data>
+  <data name="ExpansionsTooltip" xml:space="preserve">
+    <value>勾选资料片只保留其任务；都不勾选则全部保留</value>
+  </data>
+  <data name="LevelRangeTooltip" xml:space="preserve">
+    <value>保留等级在范围内的任务；将上限拖到 100 即不设上限</value>
+  </data>
+  <data name="JobCategoryTooltip" xml:space="preserve">
+    <value>保留限定某一职业大类或恰好限定当前职业的任务</value>
+  </data>
+  <data name="RewardKindsTooltip" xml:space="preserve">
+    <value>按奖励种类：“隐藏”去掉给予该奖励的任务，“仅此”只保留这些任务</value>
+  </data>
+  <data name="RepeatableOnlyTooltip" xml:space="preserve">
+    <value>只保留每日、每周等可重复任务</value>
+  </data>
+  <data name="SeasonalActiveOnlyTooltip" xml:space="preserve">
+    <value>只保留活动正在进行的季节活动任务</value>
+  </data>
+  <data name="IncludeUnlistedTooltip" xml:space="preserve">
+    <value>在“全部任务”和“解锁任务”下也显示已从游戏中移除的任务</value>
+  </data>
+  <data name="PinnedOnlyTooltip" xml:space="preserve">
+    <value>只保留你置顶的任务</value>
+  </data>
+  <data name="ResetTooltip" xml:space="preserve">
+    <value>清除所有筛选条件和搜索</value>
+  </data>
+  <data name="ResetFilters" xml:space="preserve">
+    <value>重置筛选</value>
+  </data>
+  <data name="NothingMatchesCombination" xml:space="preserve">
+    <value>没有哪一个筛选条件单独造成此结果；请放宽几个条件或重置。</value>
+  </data>
+  <data name="ScopeEmpty" xml:space="preserve">
+    <value>此节点没有任务。</value>
+  </data>
+  <data name="ChipStateFormat" xml:space="preserve">
+    <value>状态：{0}</value>
+  </data>
+  <data name="ChipStateSeparator" xml:space="preserve">
+    <value>、</value>
+  </data>
+  <data name="ChipTooltip" xml:space="preserve">
+    <value>点击清除</value>
+  </data>
+  <data name="ChipStateTooltipFormat" xml:space="preserve">
+    <value>隐藏：{0}</value>
+  </data>
+  <data name="FillingMoonTooltip" xml:space="preserve">
+    <value>已完成 / 总数</value>
+  </data>
+  <data name="ColumnGlyph" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="ColumnName" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="ColumnLevel" xml:space="preserve">
+    <value>Lv</value>
+  </data>
+  <data name="ColumnJob" xml:space="preserve">
+    <value>职业</value>
+  </data>
+  <data name="ColumnStatus" xml:space="preserve">
+    <value>情况</value>
+  </data>
+  <data name="ColumnExpansion" xml:space="preserve">
+    <value>版本</value>
+  </data>
+  <data name="ColumnRewards" xml:space="preserve">
+    <value>奖励</value>
+  </data>
+  <data name="ColumnGlyphTooltip" xml:space="preserve">
+    <value>以月相和行边缘细条的花纹表示任务状态（悬停可查看名称）；点击按状态排序</value>
+  </data>
+  <data name="ColumnNameTooltip" xml:space="preserve">
+    <value>任务名称；点击排序，右键点击表头可隐藏列</value>
+  </data>
+  <data name="ColumnLevelTooltip" xml:space="preserve">
+    <value>任务等级；点击排序</value>
+  </data>
+  <data name="ColumnJobTooltip" xml:space="preserve">
+    <value>可接受者：任意、某一职业（带图标）或某一职业大类；悬停可查看名称</value>
+  </data>
+  <data name="ColumnStatusTooltip" xml:space="preserve">
+    <value>任务为何尚不可接受：第一个未满足的条件，或下一步要做什么</value>
+  </data>
+  <data name="ColumnExpansionTooltip" xml:space="preserve">
+    <value>任务所属的资料片；点击排序</value>
+  </data>
+  <data name="ColumnRewardsTooltip" xml:space="preserve">
+    <value>可获得的物品和收藏品：最多四个图标；悬停可查看详情</value>
+  </data>
+  <data name="JobAny" xml:space="preserve">
+    <value>任意</value>
+  </data>
+  <data name="JobMulti" xml:space="preserve">
+    <value>多职业</value>
+  </data>
+  <data name="JobDohDol" xml:space="preserve">
+    <value>生产/采集</value>
+  </data>
+  <data name="Pin" xml:space="preserve">
+    <value>置顶</value>
+  </data>
+  <data name="Unpin" xml:space="preserve">
+    <value>取消置顶</value>
+  </data>
+  <data name="FlagOnMap" xml:space="preserve">
+    <value>在地图上标点</value>
+  </data>
+  <data name="OpenJournal" xml:space="preserve">
+    <value>打开任务日志</value>
+  </data>
+  <data name="OpenJournalUnavailable" xml:space="preserve">
+    <value>只有任务日志中的任务（已接受或已完成）才能在游戏任务日志中打开。</value>
+  </data>
+  <data name="CopyName" xml:space="preserve">
+    <value>复制名称</value>
+  </data>
+  <data name="CopyCoordinates" xml:space="preserve">
+    <value>复制坐标</value>
+  </data>
+  <data name="CopyCoordinatesTooltip" xml:space="preserve">
+    <value>将“地点 (x.x, y.y)”复制到剪贴板，可直接粘贴到聊天栏</value>
+  </data>
+  <data name="ShowPath" xml:space="preserve">
+    <value>显示路线</value>
+  </data>
+  <data name="QuestMapGraph" xml:space="preserve">
+    <value>Quest Map 关系图</value>
+  </data>
+  <data name="LinkInChat" xml:space="preserve">
+    <value>发送到聊天栏</value>
+  </data>
+  <data name="Report" xml:space="preserve">
+    <value>报告</value>
+  </data>
+  <data name="ReportTooltip" xml:space="preserve">
+    <value>将此任务的诊断信息块复制到剪贴板，可直接粘贴到 GitHub issue：版本、任务、状态、每个条件的判定以及判定所依据的输入。不含任何角色身份信息。</value>
+  </data>
+  <data name="ReportCopied" xml:space="preserve">
+    <value>已复制 · 请粘贴到 GitHub issue</value>
+  </data>
+  <data name="ReportClipboardFailed" xml:space="preserve">
+    <value>剪贴板拒绝了文本；请重试。</value>
+  </data>
+  <data name="ReportCopiedChatFormat" xml:space="preserve">
+    <value>已将 {0} 的诊断信息块复制到剪贴板；请粘贴到 GitHub issue。</value>
+  </data>
+  <data name="ReportNoSelection" xml:space="preserve">
+    <value>请先选择一个任务，或指定任务名：/tsuki report &lt;任务名&gt;</value>
+  </data>
+  <data name="ReportNoMatchFormat" xml:space="preserve">
+    <value>没有与“{0}”匹配的任务。</value>
+  </data>
+  <data name="ItemSummaryFormat" xml:space="preserve">
+    <value>品级 {0} · {1}</value>
+  </data>
+  <data name="ItemLevelFormat" xml:space="preserve">
+    <value>品级 {0}</value>
+  </data>
+  <data name="SelectQuest" xml:space="preserve">
+    <value>在列表中选择一个任务，即可查看其接受条件、奖励和路线。</value>
+  </data>
+  <data name="QuestNotInCatalog" xml:space="preserve">
+    <value>任务不在目录中</value>
+  </data>
+  <data name="Requirements" xml:space="preserve">
+    <value>接受条件</value>
+  </data>
+  <data name="NoRequirements" xml:space="preserve">
+    <value>此任务没有任何限制。</value>
+  </data>
+  <data name="RequirementsNeedSnapshot" xml:space="preserve">
+    <value>有角色快照后才会评估接受条件。</value>
+  </data>
+  <data name="Rewards" xml:space="preserve">
+    <value>奖励</value>
+  </data>
+  <data name="NoRewards" xml:space="preserve">
+    <value>没有列出的奖励。</value>
+  </data>
+  <data name="Path" xml:space="preserve">
+    <value>路线</value>
+  </data>
+  <data name="FoldedRunCollapseTooltip" xml:space="preserve">
+    <value>折叠已完成的步骤</value>
+  </data>
+  <data name="UniqueSection" xml:space="preserve">
+    <value>月光</value>
+  </data>
+  <data name="MarkedUniqueByYou" xml:space="preserve">
+    <value>你已标记为独有</value>
+  </data>
+  <data name="MarkedNotUniqueByYou" xml:space="preserve">
+    <value>你已标记为非独有</value>
+  </data>
+  <data name="RestoreOverride" xml:space="preserve">
+    <value>恢复</value>
+  </data>
+  <data name="RestoreOverrideTooltip" xml:space="preserve">
+    <value>删除你的判定；重新使用内置的奖励数据</value>
+  </data>
+  <data name="ListedInMoonlit" xml:space="preserve">
+    <value>已列入月光珍藏。</value>
+  </data>
+  <data name="NotListedInMoonlit" xml:space="preserve">
+    <value>未列入月光珍藏。</value>
+  </data>
+  <data name="MarkUnique" xml:space="preserve">
+    <value>标记为独有</value>
+  </data>
+  <data name="MarkUniqueTooltip" xml:space="preserve">
+    <value>将此任务作为你确认的独有奖励加入月光珍藏</value>
+  </data>
+  <data name="MarkUniqueNoteHint" xml:space="preserve">
+    <value>备注：哪项奖励是独有的</value>
+  </data>
+  <data name="MarkNotUniqueNoteHint" xml:space="preserve">
+    <value>备注：为何不是独有（可选）</value>
+  </data>
+  <data name="VerdictHoldCountdownFormat" xml:space="preserve">
+    <value>按住… （{0:0.0} 秒）</value>
+  </data>
+  <data name="VerdictUndoMarkedUnique" xml:space="preserve">
+    <value>已标记为独有</value>
+  </data>
+  <data name="VerdictUndoMarkedNotUnique" xml:space="preserve">
+    <value>已作为非独有隐藏</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="Giver" xml:space="preserve">
+    <value>委托人</value>
+  </data>
+  <data name="NoGiver" xml:space="preserve">
+    <value>没有记录委托人。</value>
+  </data>
+  <data name="MetTooltip" xml:space="preserve">
+    <value>已满足</value>
+  </data>
+  <data name="UnmetTooltip" xml:space="preserve">
+    <value>未满足</value>
+  </data>
+  <data name="HeaderLineFormat" xml:space="preserve">
+    <value>{0} · Lv {1} · {2}</value>
+  </data>
+  <data name="ReadyOnJobFormat" xml:space="preserve">
+    <value>{0}可接受</value>
+  </data>
+  <data name="Pinned" xml:space="preserve">
+    <value>已置顶</value>
+  </data>
+  <data name="AndMoreFormat" xml:space="preserve">
+    <value>另有 {0} 个</value>
+  </data>
+  <data name="NoMatches" xml:space="preserve">
+    <value>没有匹配的任务。</value>
+  </data>
+  <data name="CatalogNotReady" xml:space="preserve">
+    <value>任务目录仍在加载。</value>
+  </data>
+  <data name="ChatNewlyAvailableFormat" xml:space="preserve">
+    <value>现在可以接受：{0}</value>
+  </data>
+  <data name="ConfigSectionItemHints" xml:space="preserve">
+    <value>物品提示</value>
+  </data>
+  <data name="ConfigItemHints" xml:space="preserve">
+    <value>悬停物品时显示奖励提示</value>
+  </data>
+  <data name="ConfigItemHintsHint" xml:space="preserve">
+    <value>用一小行写明奖励该物品的任务，以及是否已完成。</value>
+  </data>
+  <data name="ConfigItemContextMenu" xml:space="preserve">
+    <value>物品右键菜单项</value>
+  </data>
+  <data name="ConfigItemContextMenuHint" xml:space="preserve">
+    <value>右键点击物品即可定位奖励该物品的任务。</value>
+  </data>
+  <data name="CommandAliasHelp" xml:space="preserve">
+    <value>/tsukimichi 的简写；所有子命令都可使用。</value>
+  </data>
+  <data name="JustNow" xml:space="preserve">
+    <value>刚刚</value>
+  </data>
+  <data name="MinutesAgoFormat" xml:space="preserve">
+    <value>{0} 分钟前</value>
+  </data>
+  <data name="HoursAgoFormat" xml:space="preserve">
+    <value>{0} 小时前</value>
+  </data>
+  <data name="DaysAgoFormat" xml:space="preserve">
+    <value>{0} 天前</value>
+  </data>
+  <data name="RequirementName.Retired" xml:space="preserve">
+    <value>已移除</value>
+  </data>
+  <data name="RequirementName.Foreclosure" xml:space="preserve">
+    <value>互斥</value>
+  </data>
+  <data name="RequirementName.ExpansionCap" xml:space="preserve">
+    <value>资料片</value>
+  </data>
+  <data name="RequirementName.LevelCap" xml:space="preserve">
+    <value>等级上限</value>
+  </data>
+  <data name="RequirementName.ClassJob" xml:space="preserve">
+    <value>职业</value>
+  </data>
+  <data name="RequirementName.Level" xml:space="preserve">
+    <value>等级</value>
+  </data>
+  <data name="RequirementName.PreviousQuests" xml:space="preserve">
+    <value>前置任务</value>
+  </data>
+  <data name="RequirementName.GrandCompany" xml:space="preserve">
+    <value>大国防联军</value>
+  </data>
+  <data name="RequirementName.GrandCompanyRank" xml:space="preserve">
+    <value>大国防联军军衔</value>
+  </data>
+  <data name="RequirementName.TribeRank" xml:space="preserve">
+    <value>友好部族友好度等级</value>
+  </data>
+  <data name="RequirementName.TribeReputation" xml:space="preserve">
+    <value>友好部族友好度</value>
+  </data>
+  <data name="RequirementName.TribeAllowance" xml:space="preserve">
+    <value>剩余次数</value>
+  </data>
+  <data name="RequirementName.TribeDailyOffer" xml:space="preserve">
+    <value>每日委托</value>
+  </data>
+  <data name="RequirementName.DutyCompletion" xml:space="preserve">
+    <value>副本</value>
+  </data>
+  <data name="RequirementName.Seasonal" xml:space="preserve">
+    <value>季节活动</value>
+  </data>
+  <data name="RequirementName.AcceptCondition" xml:space="preserve">
+    <value>条件</value>
+  </data>
+  <data name="RequirementName.Mount" xml:space="preserve">
+    <value>坐骑</value>
+  </data>
+  <data name="RequirementName.House" xml:space="preserve">
+    <value>房屋</value>
+  </data>
+  <data name="RequirementName.Achievement" xml:space="preserve">
+    <value>成就</value>
+  </data>
+  <data name="RequirementName.CustomDeliveryRank" xml:space="preserve">
+    <value>老主顾</value>
+  </data>
+  <data name="RequirementName.CarrierLevel" xml:space="preserve">
+    <value>配送等级</value>
+  </data>
+  <data name="RewardKindName.Item" xml:space="preserve">
+    <value>物品</value>
+  </data>
+  <data name="RewardKindName.OptionalItem" xml:space="preserve">
+    <value>可选物品</value>
+  </data>
+  <data name="RewardKindName.Emote" xml:space="preserve">
+    <value>情感动作</value>
+  </data>
+  <data name="RewardKindName.Action" xml:space="preserve">
+    <value>技能</value>
+  </data>
+  <data name="RewardKindName.GeneralAction" xml:space="preserve">
+    <value>通用技能</value>
+  </data>
+  <data name="RewardKindName.Instance" xml:space="preserve">
+    <value>副本</value>
+  </data>
+  <data name="RewardKindName.ClassJob" xml:space="preserve">
+    <value>职业</value>
+  </data>
+  <data name="RewardKindName.Other" xml:space="preserve">
+    <value>其他</value>
+  </data>
+  <data name="RewardKindName.ArtifactGear" xml:space="preserve">
+    <value>传奇武器或特殊武器</value>
+  </data>
+  <data name="RewardKindName.Mount" xml:space="preserve">
+    <value>坐骑</value>
+  </data>
+  <data name="RewardKindName.Minion" xml:space="preserve">
+    <value>宠物</value>
+  </data>
+  <data name="RewardKindName.Orchestrion" xml:space="preserve">
+    <value>乐谱</value>
+  </data>
+  <data name="RewardKindName.TripleTriadCard" xml:space="preserve">
+    <value>九宫幻卡</value>
+  </data>
+  <data name="RewardKindName.Ornament" xml:space="preserve">
+    <value>时尚配饰</value>
+  </data>
+  <data name="RewardKindName.Barding" xml:space="preserve">
+    <value>鸟甲</value>
+  </data>
+  <data name="RewardKindName.Hairstyle" xml:space="preserve">
+    <value>发型</value>
+  </data>
+  <data name="RewardKindName.AetherCurrent" xml:space="preserve">
+    <value>风脉泉</value>
+  </data>
+  <data name="RewardKindName.BlueMageSpell" xml:space="preserve">
+    <value>青魔法</value>
+  </data>
+  <data name="RewardKindName.Trait" xml:space="preserve">
+    <value>特性</value>
+  </data>
+  <data name="RewardKindName.Achievement" xml:space="preserve">
+    <value>成就</value>
+  </data>
+  <data name="RewardKindName.Title" xml:space="preserve">
+    <value>称号</value>
+  </data>
+  <data name="RewardKindName.DutyUnlock" xml:space="preserve">
+    <value>副本解锁</value>
+  </data>
+  <data name="RewardKindName.SystemUnlock" xml:space="preserve">
+    <value>系统解锁</value>
+  </data>
+  <data name="ExpansionShort.0" xml:space="preserve">
+    <value>重生</value>
+  </data>
+  <data name="ExpansionShort.1" xml:space="preserve">
+    <value>苍穹</value>
+  </data>
+  <data name="ExpansionShort.2" xml:space="preserve">
+    <value>红莲</value>
+  </data>
+  <data name="ExpansionShort.3" xml:space="preserve">
+    <value>暗影</value>
+  </data>
+  <data name="ExpansionShort.4" xml:space="preserve">
+    <value>晓月</value>
+  </data>
+  <data name="ExpansionShort.5" xml:space="preserve">
+    <value>金曦</value>
+  </data>
+  <data name="Core.Chain.Story" xml:space="preserve">
+    <value>剧情：{0}</value>
+  </data>
+  <data name="Core.Why.NoEvaluation" xml:space="preserve">
+    <value>未确认 · 尚未评估任何角色</value>
+  </data>
+  <data name="Core.Why.TalkToIn" xml:space="preserve">
+    <value>{0} — 去 {2} 找 {1}</value>
+  </data>
+  <data name="Core.Why.TalkTo" xml:space="preserve">
+    <value>{0} — 去找 {1}</value>
+  </data>
+  <data name="Core.Why.Note" xml:space="preserve">
+    <value>注意：{0}</value>
+  </data>
+  <data name="Core.Diff.MainScenario" xml:space="preserve">
+    <value>主线任务</value>
+  </data>
+  <data name="Core.Diff.Feature" xml:space="preserve">
+    <value>解锁任务</value>
+  </data>
+  <data name="Core.Diff.Side" xml:space="preserve">
+    <value>支线任务</value>
+  </data>
+  <data name="Core.Diff.UniqueRewardOne" xml:space="preserve">
+    <value>{0} 项独有奖励</value>
+  </data>
+  <data name="Core.Diff.UniqueRewards" xml:space="preserve">
+    <value>{0} 项独有奖励</value>
+  </data>
+  <data name="Core.Blocker.RemovedFromGame" xml:space="preserve">
+    <value>已从游戏中移除</value>
+  </data>
+  <data name="Core.Blocker.AnotherChoice" xml:space="preserve">
+    <value>已做出其他选择</value>
+  </data>
+  <data name="Core.Blocker.AnotherJob" xml:space="preserve">
+    <value>其他职业</value>
+  </data>
+  <data name="Core.Blocker.NotChecked.CustomDeliveryRank" xml:space="preserve">
+    <value>老主顾满意度等级</value>
+  </data>
+  <data name="Core.Blocker.NotChecked.CarrierLevel" xml:space="preserve">
+    <value>配送等级</value>
+  </data>
+  <data name="Core.Blocker.NotChecked.Mount" xml:space="preserve">
+    <value>坐骑</value>
+  </data>
+  <data name="Core.Blocker.NotChecked.House" xml:space="preserve">
+    <value>房屋</value>
+  </data>
+  <data name="Core.Blocker.NotChecked.Achievements" xml:space="preserve">
+    <value>成就</value>
+  </data>
+  <data name="Core.Blocker.NotChecked.AcceptCondition" xml:space="preserve">
+    <value>接受条件</value>
+  </data>
+  <data name="Core.Blocker.Allowance" xml:space="preserve">
+    <value>剩余次数：今日已用完</value>
+  </data>
+  <data name="Core.Blocker.NotOffered" xml:space="preserve">
+    <value>今日未提供</value>
+  </data>
+  <data name="Core.Blocker.Mount" xml:space="preserve">
+    <value>坐骑</value>
+  </data>
+  <data name="Core.Blocker.House" xml:space="preserve">
+    <value>房屋</value>
+  </data>
+  <data name="Core.Blocker.SeasonalEnded" xml:space="preserve">
+    <value>季节活动：已结束</value>
+  </data>
+  <data name="Core.Blocker.SeasonalChapterNotOpen" xml:space="preserve">
+    <value>季节活动：章节尚未开放</value>
+  </data>
+  <data name="Core.Blocker.SeasonalChapterOver" xml:space="preserve">
+    <value>季节活动：章节已结束</value>
+  </data>
+  <data name="Core.Blocker.SeasonalNotRunning" xml:space="preserve">
+    <value>季节活动：未开启</value>
+  </data>
+  <data name="Core.State.Ready" xml:space="preserve">
+    <value>可接受</value>
+  </data>
+  <data name="Core.Plan.Title" xml:space="preserve">
+    <value>清完蓝加号</value>
+  </data>
+  <data name="Core.Plan.Footer" xml:space="preserve">
+    <value>由 Tsukimichi（卫月插件）生成</value>
+  </data>
+  <data name="Core.Plan.KindNames" xml:space="preserve">
+    <value>{0}：{1}</value>
+  </data>
+  <data name="Core.Plan.More" xml:space="preserve">
+    <value> 另有 {0} 个</value>
+  </data>
+  <data name="Core.Plan.Unlocks" xml:space="preserve">
+    <value>解锁：{0}</value>
+  </data>
+  <data name="Core.Plan.LeadsTo" xml:space="preserve">
+    <value>通往：{0}</value>
+  </data>
+  <data name="Core.Plan.Level" xml:space="preserve">
+    <value>Lv {0}</value>
+  </data>
+  <data name="Core.Unlock.Dungeon" xml:space="preserve">
+    <value>迷宫挑战</value>
+  </data>
+  <data name="Core.Unlock.Trial" xml:space="preserve">
+    <value>讨伐歼灭战</value>
+  </data>
+  <data name="Core.Unlock.NormalRaid" xml:space="preserve">
+    <value>大型任务</value>
+  </data>
+  <data name="Core.Unlock.AllianceRaid" xml:space="preserve">
+    <value>团队任务</value>
+  </data>
+  <data name="Core.Unlock.FieldOperation" xml:space="preserve">
+    <value>特殊场景探索</value>
+  </data>
+  <data name="Core.Unlock.Job" xml:space="preserve">
+    <value>职业</value>
+  </data>
+  <data name="Core.Unlock.Society" xml:space="preserve">
+    <value>友好部族</value>
+  </data>
+  <data name="Core.Unlock.Flying" xml:space="preserve">
+    <value>飞行</value>
+  </data>
+  <data name="Core.Unlock.System" xml:space="preserve">
+    <value>系统</value>
+  </data>
+  <data name="Core.Unlock.Other" xml:space="preserve">
+    <value>其他</value>
+  </data>
+  <data name="Core.Spoiler.Placeholder" xml:space="preserve">
+    <value>主线任务（Lv {0}）</value>
+  </data>
+  <data name="Core.Route.QuestFallback" xml:space="preserve">
+    <value>任务</value>
+  </data>
+  <data name="Core.Route.Title" xml:space="preserve">
+    <value>前往 {0} 的路线</value>
+  </data>
+  <data name="Core.Route.AlreadyUnlocked" xml:space="preserve">
+    <value>已解锁</value>
+  </data>
+  <data name="Core.Route.NoQuest" xml:space="preserve">
+    <value>未知解锁任务</value>
+  </data>
+  <data name="Core.Route.IncludesLockedOut" xml:space="preserve">
+    <value>包含无法接受的任务</value>
+  </data>
+  <data name="Core.Route.AfterMainScenario" xml:space="preserve">
+    <value>主线任务之后</value>
+  </data>
+  <data name="Core.Route.Milestone" xml:space="preserve">
+    <value>主线任务：{0}</value>
+  </data>
+  <data name="Core.Route.Level" xml:space="preserve">
+    <value>Lv {0}</value>
+  </data>
+  <data name="Core.Route.MsqMark" xml:space="preserve">
+    <value>（主线）</value>
+  </data>
+  <data name="Core.Route.TargetMark" xml:space="preserve">
+    <value>目标</value>
+  </data>
+  <data name="Core.Route.OrInsteadOne" xml:space="preserve">
+    <value>或改为：{0}（{1} 个任务）</value>
+  </data>
+  <data name="Core.Route.OrInstead" xml:space="preserve">
+    <value>或改为：{0}（{1} 个任务）</value>
+  </data>
+  <data name="Core.Route.QuestId" xml:space="preserve">
+    <value>任务 {0}</value>
+  </data>
+  <data name="Core.Route.NothingLeft" xml:space="preserve">
+    <value>无需再做什么</value>
+  </data>
+  <data name="Core.Route.CountOne" xml:space="preserve">
+    <value>{0} 个任务</value>
+  </data>
+  <data name="Core.Route.Count" xml:space="preserve">
+    <value>{0} 个任务</value>
+  </data>
+  <data name="Core.Route.LevelRange" xml:space="preserve">
+    <value>Lv {0}–{1}</value>
+  </data>
+  <data name="Core.Route.MsqLabel" xml:space="preserve">
+    <value>主线：</value>
+  </data>
+  <data name="Core.Age.JustNow" xml:space="preserve">
+    <value>刚刚</value>
+  </data>
+  <data name="Core.Age.Minutes" xml:space="preserve">
+    <value>{0} 分钟前</value>
+  </data>
+  <data name="Core.Age.Hours" xml:space="preserve">
+    <value>{0} 小时前</value>
+  </data>
+  <data name="Core.Age.OneDay" xml:space="preserve">
+    <value>1 天前</value>
+  </data>
+  <data name="Core.Age.Days" xml:space="preserve">
+    <value>{0} 天前</value>
+  </data>
+  <data name="Core.Seasonal.Ends" xml:space="preserve">
+    <value>{0}结束（Lodestone）</value>
+  </data>
+  <data name="Core.Seasonal.NamedEnds" xml:space="preserve">
+    <value>{0}：{1}结束（Lodestone）</value>
+  </data>
+  <data name="Core.Seasonal.Announced" xml:space="preserve">
+    <value>公告于 {0} 结束（Lodestone）</value>
+  </data>
+  <data name="Core.Seasonal.RunningNow" xml:space="preserve">
+    <value>进行中</value>
+  </data>
+  <data name="Core.Seasonal.Notice" xml:space="preserve">
+    <value>{0}进行中：{1} 个任务可接受</value>
+  </data>
+  <data name="Core.Seasonal.NoticeOne" xml:space="preserve">
+    <value>{0}进行中：{1} 个任务可接受</value>
+  </data>
+  <data name="Core.Seasonal.NoticeEnd" xml:space="preserve">
+    <value>（{0}结束）</value>
+  </data>
+  <data name="Core.Culture" xml:space="preserve">
+    <value>zh-CN</value>
+  </data>
+  <data name="Core.Seasonal.DateFormat" xml:space="preserve">
+    <value>M月d日</value>
+  </data>
+  <data name="Core.Seasonal.DateYearFormat" xml:space="preserve">
+    <value>yyyy年M月d日</value>
+  </data>
+  <data name="Core.Seasonal.EventId" xml:space="preserve">
+    <value>季节活动 {0}</value>
+  </data>
+  <data name="Core.Todo.ReadyOnJob" xml:space="preserve">
+    <value>{0}可接受</value>
+  </data>
+  <data name="Core.Todo.Level" xml:space="preserve">
+    <value>Lv {0}</value>
+  </data>
+  <data name="Core.Todo.PlanLeft" xml:space="preserve">
+    <value>剩余 {0}</value>
+  </data>
+  <data name="Core.Msq.DoneShort" xml:space="preserve">
+    <value>已完成</value>
+  </data>
+  <data name="Core.Msq.NotStarted" xml:space="preserve">
+    <value>未开始</value>
+  </data>
+  <data name="Core.Msq.Done" xml:space="preserve">
+    <value>已完成</value>
+  </data>
+  <data name="Core.Msq.Progress" xml:space="preserve">
+    <value>{0:N0} / {1:N0}</value>
+  </data>
+  <data name="Core.Msq.Route" xml:space="preserve">
+    <value>路线 {0}</value>
+  </data>
+  <data name="Core.Msq.RouteLine" xml:space="preserve">
+    <value>{0}：{1}</value>
+  </data>
+  <data name="Core.Msq.Next" xml:space="preserve">
+    <value>下一个：{0}（{1}）</value>
+  </data>
+  <data name="Core.Msq.OneRouteToGo" xml:space="preserve">
+    <value>还剩 1 条路线</value>
+  </data>
+  <data name="Core.Msq.RoutesToGo" xml:space="preserve">
+    <value>还剩 {0:N0} 条路线</value>
+  </data>
+  <data name="Core.Msq.JoinAny" xml:space="preserve">
+    <value>完成其中一条后，路线会在 {0} 汇合（{1}）</value>
+  </data>
+  <data name="Core.Msq.JoinAll" xml:space="preserve">
+    <value>全部完成后，路线会在 {0} 汇合（{1}）</value>
+  </data>
+  <data name="Core.State.ReadyOnOtherJob" xml:space="preserve">
+    <value>其他职业可接</value>
+  </data>
+  <data name="Core.State.Accepted" xml:space="preserve">
+    <value>进行中</value>
+  </data>
+  <data name="Core.State.Blocked" xml:space="preserve">
+    <value>条件未满足</value>
+  </data>
+  <data name="Core.State.DoneToday" xml:space="preserve">
+    <value>今日已完成</value>
+  </data>
+  <data name="Core.State.DoneThisWeek" xml:space="preserve">
+    <value>本周已完成</value>
+  </data>
+  <data name="Core.State.DoneThisCycle" xml:space="preserve">
+    <value>本期已完成</value>
+  </data>
+  <data name="Core.State.Completed" xml:space="preserve">
+    <value>已完成</value>
+  </data>
+  <data name="Core.State.Foreclosed" xml:space="preserve">
+    <value>无法接受</value>
+  </data>
+  <data name="Core.State.Unknown" xml:space="preserve">
+    <value>未确认</value>
+  </data>
+  <data name="Core.HighContrast.Ready" xml:space="preserve">
+    <value>明亮半圆，粗竖条</value>
+  </data>
+  <data name="Core.HighContrast.ReadyOnOtherJob" xml:space="preserve">
+    <value>暗淡半圆，空心竖条</value>
+  </data>
+  <data name="Core.HighContrast.Accepted" xml:space="preserve">
+    <value>明亮凸月，大封印</value>
+  </data>
+  <data name="Core.HighContrast.Blocked" xml:space="preserve">
+    <value>空心圆盘，粗边</value>
+  </data>
+  <data name="Core.HighContrast.DoneThisCycle" xml:space="preserve">
+    <value>暗淡凸月，对勾</value>
+  </data>
+  <data name="Core.HighContrast.Completed" xml:space="preserve">
+    <value>明亮实心圆盘</value>
+  </data>
+  <data name="Core.HighContrast.Foreclosed" xml:space="preserve">
+    <value>粗斜线</value>
+  </data>
+  <data name="Core.HighContrast.Unknown" xml:space="preserve">
+    <value>虚线边</value>
+  </data>
+  <data name="Core.Glyph.Ready" xml:space="preserve">
+    <value>上弦月，微光</value>
+  </data>
+  <data name="Core.Glyph.ReadyOnOtherJob" xml:space="preserve">
+    <value>上弦月，银色，金环</value>
+  </data>
+  <data name="Core.Glyph.Accepted" xml:space="preserve">
+    <value>盈凸月，封印，银环</value>
+  </data>
+  <data name="Core.Glyph.Blocked" xml:space="preserve">
+    <value>新月，银环</value>
+  </data>
+  <data name="Core.Glyph.DoneThisCycle" xml:space="preserve">
+    <value>亏凸月，银色</value>
+  </data>
+  <data name="Core.Glyph.Completed" xml:space="preserve">
+    <value>满月</value>
+  </data>
+  <data name="Core.Glyph.Foreclosed" xml:space="preserve">
+    <value>月食</value>
+  </data>
+  <data name="Core.Glyph.Unknown" xml:space="preserve">
+    <value>朦胧月</value>
+  </data>
+  <data name="Core.Stripe.Completed" xml:space="preserve">
+    <value>整条</value>
+  </data>
+  <data name="Core.Stripe.Accepted" xml:space="preserve">
+    <value>双条</value>
+  </data>
+  <data name="Core.Stripe.Ready" xml:space="preserve">
+    <value>短条</value>
+  </data>
+  <data name="Core.Stripe.ReadyOnOtherJob" xml:space="preserve">
+    <value>中间刻度</value>
+  </data>
+  <data name="Core.Stripe.DoneThisCycle" xml:space="preserve">
+    <value>下半条</value>
+  </data>
+  <data name="Core.Stripe.Blocked" xml:space="preserve">
+    <value>无条</value>
+  </data>
+  <data name="Core.Stripe.Foreclosed" xml:space="preserve">
+    <value>虚线</value>
+  </data>
+  <data name="Core.Stripe.Unknown" xml:space="preserve">
+    <value>点线</value>
+  </data>
+  <data name="Meta.TranslationStatus" xml:space="preserve">
+    <value>draft</value>
+  </data>
+  <data name="Core.Blocker.Step" xml:space="preserve">
+    <value>第 {0} 步</value>
+  </data>
+  <data name="Core.Blocker.StepOf" xml:space="preserve">
+    <value>第 {0} 步，共 {1} 步</value>
+  </data>
+  <data name="Core.Blocker.NotChecked" xml:space="preserve">
+    <value>未确认：{0}</value>
+  </data>
+  <data name="Core.Blocker.ClosedBy" xml:space="preserve">
+    <value>因 {0} 无法接受</value>
+  </data>
+  <data name="Core.Blocker.Expansion" xml:space="preserve">
+    <value>资料片：{0}</value>
+  </data>
+  <data name="Core.Blocker.LevelCap" xml:space="preserve">
+    <value>Lv {0}，超过你的等级上限</value>
+  </data>
+  <data name="Core.Blocker.GrandCompany" xml:space="preserve">
+    <value>大国防联军：{0}</value>
+  </data>
+  <data name="Core.Blocker.TribeRankWith" xml:space="preserve">
+    <value>友好度等级：{1} {0}</value>
+  </data>
+  <data name="Core.Blocker.TribeRank" xml:space="preserve">
+    <value>友好度等级：{0}</value>
+  </data>
+  <data name="Core.Blocker.ReputationWith" xml:space="preserve">
+    <value>友好度：{1} 还差 {0}</value>
+  </data>
+  <data name="Core.Blocker.Reputation" xml:space="preserve">
+    <value>友好度：还差 {0}</value>
+  </data>
+  <data name="Core.Blocker.CarrierLevel" xml:space="preserve">
+    <value>莫古力快递：配送等级 {0}</value>
+  </data>
+  <data name="Core.Blocker.Level" xml:space="preserve">
+    <value>Lv {0}</value>
+  </data>
+  <data name="Core.Blocker.LevelOn" xml:space="preserve">
+    <value>{1} Lv {0}</value>
+  </data>
+  <data name="Core.Blocker.JobAnyYouAre" xml:space="preserve">
+    <value>职业：任意{0}，当前为 {1}</value>
+  </data>
+  <data name="Core.Blocker.JobAny" xml:space="preserve">
+    <value>职业：任意{0}</value>
+  </data>
+  <data name="Core.Blocker.JobYouAre" xml:space="preserve">
+    <value>职业：{0}，当前为 {1}</value>
+  </data>
+  <data name="Core.Blocker.Job" xml:space="preserve">
+    <value>职业：{0}</value>
+  </data>
+  <data name="Core.Blocker.After" xml:space="preserve">
+    <value>前置：{0}</value>
+  </data>
+  <data name="Core.Blocker.AfterMsq" xml:space="preserve">
+    <value>前置（主线）：{0}</value>
+  </data>
+  <data name="Core.Blocker.CustomDeliveryWith" xml:space="preserve">
+    <value>老主顾：{1} 满意度 {0} 级</value>
+  </data>
+  <data name="Core.Blocker.CustomDelivery" xml:space="preserve">
+    <value>老主顾：满意度 {0} 级</value>
+  </data>
+  <data name="Core.Blocker.Duty" xml:space="preserve">
+    <value>副本：{0}</value>
+  </data>
+  <data name="Core.Blocker.DutiesToClear" xml:space="preserve">
+    <value>副本：需通关 {0} 个</value>
+  </data>
+  <data name="Core.Blocker.QuestId" xml:space="preserve">
+    <value>任务 {0}</value>
+  </data>
+  <data name="Core.Req.Retired" xml:space="preserve">
+    <value>已从游戏中移除</value>
+  </data>
+  <data name="Core.Req.NoConflict" xml:space="preserve">
+    <value>未完成互斥的任务</value>
+  </data>
+  <data name="Core.Req.LockedOutBy" xml:space="preserve">
+    <value>因 {0} 无法接受</value>
+  </data>
+  <data name="Core.Req.RequiresExpansion" xml:space="preserve">
+    <value>需要 {0}</value>
+  </data>
+  <data name="Core.Req.LevelCap" xml:space="preserve">
+    <value>等级 {0} 超过你的等级上限 {1}</value>
+  </data>
+  <data name="Core.Req.AvailableCurrentJob" xml:space="preserve">
+    <value>当前职业可接受</value>
+  </data>
+  <data name="Core.Req.AvailableThisJob" xml:space="preserve">
+    <value>此职业可接受</value>
+  </data>
+  <data name="Core.Req.NotAvailableCurrentJob" xml:space="preserve">
+    <value>当前职业不可接受</value>
+  </data>
+  <data name="Core.Req.NotAvailableThisJob" xml:space="preserve">
+    <value>此职业不可接受</value>
+  </data>
+  <data name="Core.Req.Level" xml:space="preserve">
+    <value>等级 {0}</value>
+  </data>
+  <data name="Core.Req.NeedsLevel" xml:space="preserve">
+    <value>需要等级 {0}，当前为 {1}</value>
+  </data>
+  <data name="Core.Req.RequiresGrandCompany" xml:space="preserve">
+    <value>需要 {0}</value>
+  </data>
+  <data name="Core.Req.GrandCompanyRank" xml:space="preserve">
+    <value>{0} 军衔 {1}</value>
+  </data>
+  <data name="Core.Req.NeedsGrandCompanyRank" xml:space="preserve">
+    <value>需要 {0} 军衔 {1}，当前军衔 {2}</value>
+  </data>
+  <data name="Core.Req.NeedsTribeRank" xml:space="preserve">
+    <value>需要 {0}，当前为 {1}</value>
+  </data>
+  <data name="Core.Req.Reputation" xml:space="preserve">
+    <value>友好度 {0}</value>
+  </data>
+  <data name="Core.Req.NeedsReputation" xml:space="preserve">
+    <value>需要友好度 {0}，当前为 {1}</value>
+  </data>
+  <data name="Core.Req.AllowancesLeft" xml:space="preserve">
+    <value>剩余次数 {0}</value>
+  </data>
+  <data name="Core.Req.NoAllowances" xml:space="preserve">
+    <value>今日剩余次数已用完</value>
+  </data>
+  <data name="Core.Req.OfferedToday" xml:space="preserve">
+    <value>今日提供</value>
+  </data>
+  <data name="Core.Req.NotOfferedToday" xml:space="preserve">
+    <value>今日未提供</value>
+  </data>
+  <data name="Core.Req.NeedsCarrierNotChecked" xml:space="preserve">
+    <value>需要配送等级 {0}，未确认</value>
+  </data>
+  <data name="Core.Req.CarrierLevel" xml:space="preserve">
+    <value>配送等级 {0}</value>
+  </data>
+  <data name="Core.Req.NeedsCarrierLevel" xml:space="preserve">
+    <value>需要配送等级 {0}，当前为 {1} 级</value>
+  </data>
+  <data name="Core.Req.AcceptConditionOne" xml:space="preserve">
+    <value>1 个接受条件未确认</value>
+  </data>
+  <data name="Core.Req.AcceptConditions" xml:space="preserve">
+    <value>{0} 个接受条件未确认</value>
+  </data>
+  <data name="Core.Req.MountAvailable" xml:space="preserve">
+    <value>已有坐骑</value>
+  </data>
+  <data name="Core.Req.RequiresMount" xml:space="preserve">
+    <value>需要坐骑</value>
+  </data>
+  <data name="Core.Req.RequiresMountNotChecked" xml:space="preserve">
+    <value>需要坐骑，未确认</value>
+  </data>
+  <data name="Core.Req.HouseAvailable" xml:space="preserve">
+    <value>已有房屋</value>
+  </data>
+  <data name="Core.Req.RequiresHouse" xml:space="preserve">
+    <value>需要房屋</value>
+  </data>
+  <data name="Core.Req.RequiresHouseNotChecked" xml:space="preserve">
+    <value>需要房屋，未确认</value>
+  </data>
+  <data name="Core.Req.Achievement" xml:space="preserve">
+    <value>成就条件，请查看任务日志</value>
+  </data>
+  <data name="Core.Req.AchievementsNotLoaded" xml:space="preserve">
+    <value>成就尚未加载</value>
+  </data>
+  <data name="Core.Req.QuestDone" xml:space="preserve">
+    <value>已完成 {0}</value>
+  </data>
+  <data name="Core.Req.NeedsQuest" xml:space="preserve">
+    <value>需要 {0}</value>
+  </data>
+  <data name="Core.Req.NeedsSatisfactionWithNotChecked" xml:space="preserve">
+    <value>需要 {1} 满意度 {0} 级，未确认</value>
+  </data>
+  <data name="Core.Req.NeedsSatisfactionNotChecked" xml:space="preserve">
+    <value>需要满意度 {0} 级，未确认</value>
+  </data>
+  <data name="Core.Req.SatisfactionWith" xml:space="preserve">
+    <value>{1} 满意度 {0} 级</value>
+  </data>
+  <data name="Core.Req.Satisfaction" xml:space="preserve">
+    <value>满意度 {0} 级</value>
+  </data>
+  <data name="Core.Req.NeedsSatisfactionWith" xml:space="preserve">
+    <value>需要 {1} 满意度 {0} 级，当前为 {2} 级</value>
+  </data>
+  <data name="Core.Req.NeedsSatisfaction" xml:space="preserve">
+    <value>需要满意度 {0} 级，当前为 {1} 级</value>
+  </data>
+  <data name="Core.Req.SeasonalNotActive" xml:space="preserve">
+    <value>季节活动未开启</value>
+  </data>
+  <data name="Core.Req.ChapterNotOpen" xml:space="preserve">
+    <value>章节于第 {0} 阶段开放，活动当前处于第 {1} 阶段</value>
+  </data>
+  <data name="Core.Req.ChapterOver" xml:space="preserve">
+    <value>章节已于第 {0} 阶段后结束，活动当前处于第 {1} 阶段</value>
+  </data>
+  <data name="Core.Req.SeasonalActivePhase" xml:space="preserve">
+    <value>季节活动进行中，第 {0} 阶段</value>
+  </data>
+  <data name="Core.Req.SeasonalActive" xml:space="preserve">
+    <value>季节活动进行中</value>
+  </data>
+  <data name="Core.Req.QuestId" xml:space="preserve">
+    <value>任务 {0}</value>
+  </data>
+  <data name="Core.Filter.HideCompleted" xml:space="preserve">
+    <value>隐藏已完成</value>
+  </data>
+  <data name="Core.Filter.AvailableOnly" xml:space="preserve">
+    <value>当前可做</value>
+  </data>
+  <data name="Core.Filter.State" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="Core.Filter.Expansion" xml:space="preserve">
+    <value>资料片</value>
+  </data>
+  <data name="Core.Filter.AddedIn" xml:space="preserve">
+    <value>实装版本</value>
+  </data>
+  <data name="Core.Filter.LevelRange" xml:space="preserve">
+    <value>等级范围</value>
+  </data>
+  <data name="Core.Filter.JobCategory" xml:space="preserve">
+    <value>职业类别</value>
+  </data>
+  <data name="Core.Filter.RewardKinds" xml:space="preserve">
+    <value>奖励种类</value>
+  </data>
+  <data name="Core.Filter.Repeatable" xml:space="preserve">
+    <value>可重复</value>
+  </data>
+  <data name="Core.Filter.SeasonalActive" xml:space="preserve">
+    <value>进行中的季节活动</value>
+  </data>
+  <data name="Core.Filter.IncludeUnlisted" xml:space="preserve">
+    <value>包含已移除</value>
+  </data>
+  <data name="Core.Filter.Pinned" xml:space="preserve">
+    <value>置顶</value>
+  </data>
+  <data name="Core.Filter.Abandoned" xml:space="preserve">
+    <value>已放弃</value>
+  </data>
+  <data name="Core.Filter.Search" xml:space="preserve">
+    <value>搜索</value>
+  </data>
+  <data name="Core.Filter.FeatureQuests" xml:space="preserve">
+    <value>解锁</value>
+  </data>
+  <data name="Core.Filter.LevelBand" xml:space="preserve">
+    <value>适合等级</value>
+  </data>
+  <data name="Core.Filter.Stalled" xml:space="preserve">
+    <value>停滞</value>
+  </data>
+  <data name="Core.Filter.Sprout" xml:space="preserve">
+    <value>豆芽模式</value>
+  </data>
+  <data name="Core.Filter.StorySidequests" xml:space="preserve">
+    <value>剧情支线</value>
+  </data>
+</root>

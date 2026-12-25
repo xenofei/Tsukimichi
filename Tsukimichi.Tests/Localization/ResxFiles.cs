@@ -10,7 +10,7 @@ namespace Tsukimichi.Tests.Localization;
 public static class ResxFiles
 {
     /// <summary>The languages that ship a translation beside English.</summary>
-    public static readonly string[] Translations = ["ja", "de", "fr"];
+    public static readonly string[] Translations = ["ja", "de", "fr", "zh"];
 
     /// <summary>
     /// Composite format items ("{0}", "{1:N0}"), printf specifiers ("%d", "%.2f"), ImGui ids ("###TsukimichiHelp") and
@@ -20,7 +20,7 @@ public static class ResxFiles
 
     public static string LocalizationDir() => Path.Combine(RepositoryRoot(), "Tsukimichi", "Localization");
 
-    /// <summary>The resx for a language: "" (English), "ja", "de", "fr".</summary>
+    /// <summary>The resx for a language: "" (English), "ja", "de", "fr", "zh".</summary>
     public static string PathFor(string language) =>
         Path.Combine(LocalizationDir(), language.Length == 0 ? "Strings.resx" : $"Strings.{language}.resx");
 

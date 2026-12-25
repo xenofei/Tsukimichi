@@ -11,7 +11,7 @@ namespace Tsukimichi.Localization;
 
 /// <summary>
 /// The plugin's text for the current UI language (V2-19). English is the source: <c>Localization/Strings.resx</c>
-/// holds every key, and <c>Strings.ja.resx</c>, <c>Strings.de.resx</c> and <c>Strings.fr.resx</c> (draft translations,
+/// holds every key, and <c>Strings.ja.resx</c>, <c>Strings.de.resx</c>, <c>Strings.fr.resx</c> and <c>Strings.zh.resx</c> (draft translations,
 /// shipped as satellite assemblies) override what they translate; a key a language lacks reads in English. The tables
 /// are merged into one dictionary per switch, so <see cref="Get"/> is a single lookup on the draw path.
 /// <para>
@@ -30,10 +30,11 @@ public static class Loc
     public const string Japanese = "ja";
     public const string German = "de";
     public const string French = "fr";
+    public const string Chinese = "zh";
     public const string PseudoLanguage = "qps";
 
     /// <summary>The languages that ship a resource file, English first.</summary>
-    public static readonly string[] Shipped = [English, Japanese, German, French];
+    public static readonly string[] Shipped = [English, Japanese, German, French, Chinese];
 
     private const string ResourceBaseName = "Tsukimichi.Localization.Strings";
 
@@ -108,8 +109,8 @@ public static class Loc
 
     /// <summary>
     /// The plural form for <paramref name="count"/>: <paramref name="one"/> or <paramref name="other"/>, both format
-    /// strings taking the count as {0}. English and German use the one form for 1 only, French for 0 and 1, Japanese
-    /// never (one form for every count).
+    /// strings taking the count as {0}. English and German use the one form for 1 only, French for 0 and 1, Japanese and
+    /// Chinese never (one form for every count).
     /// </summary>
     public static string Plural(long count, string one, string other) =>
         string.Format(CultureInfo.CurrentCulture, IsOne(Language, count) ? one : other, count);
@@ -117,7 +118,7 @@ public static class Loc
     /// <summary>The plural rule of <paramref name="language"/>: whether <paramref name="count"/> takes the one form.</summary>
     public static bool IsOne(string language, long count) => language switch
     {
-        Japanese => false,
+        Japanese or Chinese => false,
         French => count is 0 or 1,
         _ => count == 1,
     };
@@ -129,15 +130,16 @@ public static class Loc
         Japanese => "日本語",
         German => "Deutsch",
         French => "Français",
+        Chinese => "简体中文",
         PseudoLanguage => "Pseudo",
         _ => language,
     };
 
     /// <summary>"draft" while a translation awaits players' review (the file's <c>Meta.TranslationStatus</c>).</summary>
-    public static bool IsDraft => Language is Japanese or German or French && Get("Meta.TranslationStatus") == "draft";
+    public static bool IsDraft => Language is Japanese or German or French or Chinese && Get("Meta.TranslationStatus") == "draft";
 
     /// <summary>
-    /// Maps a Dalamud UI language code ("en", "ja", "de", "fr", "it", …) to a shipped language; anything without a
+    /// Maps a Dalamud UI language code ("en", "ja", "de", "fr", "zh", "it", …) to a shipped language; anything without a
     /// resource file reads English.
     /// </summary>
     public static string Resolve(string? dalamudLanguage)
@@ -150,7 +152,7 @@ public static class Loc
 
         return code switch
         {
-            Japanese or German or French or PseudoLanguage => code,
+            Japanese or German or French or Chinese or PseudoLanguage => code,
             _ => English,
         };
     }

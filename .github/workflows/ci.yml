@@ -52,7 +52,7 @@ jobs:
         run: dotnet build Tsukimichi.sln -c Release -warnaserror
 
       - name: Load check (every UI language, Dalamud's Lumina)
-        # Loads the built plugin outside the game against the Dalamud above (DALAMUD_HOME) and, in en, de, fr, ja and
+        # Loads the built plugin outside the game against the Dalamud above (DALAMUD_HOME) and, in en, de, fr, ja, zh and
         # the pseudo language, runs every UI type's static constructor and reads every static localized label; a throw
         # there stops the plugin loading in the game, which the unit tests (Core and GameData only) cannot see. It also
         # finds every Lumina type and member GameData uses in Dalamud's Lumina, which can differ from the NuGet build.
