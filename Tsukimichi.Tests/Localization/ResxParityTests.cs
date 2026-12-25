@@ -85,6 +85,7 @@ public class ResxParityTests(ITestOutputHelper output)
     [InlineData("ja")]
     [InlineData("de")]
     [InlineData("fr")]
+    [InlineData("zh")]
     public void Every_composite_format_string_formats(string language)
     {
         // A stray "{" or "}" in a translation throws in string.Format at draw time; ten arguments cover every format.

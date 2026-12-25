@@ -9,7 +9,7 @@ using Tsukimichi.Localization;
 // would fail on first draw, in that language. Then every Lumina type and member GameData and the plugin reference,
 // found in Dalamud's Lumina (LuminaCheck), and an old config.json loading (ConfigCheck). Exit code 0 when all pass, 1 otherwise.
 const string UiNamespace = "Tsukimichi.Ui";
-string[] languages = [Loc.English, Loc.German, Loc.French, Loc.Japanese, Loc.PseudoLanguage];
+string[] languages = [Loc.English, Loc.German, Loc.French, Loc.Japanese, Loc.Chinese, Loc.PseudoLanguage];
 
 var dalamud = DalamudLibPath();
 if (dalamud is null || !File.Exists(Path.Combine(dalamud, "Dalamud.dll")))
@@ -85,7 +85,7 @@ int Run()
             continue;
         }
 
-        if (language is Loc.German or Loc.French or Loc.Japanese && Loc.TranslatedCount == 0)
+        if (language is Loc.German or Loc.French or Loc.Japanese or Loc.Chinese && Loc.TranslatedCount == 0)
         {
             failures.Add($"{language}: the translation's resource assembly did not load ({language}/Tsukimichi.resources.dll)");
         }

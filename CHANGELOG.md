@@ -4,6 +4,9 @@ All notable changes to Tsukimichi are recorded here. The format follows Keep a C
 
 ## [Unreleased]
 
+### Added
+- **Simplified Chinese (简体中文), a draft:** with Dalamud set to Chinese, Tsukimichi's menus, help, tour, tooltips, quest states and the My blues checklist read in Simplified Chinese, in the Chinese client's own terms (主线任务, 友好部族, 风脉泉, 迷宫挑战, 讨伐歼灭战…). It covers the same text as the Japanese, German and French drafts; anything not yet translated reads in English. Corrections from players are welcome (CONTRIBUTING.md › Translations).
+
 ## [1.24.0] - Unreleased
 
 A test build of Moonfall's first three stages, refitted.

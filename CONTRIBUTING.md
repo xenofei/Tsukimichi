@@ -194,9 +194,9 @@ A patch that also changes quest data needs `tools/regen.ps1` as well; the two ar
 
 ## Translations
 
-Tsukimichi's text is English first, with Japanese, German and French translations in `Tsukimichi/Localization/`. The three translations are **drafts**: machine-assisted and not yet read through by players of each language, so corrections are very welcome, from a single wrong word to a whole help topic. How the text is wired (keys, format strings, what stays English, the layout checks) is in [docs/localization.md](docs/localization.md).
+Tsukimichi's text is English first, with Japanese, German, French and Simplified Chinese translations in `Tsukimichi/Localization/`. The four translations are **drafts**: machine-assisted and not yet read through by players of each language, so corrections are very welcome, from a single wrong word to a whole help topic. How the text is wired (keys, format strings, what stays English, the layout checks) is in [docs/localization.md](docs/localization.md).
 
-**What to edit.** One XML file per language: `Strings.ja.resx`, `Strings.de.resx`, `Strings.fr.resx`. Each entry is
+**What to edit.** One XML file per language: `Strings.ja.resx`, `Strings.de.resx`, `Strings.fr.resx`, `Strings.zh.resx`. Each entry is
 
 ```xml
 <data name="ConfigLanguage" xml:space="preserve">

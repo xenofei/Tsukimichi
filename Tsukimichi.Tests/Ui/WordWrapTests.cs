@@ -230,6 +230,8 @@ public class WordWrapTests
     [InlineData("fr", 260f)]
     [InlineData("ja", 260f)]
     [InlineData("ja", 120f)]
+    [InlineData("zh", 260f)]
+    [InlineData("zh", 120f)]
     public void Every_shipped_string_wraps_within_its_width_without_splitting_a_word(string language, float width)
     {
         var lines = new List<WrapLine>();

@@ -48,7 +48,7 @@ public sealed class LocService : IDisposable
         pluginInterface.LanguageChanged += OnDalamudLanguageChanged;
     }
 
-    /// <summary>The language code the settings resolve to now: "en", "ja", "de", "fr" or "qps".</summary>
+    /// <summary>The language code the settings resolve to now: "en", "ja", "de", "fr", "zh" or "qps".</summary>
     public string Resolved => settings.PluginLanguage switch
     {
         PluginLanguage.English => Loc.English,
@@ -69,7 +69,7 @@ public sealed class LocService : IDisposable
         }
 
         Loc.SetLanguage(language);
-        if (language is Loc.Japanese or Loc.German or Loc.French)
+        if (language is Loc.Japanese or Loc.German or Loc.French or Loc.Chinese)
         {
             var translated = Loc.TranslatedCount;
             if (translated == 0)
